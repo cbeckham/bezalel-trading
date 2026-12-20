@@ -1,0 +1,60 @@
+{
+ "quoted_at": "2026-11-28T17:06:39.168170-08:00",
+ "note": "metadata.get_cost only; $0 spent",
+ "quotes": [
+  {
+   "id": "ES_NQ_full_10y",
+   "dataset": "GLBX.MDP3",
+   "schema": "ohlcv-1m",
+   "symbols": "ES.v.0,NQ.v.0",
+   "start": "2016-12-01",
+   "end": "2026-11-28",
+   "cost_usd": 25.634377598763
+  },
+  {
+   "id": "ES_NQ_gap_pre_micro",
+   "dataset": "GLBX.MDP3",
+   "schema": "ohlcv-1m",
+   "symbols": "ES.v.0,NQ.v.0",
+   "start": "2016-12-01",
+   "end": "2019-05-06",
+   "cost_usd": 6.117499098182
+  },
+  {
+   "id": "ES_only_gap",
+   "dataset": "GLBX.MDP3",
+   "schema": "ohlcv-1m",
+   "symbols": "ES.v.0",
+   "start": "2016-12-01",
+   "end": "2019-05-06",
+   "cost_usd": 3.067005798221
+  },
+  {
+   "id": "NQ_only_gap",
+   "dataset": "GLBX.MDP3",
+   "schema": "ohlcv-1m",
+   "symbols": "NQ.v.0",
+   "start": "2016-12-01",
+   "end": "2019-05-06",
+   "cost_usd": 3.050493299961
+  },
+  {
+   "id": "MES_MNQ_tail_after_cache",
+   "dataset": "GLBX.MDP3",
+   "schema": "ohlcv-1m",
+   "symbols": "MES.v.0,MNQ.v.0",
+   "start": "2026-11-21",
+   "end": "2026-11-28",
+   "cost_usd": 0.046985596418
+  },
+  {
+   "id": "6E_full_10y",
+   "dataset": "GLBX.MDP3",
+   "schema": "ohlcv-1m",
+   "symbols": "6E.v.0",
+   "start": "2016-12-01",
+   "end": "2026-11-28",
+   "cost_usd": 12.668525204062
+  }
+ ]
+}

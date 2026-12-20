@@ -1,0 +1,197 @@
+{
+ "bench_intraday_long_MES_IS": {
+  "trades": 619,
+  "net_usd": 3118.26,
+  "avg_trade": 5.04,
+  "pf": 1.075,
+  "win_rate": 0.523
+ },
+ "bench_intraday_long_MES_OOS": {
+  "trades": 349,
+  "net_usd": -5276.07,
+  "avg_trade": -15.12,
+  "pf": 0.828,
+  "win_rate": 0.513
+ },
+ "bench_intraday_long_MNQ_IS": {
+  "trades": 619,
+  "net_usd": 9101.84,
+  "avg_trade": 14.7,
+  "pf": 1.122,
+  "win_rate": 0.561
+ },
+ "bench_intraday_long_MNQ_OOS": {
+  "trades": 349,
+  "net_usd": -7536.26,
+  "avg_trade": -21.59,
+  "pf": 0.883,
+  "win_rate": 0.504
+ },
+ "yf_R2_MES_sm1.0": {
+  "trades": 26,
+  "net_usd": 161.1,
+  "avg_trade": 6.2,
+  "pf": 1.204,
+  "win_rate": 0.423
+ },
+ "dk_same_window_R2_MES_sm1.0": {
+  "trades": 27,
+  "net_usd": 90.95,
+  "avg_trade": 3.37,
+  "pf": 1.102,
+  "win_rate": 0.37
+ },
+ "yf_R5_MES_sm0.6": {
+  "trades": 12,
+  "net_usd": -149.3,
+  "avg_trade": -12.44,
+  "pf": 0.543,
+  "win_rate": 0.167
+ },
+ "dk_same_window_R5_MES_sm0.6": {
+  "trades": 6,
+  "net_usd": -74.65,
+  "avg_trade": -12.44,
+  "pf": 0.543,
+  "win_rate": 0.167
+ },
+ "yf_R2_MNQ_sm1.0": {
+  "trades": 20,
+  "net_usd": 1007.5,
+  "avg_trade": 50.37,
+  "pf": 2.367,
+  "win_rate": 0.55
+ },
+ "dk_same_window_R2_MNQ_sm1.0": {
+  "trades": 5,
+  "net_usd": 312.0,
+  "avg_trade": 62.4,
+  "pf": 2.905,
+  "win_rate": 0.6
+ },
+ "yf_R3_MNQ_sm1.6": {
+  "trades": 83,
+  "net_usd": -618.43,
+  "avg_trade": -7.45,
+  "pf": 0.892,
+  "win_rate": 0.458
+ },
+ "dk_same_window_R3_MNQ_sm1.6": {
+  "trades": 83,
+  "net_usd": -420.28,
+  "avg_trade": -5.06,
+  "pf": 0.926,
+  "win_rate": 0.47
+ },
+ "bench_intraday_long_MES_yf": {
+  "trades": 50,
+  "net_usd": -3987.5,
+  "avg_trade": -79.75,
+  "pf": 0.468,
+  "win_rate": 0.48
+ },
+ "fixed1_MES_2000": {
+  "end_equity": 2820.36,
+  "return_pct": 41.0,
+  "max_dd_usd": -720.98,
+  "max_dd_pct_of_start": -36.0,
+  "sessions": 349
+ },
+ "fixed1_MES_5000": {
+  "end_equity": 5820.36,
+  "return_pct": 16.4,
+  "max_dd_usd": -720.98,
+  "max_dd_pct_of_start": -14.4,
+  "sessions": 349
+ },
+ "mc_R2_MES_V0_OOS_empirical_f0.02_2000": {
+  "P_ruin_lt500": 0.0,
+  "P_plus500pct": 0.0,
+  "median_end": 2000.0
+ },
+ "mc_R2_MES_V0_OOS_empirical_f0.02_5000": {
+  "P_ruin_lt500": 0.0,
+  "P_plus500pct": 0.0,
+  "median_end": 4982.0
+ },
+ "mc_R2_MES_V0_OOS_empirical_f0.1_2000": {
+  "P_ruin_lt500": 0.0,
+  "P_plus500pct": 0.0002,
+  "median_end": 2057.0
+ },
+ "mc_R2_MES_V0_OOS_empirical_f0.1_5000": {
+  "P_ruin_lt500": 0.0,
+  "P_plus500pct": 0.0013,
+  "median_end": 5146.0
+ },
+ "mc_R2_MES_V0_OOS_empirical_f0.25_2000": {
+  "P_ruin_lt500": 0.3,
+  "P_plus500pct": 0.0436,
+  "median_end": 1225.0
+ },
+ "mc_R2_MES_V0_OOS_empirical_f0.25_5000": {
+  "P_ruin_lt500": 0.078,
+  "P_plus500pct": 0.0447,
+  "median_end": 3291.0
+ },
+ "mc_R2_MES_V0_OOS_empirical_f0.5_2000": {
+  "P_ruin_lt500": 0.824,
+  "P_plus500pct": 0.0422,
+  "median_end": 473.0
+ },
+ "mc_R2_MES_V0_OOS_empirical_f0.5_5000": {
+  "P_ruin_lt500": 0.666,
+  "P_plus500pct": 0.0422,
+  "median_end": 463.0
+ },
+ "mc_zero_edge_f0.02_2000": {
+  "P_ruin_lt500": 0.0,
+  "P_plus500pct": 0.0,
+  "median_end": 2000.0
+ },
+ "mc_zero_edge_f0.02_5000": {
+  "P_ruin_lt500": 0.0,
+  "P_plus500pct": 0.0,
+  "median_end": 4896.0
+ },
+ "mc_zero_edge_f0.1_2000": {
+  "P_ruin_lt500": 0.002,
+  "P_plus500pct": 0.0,
+  "median_end": 1732.0
+ },
+ "mc_zero_edge_f0.1_5000": {
+  "P_ruin_lt500": 0.0,
+  "P_plus500pct": 0.0003,
+  "median_end": 4350.0
+ },
+ "mc_zero_edge_f0.25_2000": {
+  "P_ruin_lt500": 0.44,
+  "P_plus500pct": 0.0211,
+  "median_end": 717.0
+ },
+ "mc_zero_edge_f0.25_5000": {
+  "P_ruin_lt500": 0.159,
+  "P_plus500pct": 0.0217,
+  "median_end": 2063.0
+ },
+ "mc_zero_edge_f0.5_2000": {
+  "P_ruin_lt500": 0.898,
+  "P_plus500pct": 0.0193,
+  "median_end": 346.0
+ },
+ "mc_zero_edge_f0.5_5000": {
+  "P_ruin_lt500": 0.802,
+  "P_plus500pct": 0.0206,
+  "median_end": 393.0
+ },
+ "posthoc_mc_zero_edge_2trades_per_day_f0.25_2000": {
+  "P_ruin_lt500": 0.962,
+  "P_plus500pct": 0.0093,
+  "median_end": 381.0
+ },
+ "posthoc_mc_zero_edge_2trades_per_day_f0.5_2000": {
+  "P_ruin_lt500": 1.0,
+  "P_plus500pct": 0.0,
+  "median_end": -408.0
+ }
+}

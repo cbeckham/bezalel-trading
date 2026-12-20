@@ -1,0 +1,66 @@
+{
+ "IS": {
+  "BH_MES_1x_excess": {
+   "cagr": 0.1247,
+   "maxdd": -0.3251,
+   "sharpe": 0.7605
+  },
+  "BH_MES_1x_plus_tbill": {
+   "cagr": 0.1357,
+   "maxdd": -0.3247,
+   "sharpe": 0.8169
+  },
+  "SPY_buyhold_TR": {
+   "cagr": 0.1379,
+   "maxdd": -0.3372,
+   "sharpe": 0.8365
+  },
+  "SPY_200d_rule": {
+   "cagr": 0.0933,
+   "maxdd": -0.1902,
+   "sharpe": 0.8253
+  },
+  "SPY_200d_rule_loop_recon": {
+   "cagr": 0.0933,
+   "maxdd": -0.1902,
+   "sharpe": 0.8253
+  },
+  "Tbill_IRX": {
+   "cagr": 0.0095,
+   "maxdd": -0.0,
+   "sharpe": 10.3423
+  }
+ },
+ "OOS": {
+  "BH_MES_1x_excess": {
+   "cagr": 0.116,
+   "maxdd": -0.2036,
+   "sharpe": 0.7432
+  },
+  "BH_MES_1x_plus_tbill": {
+   "cagr": 0.1663,
+   "maxdd": -0.1975,
+   "sharpe": 1.0098
+  },
+  "SPY_buyhold_TR": {
+   "cagr": 0.1734,
+   "maxdd": -0.1876,
+   "sharpe": 1.0779
+  },
+  "SPY_200d_rule": {
+   "cagr": 0.1296,
+   "maxdd": -0.0957,
+   "sharpe": 1.0596
+  },
+  "SPY_200d_rule_loop_recon": {
+   "cagr": 0.1296,
+   "maxdd": -0.0957,
+   "sharpe": 1.0596
+  },
+  "Tbill_IRX": {
+   "cagr": 0.0434,
+   "maxdd": 0.0,
+   "sharpe": 115.7499
+  }
+ }
+}

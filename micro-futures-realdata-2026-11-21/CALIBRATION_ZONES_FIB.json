@@ -1,0 +1,318 @@
+{
+ "prereg_sha256": "ccb4c16112ad8004d00f19a8b61ab5c8b941e751c610fdde7f1f1839fbbde54b",
+ "period": "IS only (2019-05-06 through 2023-12-29)",
+ "candidates": [
+  {
+   "id": 1,
+   "k": 2,
+   "M": 1.5,
+   "adj": 0.25,
+   "cells": {
+    "MES_5m": {
+     "sessions": 1162,
+     "impulses": 15047,
+     "touch_F50": 8868,
+     "touch_F618": 8602,
+     "touch_GP": 8236,
+     "wk_F50": 38.158,
+     "wk_F618": 37.014,
+     "wk_GP": 35.439
+    },
+    "MES_15m": {
+     "sessions": 1162,
+     "impulses": 3205,
+     "touch_F50": 1656,
+     "touch_F618": 1529,
+     "touch_GP": 1496,
+     "wk_F50": 7.126,
+     "wk_F618": 6.579,
+     "wk_GP": 6.437
+    },
+    "MNQ_5m": {
+     "sessions": 1163,
+     "impulses": 14741,
+     "touch_F50": 8631,
+     "touch_F618": 8421,
+     "touch_GP": 8102,
+     "wk_F50": 37.107,
+     "wk_F618": 36.204,
+     "wk_GP": 34.832
+    },
+    "MNQ_15m": {
+     "sessions": 1163,
+     "impulses": 3213,
+     "touch_F50": 1639,
+     "touch_F618": 1469,
+     "touch_GP": 1447,
+     "wk_F50": 7.046,
+     "wk_F618": 6.316,
+     "wk_GP": 6.221
+    }
+   },
+   "r": 36.609,
+   "r_gp": 35.136,
+   "r_15m": 6.447
+  },
+  {
+   "id": 2,
+   "k": 3,
+   "M": 1.5,
+   "adj": 0.25,
+   "cells": {
+    "MES_5m": {
+     "sessions": 1162,
+     "impulses": 11407,
+     "touch_F50": 6338,
+     "touch_F618": 6148,
+     "touch_GP": 5832,
+     "wk_F50": 27.272,
+     "wk_F618": 26.454,
+     "wk_GP": 25.095
+    },
+    "MES_15m": {
+     "sessions": 1162,
+     "impulses": 2052,
+     "touch_F50": 1000,
+     "touch_F618": 920,
+     "touch_GP": 903,
+     "wk_F50": 4.303,
+     "wk_F618": 3.959,
+     "wk_GP": 3.886
+    },
+    "MNQ_5m": {
+     "sessions": 1163,
+     "impulses": 11290,
+     "touch_F50": 6197,
+     "touch_F618": 6014,
+     "touch_GP": 5740,
+     "wk_F50": 26.642,
+     "wk_F618": 25.856,
+     "wk_GP": 24.678
+    },
+    "MNQ_15m": {
+     "sessions": 1163,
+     "impulses": 2043,
+     "touch_F50": 950,
+     "touch_F618": 853,
+     "touch_GP": 843,
+     "wk_F50": 4.084,
+     "wk_F618": 3.667,
+     "wk_GP": 3.624
+    }
+   },
+   "r": 26.155,
+   "r_gp": 24.886,
+   "r_15m": 3.813
+  },
+  {
+   "id": 3,
+   "k": 2,
+   "M": 2.0,
+   "adj": 0.25,
+   "cells": {
+    "MES_5m": {
+     "sessions": 1162,
+     "impulses": 10402,
+     "touch_F50": 6424,
+     "touch_F618": 5987,
+     "touch_GP": 5621,
+     "wk_F50": 27.642,
+     "wk_F618": 25.762,
+     "wk_GP": 24.187
+    },
+    "MES_15m": {
+     "sessions": 1162,
+     "impulses": 2068,
+     "touch_F50": 1078,
+     "touch_F618": 946,
+     "touch_GP": 913,
+     "wk_F50": 4.639,
+     "wk_F618": 4.071,
+     "wk_GP": 3.929
+    },
+    "MNQ_5m": {
+     "sessions": 1163,
+     "impulses": 10094,
+     "touch_F50": 6265,
+     "touch_F618": 5845,
+     "touch_GP": 5526,
+     "wk_F50": 26.935,
+     "wk_F618": 25.129,
+     "wk_GP": 23.758
+    },
+    "MNQ_15m": {
+     "sessions": 1163,
+     "impulses": 2028,
+     "touch_F50": 1036,
+     "touch_F618": 878,
+     "touch_GP": 856,
+     "wk_F50": 4.454,
+     "wk_F618": 3.775,
+     "wk_GP": 3.68
+    }
+   },
+   "r": 25.446,
+   "r_gp": 23.973,
+   "r_15m": 3.923
+  },
+  {
+   "id": 4,
+   "k": 2,
+   "M": 1.25,
+   "adj": 0.25,
+   "cells": {
+    "MES_5m": {
+     "sessions": 1162,
+     "impulses": 17263,
+     "touch_F50": 9790,
+     "touch_F618": 9640,
+     "touch_GP": 9274,
+     "wk_F50": 42.126,
+     "wk_F618": 41.48,
+     "wk_GP": 39.905
+    },
+    "MES_15m": {
+     "sessions": 1162,
+     "impulses": 3836,
+     "touch_F50": 1926,
+     "touch_F618": 1827,
+     "touch_GP": 1794,
+     "wk_F50": 8.287,
+     "wk_F618": 7.861,
+     "wk_GP": 7.719
+    },
+    "MNQ_5m": {
+     "sessions": 1163,
+     "impulses": 16969,
+     "touch_F50": 9537,
+     "touch_F618": 9451,
+     "touch_GP": 9132,
+     "wk_F50": 41.002,
+     "wk_F618": 40.632,
+     "wk_GP": 39.261
+    },
+    "MNQ_15m": {
+     "sessions": 1163,
+     "impulses": 3842,
+     "touch_F50": 1907,
+     "touch_F618": 1760,
+     "touch_GP": 1738,
+     "wk_F50": 8.199,
+     "wk_F618": 7.567,
+     "wk_GP": 7.472
+    }
+   },
+   "r": 41.056,
+   "r_gp": 39.583,
+   "r_15m": 7.714
+  },
+  {
+   "id": 5,
+   "k": 3,
+   "M": 2.0,
+   "adj": 0.25,
+   "cells": {
+    "MES_5m": {
+     "sessions": 1162,
+     "impulses": 8718,
+     "touch_F50": 5121,
+     "touch_F618": 4841,
+     "touch_GP": 4525,
+     "wk_F50": 22.035,
+     "wk_F618": 20.83,
+     "wk_GP": 19.471
+    },
+    "MES_15m": {
+     "sessions": 1162,
+     "impulses": 1402,
+     "touch_F50": 701,
+     "touch_F618": 611,
+     "touch_GP": 594,
+     "wk_F50": 3.016,
+     "wk_F618": 2.629,
+     "wk_GP": 2.556
+    },
+    "MNQ_5m": {
+     "sessions": 1163,
+     "impulses": 8535,
+     "touch_F50": 5020,
+     "touch_F618": 4720,
+     "touch_GP": 4446,
+     "wk_F50": 21.582,
+     "wk_F618": 20.292,
+     "wk_GP": 19.114
+    },
+    "MNQ_15m": {
+     "sessions": 1163,
+     "impulses": 1371,
+     "touch_F50": 660,
+     "touch_F618": 570,
+     "touch_GP": 560,
+     "wk_F50": 2.837,
+     "wk_F618": 2.451,
+     "wk_GP": 2.408
+    }
+   },
+   "r": 20.561,
+   "r_gp": 19.293,
+   "r_15m": 2.54
+  }
+ ],
+ "chosen_k": 3,
+ "chosen_M": 2.0,
+ "chosen_adj": 0.25,
+ "chosen_r_5m_F618": 20.561,
+ "decision_reason": "candidate 1 r=36.609 > 8, and every candidate still has r>8; chose candidate 5 (k=3, M=2.0) with the smallest r=20.561",
+ "adjacency_reason": "5m mean GP weekly rate 19.293 is > 90% of F618 rate 20.561; keep 0.25 \u00d7 ATR and disclose that confluence is a weak filter",
+ "chosen_detail": {
+  "id": 5,
+  "k": 3,
+  "M": 2.0,
+  "adj": 0.25,
+  "cells": {
+   "MES_5m": {
+    "sessions": 1162,
+    "impulses": 8718,
+    "touch_F50": 5121,
+    "touch_F618": 4841,
+    "touch_GP": 4525,
+    "wk_F50": 22.035,
+    "wk_F618": 20.83,
+    "wk_GP": 19.471
+   },
+   "MES_15m": {
+    "sessions": 1162,
+    "impulses": 1402,
+    "touch_F50": 701,
+    "touch_F618": 611,
+    "touch_GP": 594,
+    "wk_F50": 3.016,
+    "wk_F618": 2.629,
+    "wk_GP": 2.556
+   },
+   "MNQ_5m": {
+    "sessions": 1163,
+    "impulses": 8535,
+    "touch_F50": 5020,
+    "touch_F618": 4720,
+    "touch_GP": 4446,
+    "wk_F50": 21.582,
+    "wk_F618": 20.292,
+    "wk_GP": 19.114
+   },
+   "MNQ_15m": {
+    "sessions": 1163,
+    "impulses": 1371,
+    "touch_F50": 660,
+    "touch_F618": 570,
+    "touch_GP": 560,
+    "wk_F50": 2.837,
+    "wk_F618": 2.451,
+    "wk_GP": 2.408
+   }
+  },
+  "r": 20.561,
+  "r_gp": 19.293,
+  "r_15m": 2.54
+ }
+}

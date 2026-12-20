@@ -1,0 +1,67 @@
+[
+  {
+    "config": "BH",
+    "kind": "benchmark",
+    "full_cagr": 0.10602508802123078,
+    "full_terminal": 225193.38498392605,
+    "independent_cagr": 0.10602508802123078,
+    "independent_terminal": 225193.38498392567,
+    "cagr_match": true,
+    "terminal_match": true
+  },
+  {
+    "config": "MONTHLY_200",
+    "kind": "benchmark",
+    "n_trades_full": 21
+  },
+  {
+    "config": "RSI2_p10_sma5_close_2bp",
+    "kind": "primary",
+    "n_trades_full": 268
+  },
+  {
+    "config": "RSI2_p5_sma5_close_2bp",
+    "kind": "sensitivity",
+    "n_trades_full": 130
+  },
+  {
+    "config": "RSI2_p5_rsi70_close_2bp",
+    "kind": "sensitivity",
+    "n_trades_full": 126
+  },
+  {
+    "config": "RSI2_p10_rsi70_close_2bp",
+    "kind": "sensitivity",
+    "n_trades_full": 254
+  },
+  {
+    "config": "RSI2_p15_sma5_close_2bp",
+    "kind": "sensitivity",
+    "n_trades_full": 394
+  },
+  {
+    "config": "RSI2_p15_rsi70_close_2bp",
+    "kind": "sensitivity",
+    "n_trades_full": 366
+  },
+  {
+    "config": "RSI2_p10_sma5_nextopen_2bp",
+    "kind": "sensitivity",
+    "n_trades_full": 268
+  },
+  {
+    "config": "RSI2_p10_sma5_close_4bp",
+    "kind": "sensitivity",
+    "n_trades_full": 268
+  },
+  {
+    "config": "RSI2_p10_sma5_close_2bp_rawsignals",
+    "kind": "sensitivity",
+    "n_trades_full": 264
+  },
+  {
+    "config": "COMBO_monthly_gate_rsi2",
+    "kind": "sensitivity",
+    "n_trades_full": 298
+  }
+]

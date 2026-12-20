@@ -1,0 +1,1922 @@
+{
+ "ZF_MES_5m_F50_IMP": {
+  "lucky_full": {
+   "n_windows": 1842,
+   "n_with_min_trades": 1842,
+   "n_lucky": 0,
+   "frac_all_windows": 0.0,
+   "frac_of_active": 0.0
+  },
+  "lucky_IS": {
+   "n_windows": 1123,
+   "n_with_min_trades": 1123,
+   "n_lucky": 0,
+   "frac_all_windows": 0.0,
+   "frac_of_active": 0.0
+  },
+  "lucky_OOS": {
+   "n_windows": 680,
+   "n_with_min_trades": 680,
+   "n_lucky": 0,
+   "frac_all_windows": 0.0,
+   "frac_of_active": 0.0
+  },
+  "mc": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0555,
+    "P_plus500pct": 0.0,
+    "median_end": 1560.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.4051,
+    "P_plus500pct": 0.0,
+    "median_end": 1027.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.6153,
+    "P_plus500pct": 0.0,
+    "median_end": 454.0
+   }
+  },
+  "boot_p": 1.0,
+  "gates": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "skips_oos": {
+   "setups_armed": 5430,
+   "skipped_cap": 241,
+   "skipped_imp": 0,
+   "median_planned_risk_usd": 49.38
+  },
+  "control_IS": {
+   "trades": 3465,
+   "net_usd": -12282.62,
+   "avg_trade": -3.54,
+   "pf": 0.837,
+   "win_rate": 0.486
+  },
+  "control_OOS": {
+   "trades": 2038,
+   "net_usd": -6875.65,
+   "avg_trade": -3.37,
+   "pf": 0.871,
+   "win_rate": 0.489
+  },
+  "official_IS_avg": -3.36,
+  "control_IS_avg": -3.54,
+  "official_OOS_avg": -4.21,
+  "control_OOS_avg": -3.37,
+  "oos_beats_ctrl": false,
+  "verdict": "REJECT",
+  "exploratory": false
+ },
+ "ZF_MES_5m_F50_T40": {
+  "lucky_full": {
+   "n_windows": 1842,
+   "n_with_min_trades": 1842,
+   "n_lucky": 0,
+   "frac_all_windows": 0.0,
+   "frac_of_active": 0.0
+  },
+  "lucky_IS": {
+   "n_windows": 1123,
+   "n_with_min_trades": 1123,
+   "n_lucky": 0,
+   "frac_all_windows": 0.0,
+   "frac_of_active": 0.0
+  },
+  "lucky_OOS": {
+   "n_windows": 680,
+   "n_with_min_trades": 680,
+   "n_lucky": 0,
+   "frac_all_windows": 0.0,
+   "frac_of_active": 0.0
+  },
+  "mc": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.034,
+    "P_plus500pct": 0.0,
+    "median_end": 1527.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.3869,
+    "P_plus500pct": 0.0,
+    "median_end": 1006.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.608,
+    "P_plus500pct": 0.0,
+    "median_end": 463.0
+   }
+  },
+  "boot_p": 1.0,
+  "gates": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "skips_oos": {
+   "setups_armed": 5430,
+   "skipped_cap": 241,
+   "skipped_imp": 0,
+   "median_planned_risk_usd": 49.38
+  },
+  "control_IS": {
+   "trades": 3599,
+   "net_usd": -8858.7,
+   "avg_trade": -2.46,
+   "pf": 0.879,
+   "win_rate": 0.509
+  },
+  "control_OOS": {
+   "trades": 2373,
+   "net_usd": -3559.27,
+   "avg_trade": -1.5,
+   "pf": 0.931,
+   "win_rate": 0.558
+  },
+  "official_IS_avg": -3.5,
+  "control_IS_avg": -2.46,
+  "official_OOS_avg": -4.09,
+  "control_OOS_avg": -1.5,
+  "oos_beats_ctrl": false,
+  "verdict": "REJECT",
+  "exploratory": false
+ },
+ "ZF_MES_5m_F618_IMP": {
+  "lucky_full": {
+   "n_windows": 1842,
+   "n_with_min_trades": 1842,
+   "n_lucky": 0,
+   "frac_all_windows": 0.0,
+   "frac_of_active": 0.0
+  },
+  "lucky_IS": {
+   "n_windows": 1123,
+   "n_with_min_trades": 1123,
+   "n_lucky": 0,
+   "frac_all_windows": 0.0,
+   "frac_of_active": 0.0
+  },
+  "lucky_OOS": {
+   "n_windows": 680,
+   "n_with_min_trades": 680,
+   "n_lucky": 0,
+   "frac_all_windows": 0.0,
+   "frac_of_active": 0.0
+  },
+  "mc": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0556,
+    "P_plus500pct": 0.0,
+    "median_end": 1522.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.4306,
+    "P_plus500pct": 0.0,
+    "median_end": 908.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.6351,
+    "P_plus500pct": 0.0,
+    "median_end": 451.0
+   }
+  },
+  "boot_p": 1.0,
+  "gates": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "skips_oos": {
+   "setups_armed": 5430,
+   "skipped_cap": 99,
+   "skipped_imp": 0,
+   "median_planned_risk_usd": 38.79
+  },
+  "control_IS": {
+   "trades": 3505,
+   "net_usd": -12839.3,
+   "avg_trade": -3.66,
+   "pf": 0.831,
+   "win_rate": 0.409
+  },
+  "control_OOS": {
+   "trades": 2081,
+   "net_usd": -8118.87,
+   "avg_trade": -3.9,
+   "pf": 0.854,
+   "win_rate": 0.409
+  },
+  "official_IS_avg": -4.65,
+  "control_IS_avg": -3.66,
+  "official_OOS_avg": -4.49,
+  "control_OOS_avg": -3.9,
+  "oos_beats_ctrl": false,
+  "verdict": "REJECT",
+  "exploratory": false
+ },
+ "ZF_MES_5m_F618_T40": {
+  "lucky_full": {
+   "n_windows": 1842,
+   "n_with_min_trades": 1842,
+   "n_lucky": 3,
+   "frac_all_windows": 0.0016,
+   "frac_of_active": 0.0016
+  },
+  "lucky_IS": {
+   "n_windows": 1123,
+   "n_with_min_trades": 1123,
+   "n_lucky": 3,
+   "frac_all_windows": 0.0027,
+   "frac_of_active": 0.0027
+  },
+  "lucky_OOS": {
+   "n_windows": 680,
+   "n_with_min_trades": 680,
+   "n_lucky": 0,
+   "frac_all_windows": 0.0,
+   "frac_of_active": 0.0
+  },
+  "mc": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0077,
+    "P_plus500pct": 0.0,
+    "median_end": 1698.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.2342,
+    "P_plus500pct": 0.0,
+    "median_end": 1390.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.4648,
+    "P_plus500pct": 0.0,
+    "median_end": 824.0
+   }
+  },
+  "boot_p": 1.0,
+  "gates": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "skips_oos": {
+   "setups_armed": 5430,
+   "skipped_cap": 99,
+   "skipped_imp": 0,
+   "median_planned_risk_usd": 38.79
+  },
+  "control_IS": {
+   "trades": 4015,
+   "net_usd": -10084.42,
+   "avg_trade": -2.51,
+   "pf": 0.866,
+   "win_rate": 0.463
+  },
+  "control_OOS": {
+   "trades": 2647,
+   "net_usd": -4751.42,
+   "avg_trade": -1.8,
+   "pf": 0.913,
+   "win_rate": 0.518
+  },
+  "official_IS_avg": -3.26,
+  "control_IS_avg": -2.51,
+  "official_OOS_avg": -2.35,
+  "control_OOS_avg": -1.8,
+  "oos_beats_ctrl": false,
+  "verdict": "REJECT",
+  "exploratory": false
+ },
+ "ZF_MES_5m_GP_IMP": {
+  "lucky_full": {
+   "n_windows": 1842,
+   "n_with_min_trades": 1842,
+   "n_lucky": 0,
+   "frac_all_windows": 0.0,
+   "frac_of_active": 0.0
+  },
+  "lucky_IS": {
+   "n_windows": 1123,
+   "n_with_min_trades": 1123,
+   "n_lucky": 0,
+   "frac_all_windows": 0.0,
+   "frac_of_active": 0.0
+  },
+  "lucky_OOS": {
+   "n_windows": 680,
+   "n_with_min_trades": 680,
+   "n_lucky": 0,
+   "frac_all_windows": 0.0,
+   "frac_of_active": 0.0
+  },
+  "mc": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0351,
+    "P_plus500pct": 0.0,
+    "median_end": 1592.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.3616,
+    "P_plus500pct": 0.0,
+    "median_end": 1128.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.584,
+    "P_plus500pct": 0.0,
+    "median_end": 468.0
+   }
+  },
+  "boot_p": 1.0,
+  "gates": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "skips_oos": {
+   "setups_armed": 4879,
+   "skipped_cap": 44,
+   "skipped_imp": 0,
+   "median_planned_risk_usd": 37.36
+  },
+  "control_IS": {
+   "trades": 3595,
+   "net_usd": -12078.03,
+   "avg_trade": -3.36,
+   "pf": 0.839,
+   "win_rate": 0.402
+  },
+  "control_OOS": {
+   "trades": 2067,
+   "net_usd": -6665.99,
+   "avg_trade": -3.22,
+   "pf": 0.873,
+   "win_rate": 0.415
+  },
+  "official_IS_avg": -4.79,
+  "control_IS_avg": -3.36,
+  "official_OOS_avg": -3.97,
+  "control_OOS_avg": -3.22,
+  "oos_beats_ctrl": false,
+  "verdict": "REJECT",
+  "exploratory": false
+ },
+ "ZF_MES_5m_GP_T40": {
+  "lucky_full": {
+   "n_windows": 1842,
+   "n_with_min_trades": 1842,
+   "n_lucky": 3,
+   "frac_all_windows": 0.0016,
+   "frac_of_active": 0.0016
+  },
+  "lucky_IS": {
+   "n_windows": 1123,
+   "n_with_min_trades": 1123,
+   "n_lucky": 3,
+   "frac_all_windows": 0.0027,
+   "frac_of_active": 0.0027
+  },
+  "lucky_OOS": {
+   "n_windows": 680,
+   "n_with_min_trades": 680,
+   "n_lucky": 0,
+   "frac_all_windows": 0.0,
+   "frac_of_active": 0.0
+  },
+  "mc": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0046,
+    "P_plus500pct": 0.0,
+    "median_end": 1712.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.1984,
+    "P_plus500pct": 0.0,
+    "median_end": 1421.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.4305,
+    "P_plus500pct": 0.0,
+    "median_end": 977.0
+   }
+  },
+  "boot_p": 1.0,
+  "gates": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "skips_oos": {
+   "setups_armed": 4879,
+   "skipped_cap": 44,
+   "skipped_imp": 0,
+   "median_planned_risk_usd": 37.36
+  },
+  "control_IS": {
+   "trades": 3930,
+   "net_usd": -12682.42,
+   "avg_trade": -3.23,
+   "pf": 0.829,
+   "win_rate": 0.443
+  },
+  "control_OOS": {
+   "trades": 2492,
+   "net_usd": -7643.4,
+   "avg_trade": -3.07,
+   "pf": 0.854,
+   "win_rate": 0.49
+  },
+  "official_IS_avg": -3.56,
+  "control_IS_avg": -3.23,
+  "official_OOS_avg": -2.4,
+  "control_OOS_avg": -3.07,
+  "oos_beats_ctrl": true,
+  "verdict": "REJECT",
+  "exploratory": false
+ },
+ "ZF_MES_15m_F50_IMP": {
+  "lucky_full": {
+   "n_windows": 1842,
+   "n_with_min_trades": 1816,
+   "n_lucky": 43,
+   "frac_all_windows": 0.0233,
+   "frac_of_active": 0.0237
+  },
+  "lucky_IS": {
+   "n_windows": 1123,
+   "n_with_min_trades": 1119,
+   "n_lucky": 21,
+   "frac_all_windows": 0.0187,
+   "frac_of_active": 0.0188
+  },
+  "lucky_OOS": {
+   "n_windows": 680,
+   "n_with_min_trades": 658,
+   "n_lucky": 22,
+   "frac_all_windows": 0.0324,
+   "frac_of_active": 0.0334
+  },
+  "mc": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0,
+    "P_plus500pct": 0.0,
+    "median_end": 1980.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.0075,
+    "P_plus500pct": 0.0,
+    "median_end": 1961.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.0629,
+    "P_plus500pct": 0.0,
+    "median_end": 1941.0
+   }
+  },
+  "boot_p": 1.0,
+  "gates": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "skips_oos": {
+   "setups_armed": 968,
+   "skipped_cap": 144,
+   "skipped_imp": 0,
+   "median_planned_risk_usd": 75.0
+  },
+  "control_IS": {
+   "trades": 930,
+   "net_usd": -4097.13,
+   "avg_trade": -4.41,
+   "pf": 0.808,
+   "win_rate": 0.453
+  },
+  "control_OOS": {
+   "trades": 558,
+   "net_usd": -189.77,
+   "avg_trade": -0.34,
+   "pf": 0.985,
+   "win_rate": 0.48
+  },
+  "official_IS_avg": -2.59,
+  "control_IS_avg": -4.41,
+  "official_OOS_avg": -1.32,
+  "control_OOS_avg": -0.34,
+  "oos_beats_ctrl": false,
+  "verdict": "REJECT",
+  "exploratory": false
+ },
+ "ZF_MES_15m_F50_T40": {
+  "lucky_full": {
+   "n_windows": 1842,
+   "n_with_min_trades": 1818,
+   "n_lucky": 220,
+   "frac_all_windows": 0.1194,
+   "frac_of_active": 0.121
+  },
+  "lucky_IS": {
+   "n_windows": 1123,
+   "n_with_min_trades": 1119,
+   "n_lucky": 152,
+   "frac_all_windows": 0.1354,
+   "frac_of_active": 0.1358
+  },
+  "lucky_OOS": {
+   "n_windows": 680,
+   "n_with_min_trades": 660,
+   "n_lucky": 68,
+   "frac_all_windows": 0.1,
+   "frac_of_active": 0.103
+  },
+  "mc": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0,
+    "P_plus500pct": 0.0,
+    "median_end": 2009.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.0018,
+    "P_plus500pct": 0.0,
+    "median_end": 2018.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.0232,
+    "P_plus500pct": 0.0,
+    "median_end": 2027.0
+   }
+  },
+  "boot_p": 0.4936753162341883,
+  "gates": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": true,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "skips_oos": {
+   "setups_armed": 968,
+   "skipped_cap": 144,
+   "skipped_imp": 0,
+   "median_planned_risk_usd": 75.0
+  },
+  "control_IS": {
+   "trades": 970,
+   "net_usd": -4176.62,
+   "avg_trade": -4.31,
+   "pf": 0.788,
+   "win_rate": 0.502
+  },
+  "control_OOS": {
+   "trades": 609,
+   "net_usd": 403.3,
+   "avg_trade": 0.66,
+   "pf": 1.035,
+   "win_rate": 0.562
+  },
+  "official_IS_avg": -0.6,
+  "control_IS_avg": -4.31,
+  "official_OOS_avg": 0.05,
+  "control_OOS_avg": 0.66,
+  "oos_beats_ctrl": false,
+  "verdict": "REJECT",
+  "exploratory": false
+ },
+ "ZF_MES_15m_F618_IMP": {
+  "lucky_full": {
+   "n_windows": 1842,
+   "n_with_min_trades": 1816,
+   "n_lucky": 34,
+   "frac_all_windows": 0.0185,
+   "frac_of_active": 0.0187
+  },
+  "lucky_IS": {
+   "n_windows": 1123,
+   "n_with_min_trades": 1099,
+   "n_lucky": 8,
+   "frac_all_windows": 0.0071,
+   "frac_of_active": 0.0073
+  },
+  "lucky_OOS": {
+   "n_windows": 680,
+   "n_with_min_trades": 678,
+   "n_lucky": 26,
+   "frac_all_windows": 0.0382,
+   "frac_of_active": 0.0383
+  },
+  "mc": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0,
+    "P_plus500pct": 0.0,
+    "median_end": 2035.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.0048,
+    "P_plus500pct": 0.0,
+    "median_end": 2071.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.0444,
+    "P_plus500pct": 0.0,
+    "median_end": 2106.0
+   }
+  },
+  "boot_p": 0.28433578321083947,
+  "gates": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": true,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "skips_oos": {
+   "setups_armed": 968,
+   "skipped_cap": 59,
+   "skipped_imp": 0,
+   "median_planned_risk_usd": 61.23
+  },
+  "control_IS": {
+   "trades": 972,
+   "net_usd": -3712.61,
+   "avg_trade": -3.82,
+   "pf": 0.834,
+   "win_rate": 0.414
+  },
+  "control_OOS": {
+   "trades": 615,
+   "net_usd": -1768.92,
+   "avg_trade": -2.88,
+   "pf": 0.883,
+   "win_rate": 0.437
+  },
+  "official_IS_avg": -4.53,
+  "control_IS_avg": -3.82,
+  "official_OOS_avg": 2.07,
+  "control_OOS_avg": -2.88,
+  "oos_beats_ctrl": true,
+  "verdict": "REJECT",
+  "exploratory": false
+ },
+ "ZF_MES_15m_F618_T40": {
+  "lucky_full": {
+   "n_windows": 1842,
+   "n_with_min_trades": 1816,
+   "n_lucky": 307,
+   "frac_all_windows": 0.1667,
+   "frac_of_active": 0.1691
+  },
+  "lucky_IS": {
+   "n_windows": 1123,
+   "n_with_min_trades": 1099,
+   "n_lucky": 158,
+   "frac_all_windows": 0.1407,
+   "frac_of_active": 0.1438
+  },
+  "lucky_OOS": {
+   "n_windows": 680,
+   "n_with_min_trades": 678,
+   "n_lucky": 149,
+   "frac_all_windows": 0.2191,
+   "frac_of_active": 0.2198
+  },
+  "mc": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0,
+    "P_plus500pct": 0.0,
+    "median_end": 2033.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.0002,
+    "P_plus500pct": 0.0,
+    "median_end": 2066.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.0114,
+    "P_plus500pct": 0.0,
+    "median_end": 2099.0
+   }
+  },
+  "boot_p": 0.2615369231538423,
+  "gates": {
+   "is_net_pos": true,
+   "is_net_2x_pos": false,
+   "oos_net_pos": true,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "skips_oos": {
+   "setups_armed": 968,
+   "skipped_cap": 59,
+   "skipped_imp": 0,
+   "median_planned_risk_usd": 61.23
+  },
+  "control_IS": {
+   "trades": 1035,
+   "net_usd": -3513.48,
+   "avg_trade": -3.39,
+   "pf": 0.824,
+   "win_rate": 0.491
+  },
+  "control_OOS": {
+   "trades": 692,
+   "net_usd": 267.04,
+   "avg_trade": 0.39,
+   "pf": 1.02,
+   "win_rate": 0.553
+  },
+  "official_IS_avg": 0.72,
+  "control_IS_avg": -3.39,
+  "official_OOS_avg": 1.55,
+  "control_OOS_avg": 0.39,
+  "oos_beats_ctrl": true,
+  "verdict": "MARGINAL (net>0 both periods at base, failed other gate)",
+  "exploratory": false
+ },
+ "ZF_MES_15m_GP_IMP": {
+  "lucky_full": {
+   "n_windows": 1842,
+   "n_with_min_trades": 1803,
+   "n_lucky": 34,
+   "frac_all_windows": 0.0185,
+   "frac_of_active": 0.0189
+  },
+  "lucky_IS": {
+   "n_windows": 1123,
+   "n_with_min_trades": 1087,
+   "n_lucky": 3,
+   "frac_all_windows": 0.0027,
+   "frac_of_active": 0.0028
+  },
+  "lucky_OOS": {
+   "n_windows": 680,
+   "n_with_min_trades": 677,
+   "n_lucky": 31,
+   "frac_all_windows": 0.0456,
+   "frac_of_active": 0.0458
+  },
+  "mc": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0,
+    "P_plus500pct": 0.0,
+    "median_end": 2037.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.004,
+    "P_plus500pct": 0.0,
+    "median_end": 2075.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.0403,
+    "P_plus500pct": 0.0,
+    "median_end": 2112.0
+   }
+  },
+  "boot_p": 0.28033598320083997,
+  "gates": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": true,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "skips_oos": {
+   "setups_armed": 911,
+   "skipped_cap": 44,
+   "skipped_imp": 0,
+   "median_planned_risk_usd": 59.8
+  },
+  "control_IS": {
+   "trades": 909,
+   "net_usd": -3744.9,
+   "avg_trade": -4.12,
+   "pf": 0.817,
+   "win_rate": 0.416
+  },
+  "control_OOS": {
+   "trades": 608,
+   "net_usd": -2571.04,
+   "avg_trade": -4.23,
+   "pf": 0.828,
+   "win_rate": 0.441
+  },
+  "official_IS_avg": -4.38,
+  "control_IS_avg": -4.12,
+  "official_OOS_avg": 2.2,
+  "control_OOS_avg": -4.23,
+  "oos_beats_ctrl": true,
+  "verdict": "REJECT",
+  "exploratory": false
+ },
+ "ZF_MES_15m_GP_T40": {
+  "lucky_full": {
+   "n_windows": 1842,
+   "n_with_min_trades": 1807,
+   "n_lucky": 305,
+   "frac_all_windows": 0.1656,
+   "frac_of_active": 0.1688
+  },
+  "lucky_IS": {
+   "n_windows": 1123,
+   "n_with_min_trades": 1091,
+   "n_lucky": 160,
+   "frac_all_windows": 0.1425,
+   "frac_of_active": 0.1467
+  },
+  "lucky_OOS": {
+   "n_windows": 680,
+   "n_with_min_trades": 677,
+   "n_lucky": 145,
+   "frac_all_windows": 0.2132,
+   "frac_of_active": 0.2142
+  },
+  "mc": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0,
+    "P_plus500pct": 0.0,
+    "median_end": 2034.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.0001,
+    "P_plus500pct": 0.0,
+    "median_end": 2068.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.0097,
+    "P_plus500pct": 0.0,
+    "median_end": 2103.0
+   }
+  },
+  "boot_p": 0.2465876706164692,
+  "gates": {
+   "is_net_pos": true,
+   "is_net_2x_pos": false,
+   "oos_net_pos": true,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "skips_oos": {
+   "setups_armed": 911,
+   "skipped_cap": 44,
+   "skipped_imp": 0,
+   "median_planned_risk_usd": 59.8
+  },
+  "control_IS": {
+   "trades": 972,
+   "net_usd": -1810.97,
+   "avg_trade": -1.86,
+   "pf": 0.898,
+   "win_rate": 0.509
+  },
+  "control_OOS": {
+   "trades": 660,
+   "net_usd": -2131.25,
+   "avg_trade": -3.23,
+   "pf": 0.846,
+   "win_rate": 0.53
+  },
+  "official_IS_avg": 0.43,
+  "control_IS_avg": -1.86,
+  "official_OOS_avg": 1.65,
+  "control_OOS_avg": -3.23,
+  "oos_beats_ctrl": true,
+  "verdict": "MARGINAL (net>0 both periods at base, failed other gate)",
+  "exploratory": false
+ },
+ "ZF_MNQ_5m_F50_IMP": {
+  "lucky_full": {
+   "n_windows": 1844,
+   "n_with_min_trades": 1844,
+   "n_lucky": 0,
+   "frac_all_windows": 0.0,
+   "frac_of_active": 0.0
+  },
+  "lucky_IS": {
+   "n_windows": 1124,
+   "n_with_min_trades": 1124,
+   "n_lucky": 0,
+   "frac_all_windows": 0.0,
+   "frac_of_active": 0.0
+  },
+  "lucky_OOS": {
+   "n_windows": 681,
+   "n_with_min_trades": 681,
+   "n_lucky": 0,
+   "frac_all_windows": 0.0,
+   "frac_of_active": 0.0
+  },
+  "mc": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.125,
+    "P_plus500pct": 0.0,
+    "median_end": 1674.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.4613,
+    "P_plus500pct": 0.0,
+    "median_end": 968.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.6236,
+    "P_plus500pct": 0.0,
+    "median_end": 433.0
+   }
+  },
+  "boot_p": 1.0,
+  "gates": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "skips_oos": {
+   "setups_armed": 5300,
+   "skipped_cap": 1297,
+   "skipped_imp": 0,
+   "median_planned_risk_usd": 81.75
+  },
+  "control_IS": {
+   "trades": 3268,
+   "net_usd": -16160.4,
+   "avg_trade": -4.95,
+   "pf": 0.849,
+   "win_rate": 0.483
+  },
+  "control_OOS": {
+   "trades": 1752,
+   "net_usd": -2721.1,
+   "avg_trade": -1.55,
+   "pf": 0.962,
+   "win_rate": 0.5
+  },
+  "official_IS_avg": -1.26,
+  "control_IS_avg": -4.95,
+  "official_OOS_avg": -3.8,
+  "control_OOS_avg": -1.55,
+  "oos_beats_ctrl": false,
+  "verdict": "REJECT",
+  "exploratory": false
+ },
+ "ZF_MNQ_5m_F50_T40": {
+  "lucky_full": {
+   "n_windows": 1844,
+   "n_with_min_trades": 1844,
+   "n_lucky": 416,
+   "frac_all_windows": 0.2256,
+   "frac_of_active": 0.2256
+  },
+  "lucky_IS": {
+   "n_windows": 1124,
+   "n_with_min_trades": 1124,
+   "n_lucky": 121,
+   "frac_all_windows": 0.1077,
+   "frac_of_active": 0.1077
+  },
+  "lucky_OOS": {
+   "n_windows": 681,
+   "n_with_min_trades": 681,
+   "n_lucky": 295,
+   "frac_all_windows": 0.4332,
+   "frac_of_active": 0.4332
+  },
+  "mc": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0067,
+    "P_plus500pct": 0.0,
+    "median_end": 2082.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.1507,
+    "P_plus500pct": 0.0,
+    "median_end": 2156.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.3086,
+    "P_plus500pct": 0.0,
+    "median_end": 2135.0
+   }
+  },
+  "boot_p": 0.28313584320783963,
+  "gates": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": true,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "skips_oos": {
+   "setups_armed": 5300,
+   "skipped_cap": 1297,
+   "skipped_imp": 0,
+   "median_planned_risk_usd": 81.75
+  },
+  "control_IS": {
+   "trades": 4036,
+   "net_usd": -11077.05,
+   "avg_trade": -2.74,
+   "pf": 0.888,
+   "win_rate": 0.591
+  },
+  "control_OOS": {
+   "trades": 2373,
+   "net_usd": -5729.9,
+   "avg_trade": -2.41,
+   "pf": 0.91,
+   "win_rate": 0.645
+  },
+  "official_IS_avg": -0.21,
+  "control_IS_avg": -2.74,
+  "official_OOS_avg": 0.74,
+  "control_OOS_avg": -2.41,
+  "oos_beats_ctrl": true,
+  "verdict": "REJECT",
+  "exploratory": false
+ },
+ "ZF_MNQ_5m_F618_IMP": {
+  "lucky_full": {
+   "n_windows": 1844,
+   "n_with_min_trades": 1844,
+   "n_lucky": 0,
+   "frac_all_windows": 0.0,
+   "frac_of_active": 0.0
+  },
+  "lucky_IS": {
+   "n_windows": 1124,
+   "n_with_min_trades": 1124,
+   "n_lucky": 0,
+   "frac_all_windows": 0.0,
+   "frac_of_active": 0.0
+  },
+  "lucky_OOS": {
+   "n_windows": 681,
+   "n_with_min_trades": 681,
+   "n_lucky": 0,
+   "frac_all_windows": 0.0,
+   "frac_of_active": 0.0
+  },
+  "mc": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.1191,
+    "P_plus500pct": 0.0,
+    "median_end": 1847.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.4254,
+    "P_plus500pct": 0.0,
+    "median_end": 1368.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.5836,
+    "P_plus500pct": 0.0,
+    "median_end": 454.0
+   }
+  },
+  "boot_p": 1.0,
+  "gates": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "skips_oos": {
+   "setups_armed": 5300,
+   "skipped_cap": 740,
+   "skipped_imp": 0,
+   "median_planned_risk_usd": 68.04
+  },
+  "control_IS": {
+   "trades": 3387,
+   "net_usd": -20156.42,
+   "avg_trade": -5.95,
+   "pf": 0.824,
+   "win_rate": 0.396
+  },
+  "control_OOS": {
+   "trades": 1905,
+   "net_usd": -3617.63,
+   "avg_trade": -1.9,
+   "pf": 0.956,
+   "win_rate": 0.422
+  },
+  "official_IS_avg": -2.36,
+  "control_IS_avg": -5.95,
+  "official_OOS_avg": -1.71,
+  "control_OOS_avg": -1.9,
+  "oos_beats_ctrl": true,
+  "verdict": "REJECT",
+  "exploratory": false
+ },
+ "ZF_MNQ_5m_F618_T40": {
+  "lucky_full": {
+   "n_windows": 1844,
+   "n_with_min_trades": 1844,
+   "n_lucky": 204,
+   "frac_all_windows": 0.1106,
+   "frac_of_active": 0.1106
+  },
+  "lucky_IS": {
+   "n_windows": 1124,
+   "n_with_min_trades": 1124,
+   "n_lucky": 39,
+   "frac_all_windows": 0.0347,
+   "frac_of_active": 0.0347
+  },
+  "lucky_OOS": {
+   "n_windows": 681,
+   "n_with_min_trades": 681,
+   "n_lucky": 165,
+   "frac_all_windows": 0.2423,
+   "frac_of_active": 0.2423
+  },
+  "mc": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0027,
+    "P_plus500pct": 0.0,
+    "median_end": 2322.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.0822,
+    "P_plus500pct": 0.0,
+    "median_end": 2641.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.208,
+    "P_plus500pct": 0.0,
+    "median_end": 2917.0
+   }
+  },
+  "boot_p": 0.007999600019999,
+  "gates": {
+   "is_net_pos": true,
+   "is_net_2x_pos": false,
+   "oos_net_pos": true,
+   "oos_net_2x_pos": true,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "skips_oos": {
+   "setups_armed": 5300,
+   "skipped_cap": 740,
+   "skipped_imp": 0,
+   "median_planned_risk_usd": 68.04
+  },
+  "control_IS": {
+   "trades": 4593,
+   "net_usd": -13902.38,
+   "avg_trade": -3.03,
+   "pf": 0.869,
+   "win_rate": 0.545
+  },
+  "control_OOS": {
+   "trades": 2845,
+   "net_usd": -6145.59,
+   "avg_trade": -2.16,
+   "pf": 0.915,
+   "win_rate": 0.615
+  },
+  "official_IS_avg": 0.61,
+  "control_IS_avg": -3.03,
+  "official_OOS_avg": 2.56,
+  "control_OOS_avg": -2.16,
+  "oos_beats_ctrl": true,
+  "verdict": "MARGINAL (net>0 both periods at base, failed other gate)",
+  "exploratory": false
+ },
+ "ZF_MNQ_5m_GP_IMP": {
+  "lucky_full": {
+   "n_windows": 1844,
+   "n_with_min_trades": 1844,
+   "n_lucky": 0,
+   "frac_all_windows": 0.0,
+   "frac_of_active": 0.0
+  },
+  "lucky_IS": {
+   "n_windows": 1124,
+   "n_with_min_trades": 1124,
+   "n_lucky": 0,
+   "frac_all_windows": 0.0,
+   "frac_of_active": 0.0
+  },
+  "lucky_OOS": {
+   "n_windows": 681,
+   "n_with_min_trades": 681,
+   "n_lucky": 0,
+   "frac_all_windows": 0.0,
+   "frac_of_active": 0.0
+  },
+  "mc": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.103,
+    "P_plus500pct": 0.0,
+    "median_end": 1881.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.3987,
+    "P_plus500pct": 0.0,
+    "median_end": 1519.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.5619,
+    "P_plus500pct": 0.0001,
+    "median_end": 464.0
+   }
+  },
+  "boot_p": 1.0,
+  "gates": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "skips_oos": {
+   "setups_armed": 4810,
+   "skipped_cap": 514,
+   "skipped_imp": 0,
+   "median_planned_risk_usd": 66.13
+  },
+  "control_IS": {
+   "trades": 3427,
+   "net_usd": -6854.24,
+   "avg_trade": -2.0,
+   "pf": 0.935,
+   "win_rate": 0.41
+  },
+  "control_OOS": {
+   "trades": 1849,
+   "net_usd": -3443.11,
+   "avg_trade": -1.86,
+   "pf": 0.955,
+   "win_rate": 0.418
+  },
+  "official_IS_avg": -2.82,
+  "control_IS_avg": -2.0,
+  "official_OOS_avg": -1.24,
+  "control_OOS_avg": -1.86,
+  "oos_beats_ctrl": true,
+  "verdict": "REJECT",
+  "exploratory": false
+ },
+ "ZF_MNQ_5m_GP_T40": {
+  "lucky_full": {
+   "n_windows": 1844,
+   "n_with_min_trades": 1844,
+   "n_lucky": 211,
+   "frac_all_windows": 0.1144,
+   "frac_of_active": 0.1144
+  },
+  "lucky_IS": {
+   "n_windows": 1124,
+   "n_with_min_trades": 1124,
+   "n_lucky": 38,
+   "frac_all_windows": 0.0338,
+   "frac_of_active": 0.0338
+  },
+  "lucky_OOS": {
+   "n_windows": 681,
+   "n_with_min_trades": 681,
+   "n_lucky": 173,
+   "frac_all_windows": 0.254,
+   "frac_of_active": 0.254
+  },
+  "mc": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0016,
+    "P_plus500pct": 0.0,
+    "median_end": 2358.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.0649,
+    "P_plus500pct": 0.0,
+    "median_end": 2716.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.1774,
+    "P_plus500pct": 0.0,
+    "median_end": 3036.0
+   }
+  },
+  "boot_p": 0.0028998550072496373,
+  "gates": {
+   "is_net_pos": true,
+   "is_net_2x_pos": false,
+   "oos_net_pos": true,
+   "oos_net_2x_pos": true,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "skips_oos": {
+   "setups_armed": 4810,
+   "skipped_cap": 514,
+   "skipped_imp": 0,
+   "median_planned_risk_usd": 66.13
+  },
+  "control_IS": {
+   "trades": 4452,
+   "net_usd": -7216.69,
+   "avg_trade": -1.62,
+   "pf": 0.926,
+   "win_rate": 0.549
+  },
+  "control_OOS": {
+   "trades": 2768,
+   "net_usd": -1935.52,
+   "avg_trade": -0.7,
+   "pf": 0.972,
+   "win_rate": 0.627
+  },
+  "official_IS_avg": 0.51,
+  "control_IS_avg": -1.62,
+  "official_OOS_avg": 2.96,
+  "control_OOS_avg": -0.7,
+  "oos_beats_ctrl": true,
+  "verdict": "MARGINAL (net>0 both periods at base, failed other gate)",
+  "exploratory": false
+ },
+ "ZF_MNQ_15m_F50_IMP": {
+  "lucky_full": {
+   "n_windows": 1844,
+   "n_with_min_trades": 1208,
+   "n_lucky": 48,
+   "frac_all_windows": 0.026,
+   "frac_of_active": 0.0397
+  },
+  "lucky_IS": {
+   "n_windows": 1124,
+   "n_with_min_trades": 891,
+   "n_lucky": 32,
+   "frac_all_windows": 0.0285,
+   "frac_of_active": 0.0359
+  },
+  "lucky_OOS": {
+   "n_windows": 681,
+   "n_with_min_trades": 278,
+   "n_lucky": 16,
+   "frac_all_windows": 0.0235,
+   "frac_of_active": 0.0576
+  },
+  "mc": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0,
+    "P_plus500pct": 0.0,
+    "median_end": 1920.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.0095,
+    "P_plus500pct": 0.0,
+    "median_end": 1841.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.0779,
+    "P_plus500pct": 0.0,
+    "median_end": 1761.0
+   }
+  },
+  "boot_p": 1.0,
+  "gates": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": false,
+   "boot_bonferroni": false
+  },
+  "skips_oos": {
+   "setups_armed": 897,
+   "skipped_cap": 497,
+   "skipped_imp": 0,
+   "median_planned_risk_usd": 112.0
+  },
+  "control_IS": {
+   "trades": 715,
+   "net_usd": -1324.75,
+   "avg_trade": -1.85,
+   "pf": 0.932,
+   "win_rate": 0.477
+  },
+  "control_OOS": {
+   "trades": 301,
+   "net_usd": 748.45,
+   "avg_trade": 2.49,
+   "pf": 1.082,
+   "win_rate": 0.495
+  },
+  "official_IS_avg": -8.73,
+  "control_IS_avg": -1.85,
+  "official_OOS_avg": -8.96,
+  "control_OOS_avg": 2.49,
+  "oos_beats_ctrl": false,
+  "verdict": "REJECT",
+  "exploratory": false
+ },
+ "ZF_MNQ_15m_F50_T40": {
+  "lucky_full": {
+   "n_windows": 1844,
+   "n_with_min_trades": 1270,
+   "n_lucky": 293,
+   "frac_all_windows": 0.1589,
+   "frac_of_active": 0.2307
+  },
+  "lucky_IS": {
+   "n_windows": 1124,
+   "n_with_min_trades": 929,
+   "n_lucky": 202,
+   "frac_all_windows": 0.1797,
+   "frac_of_active": 0.2174
+  },
+  "lucky_OOS": {
+   "n_windows": 681,
+   "n_with_min_trades": 302,
+   "n_lucky": 82,
+   "frac_all_windows": 0.1204,
+   "frac_of_active": 0.2715
+  },
+  "mc": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0,
+    "P_plus500pct": 0.0,
+    "median_end": 1972.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.0004,
+    "P_plus500pct": 0.0,
+    "median_end": 1943.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.0201,
+    "P_plus500pct": 0.0,
+    "median_end": 1915.0
+   }
+  },
+  "boot_p": 1.0,
+  "gates": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": false,
+   "boot_bonferroni": false
+  },
+  "skips_oos": {
+   "setups_armed": 897,
+   "skipped_cap": 497,
+   "skipped_imp": 0,
+   "median_planned_risk_usd": 112.0
+  },
+  "control_IS": {
+   "trades": 771,
+   "net_usd": -2542.55,
+   "avg_trade": -3.3,
+   "pf": 0.852,
+   "win_rate": 0.563
+  },
+  "control_OOS": {
+   "trades": 333,
+   "net_usd": 657.1,
+   "avg_trade": 1.97,
+   "pf": 1.088,
+   "win_rate": 0.652
+  },
+  "official_IS_avg": -6.12,
+  "control_IS_avg": -3.3,
+  "official_OOS_avg": -3.79,
+  "control_OOS_avg": 1.97,
+  "oos_beats_ctrl": false,
+  "verdict": "REJECT",
+  "exploratory": false
+ },
+ "ZF_MNQ_15m_F618_IMP": {
+  "lucky_full": {
+   "n_windows": 1844,
+   "n_with_min_trades": 1526,
+   "n_lucky": 18,
+   "frac_all_windows": 0.0098,
+   "frac_of_active": 0.0118
+  },
+  "lucky_IS": {
+   "n_windows": 1124,
+   "n_with_min_trades": 1038,
+   "n_lucky": 18,
+   "frac_all_windows": 0.016,
+   "frac_of_active": 0.0173
+  },
+  "lucky_OOS": {
+   "n_windows": 681,
+   "n_with_min_trades": 449,
+   "n_lucky": 0,
+   "frac_all_windows": 0.0,
+   "frac_of_active": 0.0
+  },
+  "mc": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0,
+    "P_plus500pct": 0.0,
+    "median_end": 1954.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.0206,
+    "P_plus500pct": 0.0,
+    "median_end": 1909.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.1169,
+    "P_plus500pct": 0.0,
+    "median_end": 1860.0
+   }
+  },
+  "boot_p": 1.0,
+  "gates": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "skips_oos": {
+   "setups_armed": 897,
+   "skipped_cap": 327,
+   "skipped_imp": 0,
+   "median_planned_risk_usd": 97.74
+  },
+  "control_IS": {
+   "trades": 847,
+   "net_usd": -1243.13,
+   "avg_trade": -1.47,
+   "pf": 0.951,
+   "win_rate": 0.451
+  },
+  "control_OOS": {
+   "trades": 427,
+   "net_usd": 930.79,
+   "avg_trade": 2.18,
+   "pf": 1.063,
+   "win_rate": 0.473
+  },
+  "official_IS_avg": -3.77,
+  "control_IS_avg": -1.47,
+  "official_OOS_avg": -2.84,
+  "control_OOS_avg": 2.18,
+  "oos_beats_ctrl": false,
+  "verdict": "REJECT",
+  "exploratory": false
+ },
+ "ZF_MNQ_15m_F618_T40": {
+  "lucky_full": {
+   "n_windows": 1844,
+   "n_with_min_trades": 1612,
+   "n_lucky": 487,
+   "frac_all_windows": 0.2641,
+   "frac_of_active": 0.3021
+  },
+  "lucky_IS": {
+   "n_windows": 1124,
+   "n_with_min_trades": 1078,
+   "n_lucky": 262,
+   "frac_all_windows": 0.2331,
+   "frac_of_active": 0.243
+  },
+  "lucky_OOS": {
+   "n_windows": 681,
+   "n_with_min_trades": 495,
+   "n_lucky": 215,
+   "frac_all_windows": 0.3157,
+   "frac_of_active": 0.4343
+  },
+  "mc": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0,
+    "P_plus500pct": 0.0,
+    "median_end": 2027.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.0008,
+    "P_plus500pct": 0.0,
+    "median_end": 2054.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.0158,
+    "P_plus500pct": 0.0,
+    "median_end": 2081.0
+   }
+  },
+  "boot_p": 0.3384830758462077,
+  "gates": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": true,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "skips_oos": {
+   "setups_armed": 897,
+   "skipped_cap": 327,
+   "skipped_imp": 0,
+   "median_planned_risk_usd": 97.74
+  },
+  "control_IS": {
+   "trades": 948,
+   "net_usd": -1431.77,
+   "avg_trade": -1.51,
+   "pf": 0.93,
+   "win_rate": 0.579
+  },
+  "control_OOS": {
+   "trades": 479,
+   "net_usd": 1566.03,
+   "avg_trade": 3.27,
+   "pf": 1.148,
+   "win_rate": 0.67
+  },
+  "official_IS_avg": -4.49,
+  "control_IS_avg": -1.51,
+  "official_OOS_avg": 1.44,
+  "control_OOS_avg": 3.27,
+  "oos_beats_ctrl": false,
+  "verdict": "REJECT",
+  "exploratory": false
+ },
+ "ZF_MNQ_15m_GP_IMP": {
+  "lucky_full": {
+   "n_windows": 1844,
+   "n_with_min_trades": 1522,
+   "n_lucky": 21,
+   "frac_all_windows": 0.0114,
+   "frac_of_active": 0.0138
+  },
+  "lucky_IS": {
+   "n_windows": 1124,
+   "n_with_min_trades": 1034,
+   "n_lucky": 21,
+   "frac_all_windows": 0.0187,
+   "frac_of_active": 0.0203
+  },
+  "lucky_OOS": {
+   "n_windows": 681,
+   "n_with_min_trades": 449,
+   "n_lucky": 0,
+   "frac_all_windows": 0.0,
+   "frac_of_active": 0.0
+  },
+  "mc": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0,
+    "P_plus500pct": 0.0,
+    "median_end": 1957.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.0203,
+    "P_plus500pct": 0.0,
+    "median_end": 1914.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.1148,
+    "P_plus500pct": 0.0,
+    "median_end": 1866.0
+   }
+  },
+  "boot_p": 1.0,
+  "gates": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "skips_oos": {
+   "setups_armed": 856,
+   "skipped_cap": 293,
+   "skipped_imp": 0,
+   "median_planned_risk_usd": 97.46
+  },
+  "control_IS": {
+   "trades": 859,
+   "net_usd": -1871.53,
+   "avg_trade": -2.18,
+   "pf": 0.931,
+   "win_rate": 0.432
+  },
+  "control_OOS": {
+   "trades": 419,
+   "net_usd": -434.79,
+   "avg_trade": -1.04,
+   "pf": 0.971,
+   "win_rate": 0.458
+  },
+  "official_IS_avg": -3.47,
+  "control_IS_avg": -2.18,
+  "official_OOS_avg": -2.63,
+  "control_OOS_avg": -1.04,
+  "oos_beats_ctrl": false,
+  "verdict": "REJECT",
+  "exploratory": false
+ },
+ "ZF_MNQ_15m_GP_T40": {
+  "lucky_full": {
+   "n_windows": 1844,
+   "n_with_min_trades": 1608,
+   "n_lucky": 490,
+   "frac_all_windows": 0.2657,
+   "frac_of_active": 0.3047
+  },
+  "lucky_IS": {
+   "n_windows": 1124,
+   "n_with_min_trades": 1074,
+   "n_lucky": 264,
+   "frac_all_windows": 0.2349,
+   "frac_of_active": 0.2458
+  },
+  "lucky_OOS": {
+   "n_windows": 681,
+   "n_with_min_trades": 495,
+   "n_lucky": 215,
+   "frac_all_windows": 0.3157,
+   "frac_of_active": 0.4343
+  },
+  "mc": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0,
+    "P_plus500pct": 0.0,
+    "median_end": 2025.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.0008,
+    "P_plus500pct": 0.0,
+    "median_end": 2050.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.0159,
+    "P_plus500pct": 0.0,
+    "median_end": 2075.0
+   }
+  },
+  "boot_p": 0.3624318784060797,
+  "gates": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": true,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "skips_oos": {
+   "setups_armed": 856,
+   "skipped_cap": 293,
+   "skipped_imp": 0,
+   "median_planned_risk_usd": 97.46
+  },
+  "control_IS": {
+   "trades": 938,
+   "net_usd": -2947.71,
+   "avg_trade": -3.14,
+   "pf": 0.863,
+   "win_rate": 0.575
+  },
+  "control_OOS": {
+   "trades": 467,
+   "net_usd": -648.8,
+   "avg_trade": -1.39,
+   "pf": 0.945,
+   "win_rate": 0.636
+  },
+  "official_IS_avg": -4.24,
+  "control_IS_avg": -3.14,
+  "official_OOS_avg": 1.28,
+  "control_OOS_avg": -1.39,
+  "oos_beats_ctrl": true,
+  "verdict": "REJECT",
+  "exploratory": false
+ }
+}

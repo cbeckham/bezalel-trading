@@ -1,0 +1,291 @@
+{
+ "n_posts_with_cashtags": 177,
+ "n_asset_rows": 674,
+ "stance_counts_rows": {
+  "prospective_long": 354,
+  "conditional_undefined": 87,
+  "retro_brag": 64,
+  "unclear_excluded": 61,
+  "excluded_macro_index": 54,
+  "conditional_priced_level": 45,
+  "avoid_or_negative": 9
+ },
+ "stance_counts_posts_any": {
+  "conditional_undefined": 21,
+  "prospective_long": 81,
+  "excluded_macro_index": 48,
+  "retro_brag": 22,
+  "unclear_excluded": 17,
+  "conditional_priced_level": 12,
+  "avoid_or_negative": 4
+ },
+ "baskets_total": 81,
+ "baskets_incomplete_excluded": 0,
+ "basket_stats": {
+  "20s_10bps": {
+   "n": 78,
+   "median": -0.0085,
+   "mean": 0.0172,
+   "median_excess_spy": 0.011,
+   "mean_excess_spy": 0.01,
+   "pct_positive": 0.474,
+   "pct_beat_spy": 0.513,
+   "pct_beat_6": 0.474
+  },
+  "20s_25bps": {
+   "n": 78,
+   "median": -0.0115,
+   "mean": 0.0141,
+   "median_excess_spy": 0.011,
+   "mean_excess_spy": 0.01,
+   "pct_positive": 0.474,
+   "pct_beat_spy": 0.513,
+   "pct_beat_6": 0.462
+  },
+  "60s_10bps": {
+   "n": 66,
+   "median": -0.0105,
+   "mean": -0.0252,
+   "median_excess_spy": -0.0732,
+   "mean_excess_spy": -0.0754,
+   "pct_positive": 0.5,
+   "pct_beat_spy": 0.348,
+   "pct_beat_6": 0.455
+  },
+  "60s_25bps": {
+   "n": 66,
+   "median": -0.0134,
+   "mean": -0.0282,
+   "median_excess_spy": -0.0729,
+   "mean_excess_spy": -0.0751,
+   "pct_positive": 0.5,
+   "pct_beat_spy": 0.348,
+   "pct_beat_6": 0.455
+  },
+  "126s_10bps": {
+   "n": 33,
+   "median": -0.0437,
+   "mean": -0.0503,
+   "median_excess_spy": -0.1184,
+   "mean_excess_spy": -0.1497,
+   "pct_positive": 0.455,
+   "pct_beat_spy": 0.333,
+   "pct_beat_6": 0.424
+  },
+  "126s_25bps": {
+   "n": 33,
+   "median": -0.0466,
+   "mean": -0.0531,
+   "median_excess_spy": -0.1181,
+   "mean_excess_spy": -0.1492,
+   "pct_positive": 0.455,
+   "pct_beat_spy": 0.333,
+   "pct_beat_6": 0.394
+  }
+ },
+ "first_call_per_ticker_stats": {
+  "20s_10bps": {
+   "n": 76,
+   "median": 0.0077,
+   "mean": 0.0513,
+   "median_excess_spy": -0.0082,
+   "mean_excess_spy": 0.0441,
+   "pct_positive": 0.526,
+   "pct_beat_spy": 0.487,
+   "pct_beat_6": 0.526
+  },
+  "60s_10bps": {
+   "n": 73,
+   "median": -0.0503,
+   "mean": -0.0086,
+   "median_excess_spy": -0.1036,
+   "mean_excess_spy": -0.0579,
+   "pct_positive": 0.466,
+   "pct_beat_spy": 0.397,
+   "pct_beat_6": 0.438
+  },
+  "126s_10bps": {
+   "n": 47,
+   "median": -0.1021,
+   "mean": -0.0825,
+   "median_excess_spy": -0.2199,
+   "mean_excess_spy": -0.1729,
+   "pct_positive": 0.404,
+   "pct_beat_spy": 0.255,
+   "pct_beat_6": 0.362
+  }
+ },
+ "asset_level_long_stats": {
+  "20s_10bps": {
+   "n": 346,
+   "median": 0.0091,
+   "mean": 0.0456,
+   "median_excess_spy": -0.0082,
+   "mean_excess_spy": 0.0286,
+   "pct_positive": 0.538,
+   "pct_beat_spy": 0.477,
+   "pct_beat_6": 0.523
+  },
+  "60s_10bps": {
+   "n": 294,
+   "median": -0.0594,
+   "mean": -0.0448,
+   "median_excess_spy": -0.0996,
+   "mean_excess_spy": -0.0868,
+   "pct_positive": 0.405,
+   "pct_beat_spy": 0.333,
+   "pct_beat_6": 0.384
+  },
+  "126s_10bps": {
+   "n": 132,
+   "median": -0.1202,
+   "mean": -0.119,
+   "median_excess_spy": -0.1892,
+   "mean_excess_spy": -0.1981,
+   "pct_positive": 0.379,
+   "pct_beat_spy": 0.265,
+   "pct_beat_6": 0.318
+  }
+ },
+ "best3_20d": [
+  {
+   "url": "https://x.com/MrMikeInvesting/status/2050042653589303691",
+   "created_pt": "2026-04-30 19:40 PDT",
+   "tickers": "NBIS",
+   "r20_10": 0.8678,
+   "spy20_10": 0.0496
+  },
+  {
+   "url": "https://x.com/MrMikeInvesting/status/2051484927066009849",
+   "created_pt": "2026-05-04 19:11 PDT",
+   "tickers": "NBIS,SNDK",
+   "r20_10": 0.4407,
+   "spy20_10": 0.0429
+  },
+  {
+   "url": "https://x.com/MrMikeInvesting/status/2055019210305319277",
+   "created_pt": "2026-05-14 13:15 PDT",
+   "tickers": "SNDK,NBIS",
+   "r20_10": 0.3926,
+   "spy20_10": 0.0155
+  }
+ ],
+ "worst3_20d": [
+  {
+   "url": "https://x.com/MrMikeInvesting/status/2066637407827423671",
+   "created_pt": "2026-06-15 14:42 PDT",
+   "tickers": "SPCX,RKLB,ASTS",
+   "r20_10": -0.3609,
+   "spy20_10": -0.0045
+  },
+  {
+   "url": "https://x.com/MrMikeInvesting/status/2065599381546451008",
+   "created_pt": "2026-06-12 17:57 PDT",
+   "tickers": "RKLB,ASTS,PL,RDW,LUNR",
+   "r20_10": -0.3259,
+   "spy20_10": 0.0045
+  },
+  {
+   "url": "https://x.com/MrMikeInvesting/status/2071790685431234899",
+   "created_pt": "2026-06-29 19:59 PDT",
+   "tickers": "TSLA,OUST,CGNX,BB,SYM,NBIS,APLD,CIFR,IREN,RKLB,SPCX,ASTS,BE,TE,OKLO,MP,NOW,DDOG",
+   "r20_10": -0.2852,
+   "spy20_10": -0.0179
+  }
+ ],
+ "unmatured_20d_baskets": 3,
+ "avoid_rows": [
+  {
+   "url": "https://x.com/MrMikeInvesting/status/2074679159025000621",
+   "created_pt": "2026-07-07 19:17 PDT",
+   "ticker": "MU",
+   "r20_10": -0.0124,
+   "spy20_10": 0.0338,
+   "r_to_cut": -0.1189,
+   "spy_to_cut": 0.0344
+  },
+  {
+   "url": "https://x.com/MrMikeInvesting/status/2074679159025000621",
+   "created_pt": "2026-07-07 19:17 PDT",
+   "ticker": "SNDK",
+   "r20_10": -0.1533,
+   "spy20_10": 0.0338,
+   "r_to_cut": -0.3483,
+   "spy_to_cut": 0.0344
+  },
+  {
+   "url": "https://x.com/MrMikeInvesting/status/2038078844071014836",
+   "created_pt": "2026-03-28 19:20 PDT",
+   "ticker": "NVDA",
+   "r20_10": 0.2605,
+   "spy20_10": 0.1096,
+   "r_to_cut": 0.1885,
+   "spy_to_cut": 0.204
+  },
+  {
+   "url": "https://x.com/MrMikeInvesting/status/2038078844071014836",
+   "created_pt": "2026-03-28 19:20 PDT",
+   "ticker": "PLTR",
+   "r20_10": -0.0166,
+   "spy20_10": 0.1096,
+   "r_to_cut": 0.1984,
+   "spy_to_cut": 0.204
+  },
+  {
+   "url": "https://x.com/MrMikeInvesting/status/2038078844071014836",
+   "created_pt": "2026-03-28 19:20 PDT",
+   "ticker": "AMD",
+   "r20_10": 0.5739,
+   "spy20_10": 0.1096,
+   "r_to_cut": 1.3849,
+   "spy_to_cut": 0.204
+  },
+  {
+   "url": "https://x.com/MrMikeInvesting/status/2030316082381172921",
+   "created_pt": "2026-03-07 08:14 PST",
+   "ticker": "HIMS",
+   "r20_10": -0.1617,
+   "spy20_10": -0.01,
+   "r_to_cut": 0.1484,
+   "spy_to_cut": 0.1597
+  },
+  {
+   "url": "https://x.com/MrMikeInvesting/status/2030316082381172921",
+   "created_pt": "2026-03-07 08:14 PST",
+   "ticker": "NVO",
+   "r20_10": -0.0256,
+   "spy20_10": -0.01,
+   "r_to_cut": 0.13,
+   "spy_to_cut": 0.1597
+  },
+  {
+   "url": "https://x.com/MrMikeInvesting/status/2026270409599901842",
+   "created_pt": "2026-02-24 04:18 PST",
+   "ticker": "AMD",
+   "r20_10": -0.0315,
+   "spy20_10": -0.0414,
+   "r_to_cut": 1.3096,
+   "spy_to_cut": 0.1333
+  },
+  {
+   "url": "https://x.com/MrMikeInvesting/status/2026270409599901842",
+   "created_pt": "2026-02-24 04:18 PST",
+   "ticker": "META",
+   "r20_10": -0.0645,
+   "spy20_10": -0.0414,
+   "r_to_cut": -0.0023,
+   "spy_to_cut": 0.1333
+  }
+ ],
+ "conditional_priced": {
+  "n": 45,
+  "filled": 13,
+  "not_filled": 28,
+  "censored": 4,
+  "filled_r20_median": 0.0995,
+  "filled_excess20_median": 0.027,
+  "n_filled_20_mature": 4
+ },
+ "missing_price_tickers": [],
+ "targets_n": 34
+}

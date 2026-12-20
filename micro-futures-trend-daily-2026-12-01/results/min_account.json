@@ -1,0 +1,18 @@
+{
+ "LS_F": {
+  "break_even_min": 50000,
+  "robust_min": 100000
+ },
+ "LS_noF": {
+  "break_even_min": 50000,
+  "robust_min": 100000
+ },
+ "LO_F": {
+  "break_even_min": 100000,
+  "robust_min": null
+ },
+ "LO_noF": {
+  "break_even_min": 100000,
+  "robust_min": 100000
+ }
+}

@@ -1,0 +1,18 @@
+{
+  "cutoff": "2026-11-04",
+  "common_start": "1993-01-29",
+  "common_end": "2026-11-04",
+  "n": 8497,
+  "vix_source": "CBOE official daily VIX_History.csv (cdn.cboe.com)",
+  "vix_url": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+  "vix_page": "https://www.cboe.com/tradable_products/vix/vix_historical_data",
+  "vix_note": "Uses official CBOE daily CLOSE (index levels), NOT VIX futures SOQ settlement. Yahoo close \u2248 CBOE on most days; engine uses CBOE.",
+  "methodology_caveat": "Modern VIX (SPX) launched Sep 22 2003; CBOE back-calculated series to Jan 1990. Pre-2003 values are reconstructed modern methodology, NOT live VXO/OEX original prints. VXO is the original OEX series.",
+  "primary_rule": "severity latch: flat->base@>=entry->panic@>=panic; panic HOLDS w_hi until VIX<=exit (no 100->50 downgrade)",
+  "dynamic_variant": "V_dynamic_resize_* explicitly allows 100<->50 while long (old v1 behavior)",
+  "spy_source": "Yahoo Finance SPY OHLC; total return via AdjClose/Close factor",
+  "execution": "VIX close signal -> next SPY regular open; regime-only trades; pretax",
+  "flat6": "Hypothetical constant 6% APY \u2014 not historically available as a seamless RH savings transfer",
+  "nov4_vix_cboe": 16.61,
+  "nov4_spy_raw": 766.8099975585938
+}

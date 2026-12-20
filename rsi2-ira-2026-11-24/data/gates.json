@@ -1,0 +1,43 @@
+{
+  "verdict": "REJECT",
+  "gate_a": {
+    "cagr_edge_vs_m200_pp": -3.586357245776517,
+    "cagr_pass": false,
+    "sharpe_pass": true,
+    "last5_sharpe_pass": true,
+    "pass": false
+  },
+  "gate_b": {
+    "sharpe_pass": false,
+    "dd_pass": true,
+    "dd_gap_pp": 25.583026986480217,
+    "pass": false
+  },
+  "gate_c": {
+    "thresholds_passing": 0,
+    "threshold_detail": {
+      "5": {
+        "oos_sharpe": 0.5239272176939737,
+        "pass": false
+      },
+      "10": {
+        "oos_sharpe": 0.6758857149466658,
+        "pass": false
+      },
+      "15": {
+        "oos_sharpe": 0.7099814886544912,
+        "pass": false
+      }
+    },
+    "threshold_pass": false,
+    "cost_stress_cagr": 0.05539610612105972,
+    "cost_stress_pass": false,
+    "pass": false
+  },
+  "gate_d": {
+    "better_benchmark_cagr": 0.14280203087889176,
+    "cagr_advantage_vs_better": -0.08379734706788211,
+    "dollar_edge_approx_annual": -678.7585112498451,
+    "pass": false
+  }
+}

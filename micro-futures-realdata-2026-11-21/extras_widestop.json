@@ -1,0 +1,638 @@
+{
+ "W_ORB_MES_S100": {
+  "lucky_full": {
+   "n_windows": 1842,
+   "n_with_min_trades": 1842,
+   "n_lucky": 780,
+   "frac_all_windows": 0.4235,
+   "frac_of_active": 0.4235
+  },
+  "lucky_IS": {
+   "n_windows": 1123,
+   "n_with_min_trades": 1123,
+   "n_lucky": 423,
+   "frac_all_windows": 0.3767,
+   "frac_of_active": 0.3767
+  },
+  "lucky_OOS": {
+   "n_windows": 680,
+   "n_with_min_trades": 680,
+   "n_lucky": 357,
+   "frac_all_windows": 0.525,
+   "frac_of_active": 0.525
+  },
+  "mc_40sess_2000": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0,
+    "P_plus500pct": 0.0,
+    "median_end": 2046.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.0374,
+    "P_plus500pct": 0.0,
+    "median_end": 2091.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.1433,
+    "P_plus500pct": 0.0,
+    "median_end": 2133.0
+   }
+  },
+  "boot_p": 0.32623368831558425,
+  "gates": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": true,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  }
+ },
+ "W_ORB_MES_S120": {
+  "lucky_full": {
+   "n_windows": 1842,
+   "n_with_min_trades": 1842,
+   "n_lucky": 844,
+   "frac_all_windows": 0.4582,
+   "frac_of_active": 0.4582
+  },
+  "lucky_IS": {
+   "n_windows": 1123,
+   "n_with_min_trades": 1123,
+   "n_lucky": 440,
+   "frac_all_windows": 0.3918,
+   "frac_of_active": 0.3918
+  },
+  "lucky_OOS": {
+   "n_windows": 680,
+   "n_with_min_trades": 680,
+   "n_lucky": 402,
+   "frac_all_windows": 0.5912,
+   "frac_of_active": 0.5912
+  },
+  "mc_40sess_2000": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0004,
+    "P_plus500pct": 0.0,
+    "median_end": 2099.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.0448,
+    "P_plus500pct": 0.0,
+    "median_end": 2199.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.1475,
+    "P_plus500pct": 0.0,
+    "median_end": 2290.0
+   }
+  },
+  "boot_p": 0.17329133543322833,
+  "gates": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": true,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  }
+ },
+ "W_ORB_MNQ_S100": {
+  "lucky_full": {
+   "n_windows": 1844,
+   "n_with_min_trades": 1844,
+   "n_lucky": 902,
+   "frac_all_windows": 0.4892,
+   "frac_of_active": 0.4892
+  },
+  "lucky_IS": {
+   "n_windows": 1124,
+   "n_with_min_trades": 1124,
+   "n_lucky": 584,
+   "frac_all_windows": 0.5196,
+   "frac_of_active": 0.5196
+  },
+  "lucky_OOS": {
+   "n_windows": 681,
+   "n_with_min_trades": 681,
+   "n_lucky": 279,
+   "frac_all_windows": 0.4097,
+   "frac_of_active": 0.4097
+  },
+  "mc_40sess_2000": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0002,
+    "P_plus500pct": 0.0,
+    "median_end": 1924.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.0842,
+    "P_plus500pct": 0.0,
+    "median_end": 1848.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.2453,
+    "P_plus500pct": 0.0,
+    "median_end": 1732.0
+   }
+  },
+  "boot_p": 1.0,
+  "gates": {
+   "is_net_pos": true,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  }
+ },
+ "W_ORB_MNQ_S120": {
+  "lucky_full": {
+   "n_windows": 1844,
+   "n_with_min_trades": 1844,
+   "n_lucky": 1036,
+   "frac_all_windows": 0.5618,
+   "frac_of_active": 0.5618
+  },
+  "lucky_IS": {
+   "n_windows": 1124,
+   "n_with_min_trades": 1124,
+   "n_lucky": 647,
+   "frac_all_windows": 0.5756,
+   "frac_of_active": 0.5756
+  },
+  "lucky_OOS": {
+   "n_windows": 681,
+   "n_with_min_trades": 681,
+   "n_lucky": 350,
+   "frac_all_windows": 0.514,
+   "frac_of_active": 0.514
+  },
+  "mc_40sess_2000": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.001,
+    "P_plus500pct": 0.0,
+    "median_end": 1987.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.0907,
+    "P_plus500pct": 0.0,
+    "median_end": 1975.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.2429,
+    "P_plus500pct": 0.0,
+    "median_end": 1886.0
+   }
+  },
+  "boot_p": 1.0,
+  "gates": {
+   "is_net_pos": true,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  }
+ },
+ "W_PAT_MES_S100": {
+  "lucky_full": {
+   "n_windows": 1842,
+   "n_with_min_trades": 1260,
+   "n_lucky": 471,
+   "frac_all_windows": 0.2557,
+   "frac_of_active": 0.3738
+  },
+  "lucky_IS": {
+   "n_windows": 1123,
+   "n_with_min_trades": 782,
+   "n_lucky": 283,
+   "frac_all_windows": 0.252,
+   "frac_of_active": 0.3619
+  },
+  "lucky_OOS": {
+   "n_windows": 680,
+   "n_with_min_trades": 467,
+   "n_lucky": 188,
+   "frac_all_windows": 0.2765,
+   "frac_of_active": 0.4026
+  },
+  "mc_40sess_2000": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0,
+    "P_plus500pct": 0.0,
+    "median_end": 2014.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.0007,
+    "P_plus500pct": 0.0,
+    "median_end": 2028.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.0138,
+    "P_plus500pct": 0.0,
+    "median_end": 2042.0
+   }
+  },
+  "boot_p": 1.0,
+  "gates": {
+   "is_net_pos": true,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  }
+ },
+ "W_PAT_MES_S120": {
+  "lucky_full": {
+   "n_windows": 1842,
+   "n_with_min_trades": 1257,
+   "n_lucky": 461,
+   "frac_all_windows": 0.2503,
+   "frac_of_active": 0.3667
+  },
+  "lucky_IS": {
+   "n_windows": 1123,
+   "n_with_min_trades": 779,
+   "n_lucky": 272,
+   "frac_all_windows": 0.2422,
+   "frac_of_active": 0.3492
+  },
+  "lucky_OOS": {
+   "n_windows": 680,
+   "n_with_min_trades": 467,
+   "n_lucky": 189,
+   "frac_all_windows": 0.2779,
+   "frac_of_active": 0.4047
+  },
+  "mc_40sess_2000": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0,
+    "P_plus500pct": 0.0,
+    "median_end": 2016.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.0011,
+    "P_plus500pct": 0.0,
+    "median_end": 2031.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.0218,
+    "P_plus500pct": 0.0,
+    "median_end": 2047.0
+   }
+  },
+  "boot_p": 1.0,
+  "gates": {
+   "is_net_pos": true,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  }
+ },
+ "W_PAT_MNQ_S100": {
+  "lucky_full": {
+   "n_windows": 1844,
+   "n_with_min_trades": 1632,
+   "n_lucky": 801,
+   "frac_all_windows": 0.4344,
+   "frac_of_active": 0.4908
+  },
+  "lucky_IS": {
+   "n_windows": 1124,
+   "n_with_min_trades": 1033,
+   "n_lucky": 503,
+   "frac_all_windows": 0.4475,
+   "frac_of_active": 0.4869
+  },
+  "lucky_OOS": {
+   "n_windows": 681,
+   "n_with_min_trades": 560,
+   "n_lucky": 259,
+   "frac_all_windows": 0.3803,
+   "frac_of_active": 0.4625
+  },
+  "mc_40sess_2000": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0,
+    "P_plus500pct": 0.0,
+    "median_end": 1990.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.0042,
+    "P_plus500pct": 0.0,
+    "median_end": 1980.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.0441,
+    "P_plus500pct": 0.0,
+    "median_end": 1970.0
+   }
+  },
+  "boot_p": 1.0,
+  "gates": {
+   "is_net_pos": true,
+   "is_net_2x_pos": true,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  }
+ },
+ "W_PAT_MNQ_S120": {
+  "lucky_full": {
+   "n_windows": 1844,
+   "n_with_min_trades": 1632,
+   "n_lucky": 766,
+   "frac_all_windows": 0.4154,
+   "frac_of_active": 0.4694
+  },
+  "lucky_IS": {
+   "n_windows": 1124,
+   "n_with_min_trades": 1033,
+   "n_lucky": 480,
+   "frac_all_windows": 0.427,
+   "frac_of_active": 0.4647
+  },
+  "lucky_OOS": {
+   "n_windows": 681,
+   "n_with_min_trades": 560,
+   "n_lucky": 247,
+   "frac_all_windows": 0.3627,
+   "frac_of_active": 0.4411
+  },
+  "mc_40sess_2000": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0,
+    "P_plus500pct": 0.0,
+    "median_end": 1983.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.0079,
+    "P_plus500pct": 0.0,
+    "median_end": 1966.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.0607,
+    "P_plus500pct": 0.0,
+    "median_end": 1949.0
+   }
+  },
+  "boot_p": 1.0,
+  "gates": {
+   "is_net_pos": true,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  }
+ },
+ "W_ORBV_MES_S100": {
+  "lucky_full": {
+   "n_windows": 1842,
+   "n_with_min_trades": 1842,
+   "n_lucky": 840,
+   "frac_all_windows": 0.456,
+   "frac_of_active": 0.456
+  },
+  "lucky_IS": {
+   "n_windows": 1123,
+   "n_with_min_trades": 1123,
+   "n_lucky": 530,
+   "frac_all_windows": 0.472,
+   "frac_of_active": 0.472
+  },
+  "lucky_OOS": {
+   "n_windows": 680,
+   "n_with_min_trades": 680,
+   "n_lucky": 305,
+   "frac_all_windows": 0.4485,
+   "frac_of_active": 0.4485
+  },
+  "mc_40sess_2000": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0004,
+    "P_plus500pct": 0.0,
+    "median_end": 1942.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.0542,
+    "P_plus500pct": 0.0,
+    "median_end": 1884.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.1929,
+    "P_plus500pct": 0.0,
+    "median_end": 1822.0
+   }
+  },
+  "boot_p": 1.0,
+  "gates": {
+   "is_net_pos": true,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  }
+ },
+ "W_ORBV_MES_S120": {
+  "lucky_full": {
+   "n_windows": 1842,
+   "n_with_min_trades": 1842,
+   "n_lucky": 819,
+   "frac_all_windows": 0.4446,
+   "frac_of_active": 0.4446
+  },
+  "lucky_IS": {
+   "n_windows": 1123,
+   "n_with_min_trades": 1123,
+   "n_lucky": 501,
+   "frac_all_windows": 0.4461,
+   "frac_of_active": 0.4461
+  },
+  "lucky_OOS": {
+   "n_windows": 680,
+   "n_with_min_trades": 680,
+   "n_lucky": 307,
+   "frac_all_windows": 0.4515,
+   "frac_of_active": 0.4515
+  },
+  "mc_40sess_2000": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0004,
+    "P_plus500pct": 0.0,
+    "median_end": 1972.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.0636,
+    "P_plus500pct": 0.0,
+    "median_end": 1944.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.212,
+    "P_plus500pct": 0.0,
+    "median_end": 1908.0
+   }
+  },
+  "boot_p": 1.0,
+  "gates": {
+   "is_net_pos": true,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  }
+ },
+ "W_ORBV_MNQ_S100": {
+  "lucky_full": {
+   "n_windows": 1844,
+   "n_with_min_trades": 1844,
+   "n_lucky": 890,
+   "frac_all_windows": 0.4826,
+   "frac_of_active": 0.4826
+  },
+  "lucky_IS": {
+   "n_windows": 1124,
+   "n_with_min_trades": 1124,
+   "n_lucky": 592,
+   "frac_all_windows": 0.5267,
+   "frac_of_active": 0.5267
+  },
+  "lucky_OOS": {
+   "n_windows": 681,
+   "n_with_min_trades": 681,
+   "n_lucky": 267,
+   "frac_all_windows": 0.3921,
+   "frac_of_active": 0.3921
+  },
+  "mc_40sess_2000": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0002,
+    "P_plus500pct": 0.0,
+    "median_end": 1911.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.0689,
+    "P_plus500pct": 0.0,
+    "median_end": 1822.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.2232,
+    "P_plus500pct": 0.0,
+    "median_end": 1732.0
+   }
+  },
+  "boot_p": 1.0,
+  "gates": {
+   "is_net_pos": true,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  }
+ },
+ "W_ORBV_MNQ_S120": {
+  "lucky_full": {
+   "n_windows": 1844,
+   "n_with_min_trades": 1844,
+   "n_lucky": 956,
+   "frac_all_windows": 0.5184,
+   "frac_of_active": 0.5184
+  },
+  "lucky_IS": {
+   "n_windows": 1124,
+   "n_with_min_trades": 1124,
+   "n_lucky": 636,
+   "frac_all_windows": 0.5658,
+   "frac_of_active": 0.5658
+  },
+  "lucky_OOS": {
+   "n_windows": 681,
+   "n_with_min_trades": 681,
+   "n_lucky": 289,
+   "frac_all_windows": 0.4244,
+   "frac_of_active": 0.4244
+  },
+  "mc_40sess_2000": {
+   "n1": {
+    "n_contracts": 1,
+    "P_ruin_lt500": 0.0007,
+    "P_plus500pct": 0.0,
+    "median_end": 1916.0
+   },
+   "n2": {
+    "n_contracts": 2,
+    "P_ruin_lt500": 0.0919,
+    "P_plus500pct": 0.0,
+    "median_end": 1831.0
+   },
+   "n3": {
+    "n_contracts": 3,
+    "P_ruin_lt500": 0.2452,
+    "P_plus500pct": 0.0,
+    "median_end": 1747.0
+   }
+  },
+  "boot_p": 1.0,
+  "gates": {
+   "is_net_pos": true,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  }
+ }
+}

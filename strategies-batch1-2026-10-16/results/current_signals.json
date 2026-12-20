@@ -1,0 +1,48 @@
+{
+ "S1_real_yield_switch": {
+  "as_of_close": "2026-10-16",
+  "target_weights": {
+   "CASH": 1.0
+  },
+  "last_flip": "2026-07-31"
+ },
+ "S2_vol_target_qqq": {
+  "as_of_close": "2026-10-16",
+  "target_weights": {
+   "QQQ": 0.922,
+   "CASH": 0.078
+  },
+  "last_flip": "2026-09-11"
+ },
+ "S3_xlk_trend": {
+  "as_of_close": "2026-10-16",
+  "target_weights": {
+   "XLK": 1.0
+  },
+  "last_flip": "2025-05-30"
+ },
+ "S4_sector_momentum": {
+  "as_of_close": "2026-10-16",
+  "target_weights": {
+   "XLB": 0.25,
+   "XLE": 0.25,
+   "XLK": 0.25,
+   "XLV": 0.25
+  },
+  "last_flip": "2026-08-31"
+ },
+ "S5_xlf_rate_tilt": {
+  "as_of_close": "2026-10-16",
+  "target_weights": {
+   "XLF": 1.0
+  },
+  "last_flip": "2026-07-31"
+ },
+ "S6_dual_momentum": {
+  "as_of_close": "2026-10-16",
+  "target_weights": {
+   "SPY": 1.0
+  },
+  "last_flip": "2026-09-30"
+ }
+}

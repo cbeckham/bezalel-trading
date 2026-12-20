@@ -1,0 +1,6 @@
+{
+ "trial": "ONH_MNQ_5m_FAIL_VOL_R3",
+ "reason": "highest IS net $ among volume 1-contract trials with IS trades>=200 and IS net>0",
+ "eligible": true,
+ "frozen_at": "2026-11-21T19:02:14.383819-08:00"
+}

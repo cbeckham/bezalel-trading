@@ -1,0 +1,36 @@
+{
+ "SPX_dk": {
+  "source": "Dukascopy m1 bid (free, dukascopy-node)",
+  "files": 47,
+  "first": "2023-01-03 09:30:00-05:00",
+  "last": "2026-11-20 15:55:00-05:00",
+  "sessions": 968,
+  "bars": 75477,
+  "sha256": "e40ea370260e9696a72c40801e3786f9988bfd3d10fedb411b2c8ff6253b0302"
+ },
+ "NDX_dk": {
+  "source": "Dukascopy m1 bid (free, dukascopy-node)",
+  "files": 47,
+  "first": "2023-01-03 09:30:00-05:00",
+  "last": "2026-11-20 15:55:00-05:00",
+  "sessions": 968,
+  "bars": 75493,
+  "sha256": "765a51689a43ce7003d6769d93fcd6108bce9bac8515eb1a8a1e675eef7e8cfe"
+ },
+ "ES_yf": {
+  "source": "Yahoo Finance via yfinance 1.8.0, continuous front month, 5m, pulled 2026-11-21",
+  "first": "2026-09-14 09:30:00-04:00",
+  "last": "2026-11-20 15:55:00-05:00",
+  "sessions": 50,
+  "bars": 3899,
+  "sha256": "b44ed1183595688f03b02d7e25743f9fcf198c455bb7fe8ffc4aab6f709261d8"
+ },
+ "NQ_yf": {
+  "source": "Yahoo Finance via yfinance 1.8.0, continuous front month, 5m, pulled 2026-11-21",
+  "first": "2026-09-14 09:30:00-04:00",
+  "last": "2026-11-20 15:55:00-05:00",
+  "sessions": 50,
+  "bars": 3899,
+  "sha256": "1fa7f80fcae8e758e2429d7637ad51f2561ca1669beaaf285c07f4e8bd00f4e6"
+ }
+}

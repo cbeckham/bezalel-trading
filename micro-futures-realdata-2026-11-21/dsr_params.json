@@ -1,0 +1,168 @@
+{
+ "sr0_daily_threshold": 0.1554032791861741,
+ "N": 16,
+ "boot_p": {
+  "R2_MES_NF": 0.25563721813909307,
+  "R2_MES_TOD": 0.4406779661016949,
+  "R2_MES_RV": 1.0,
+  "R2_MNQ_NF": 0.23183840807959602,
+  "R2_MNQ_TOD": 1.0,
+  "R2_MNQ_RV": 1.0,
+  "R5_MES_NF": 1.0,
+  "R5_MES_RV12": 1.0,
+  "R5_MES_RV10": 1.0,
+  "R5_MNQ_NF": 1.0,
+  "R5_MNQ_RV12": 1.0,
+  "R5_MNQ_RV10": 1.0,
+  "R7_MES_T30": 1.0,
+  "R7_MES_T20": 1.0,
+  "R7_MNQ_T30": 1.0,
+  "R7_MNQ_T20": 1.0
+ },
+ "gates": {
+  "R2_MES_NF": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": true,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "R2_MES_TOD": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": true,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "R2_MES_RV": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "R2_MNQ_NF": {
+   "is_net_pos": true,
+   "is_net_2x_pos": false,
+   "oos_net_pos": true,
+   "oos_net_2x_pos": true,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "R2_MNQ_TOD": {
+   "is_net_pos": true,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "R2_MNQ_RV": {
+   "is_net_pos": true,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "R5_MES_NF": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "R5_MES_RV12": {
+   "is_net_pos": true,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "R5_MES_RV10": {
+   "is_net_pos": true,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "R5_MNQ_NF": {
+   "is_net_pos": true,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "R5_MNQ_RV12": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "R5_MNQ_RV10": {
+   "is_net_pos": true,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "R7_MES_T30": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "R7_MES_T20": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "R7_MNQ_T30": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "R7_MNQ_T20": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  }
+ }
+}

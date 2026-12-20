@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Secrets / local config
+.env
+*.env
+secrets/
+
+# Caches and binary intermediates
+*.pkl
+*.npz
+.trial_ledger.lock
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

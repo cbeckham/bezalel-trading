@@ -1,0 +1,1057 @@
+{
+ "F1": {
+  "exit_lt14_text_10bps": {
+   "start": "1993-01-29",
+   "end": "2026-11-04",
+   "end_value": 6560.28,
+   "cagr": 0.0595,
+   "total_return": 6.0491,
+   "max_dd": -0.5045,
+   "trades": 25
+  },
+  "exit_lt14_text_25bps": {
+   "start": "1993-01-29",
+   "end": "2026-11-04",
+   "end_value": 6416.59,
+   "cagr": 0.0589,
+   "total_return": 5.8947,
+   "max_dd": -0.506,
+   "trades": 25
+  },
+  "exit_le15_chartapprox_10bps": {
+   "start": "1993-01-29",
+   "end": "2026-11-04",
+   "end_value": 6944.56,
+   "cagr": 0.0613,
+   "total_return": 6.462,
+   "max_dd": -0.506,
+   "trades": 37
+  },
+  "exit_le15_chartapprox_25bps": {
+   "start": "1993-01-29",
+   "end": "2026-11-04",
+   "end_value": 6725.76,
+   "cagr": 0.0603,
+   "total_return": 6.2269,
+   "max_dd": -0.5076,
+   "trades": 37
+  },
+  "exit_le15.5_chartband_10bps": {
+   "start": "1993-01-29",
+   "end": "2026-11-04",
+   "end_value": 6138.35,
+   "cagr": 0.0575,
+   "total_return": 5.5957,
+   "max_dd": -0.5114,
+   "trades": 43
+  },
+  "exit_le15.5_chartband_25bps": {
+   "start": "1993-01-29",
+   "end": "2026-11-04",
+   "end_value": 5918.22,
+   "cagr": 0.0563,
+   "total_return": 5.3592,
+   "max_dd": -0.513,
+   "trades": 43
+  },
+  "entry30_exit_lt14_10bps (Oct16 variant)": {
+   "start": "1993-01-29",
+   "end": "2026-11-04",
+   "end_value": 7740.02,
+   "cagr": 0.0647,
+   "total_return": 7.3167,
+   "max_dd": -0.497,
+   "trades": 21
+  },
+  "SPY_buyhold": {
+   "start": "1993-01-29",
+   "end": "2026-11-04",
+   "end_value": 29618.07,
+   "cagr": 0.1079,
+   "total_return": 30.8248,
+   "max_dd": -0.5519,
+   "trades": 1
+  },
+  "flat6_end": 6655.76,
+  "assumption": "50% SPY at VIX close>=25, 100% at >=45, exit 100% when VIX close <14 (text) ; next open"
+ },
+ "F2": {
+  "data": "CNN dataviz graphdata endpoint (public), fetched 2026-11-05; first point 2020-08-31 value 50.0; 1552 daily points",
+  "cnn_rating_labels_10bps": {
+   "start": "2020-09-01",
+   "end": "2026-11-04",
+   "end_value": 1863.94,
+   "cagr": 0.1191,
+   "total_return": 1.0028,
+   "max_dd": -0.245,
+   "trades": 13
+  },
+  "cnn_rating_labels_25bps": {
+   "start": "2020-09-01",
+   "end": "2026-11-04",
+   "end_value": 1827.95,
+   "cagr": 0.1155,
+   "total_return": 0.9641,
+   "max_dd": -0.245,
+   "trades": 13
+  },
+  "cnn_rating_labels_pct_days_invested": 0.675,
+  "cnn_rating_labels_post_2026-10-18": {
+   "invested_at_cutoff": true,
+   "ret_from_2026-10-19_open": null
+  },
+  "numeric_le25_ge75_10bps": {
+   "start": "2020-09-01",
+   "end": "2026-11-04",
+   "end_value": 1863.94,
+   "cagr": 0.1191,
+   "total_return": 1.0028,
+   "max_dd": -0.245,
+   "trades": 13
+  },
+  "numeric_le25_ge75_25bps": {
+   "start": "2020-09-01",
+   "end": "2026-11-04",
+   "end_value": 1827.95,
+   "cagr": 0.1155,
+   "total_return": 0.9641,
+   "max_dd": -0.245,
+   "trades": 13
+  },
+  "numeric_le25_ge75_pct_days_invested": 0.675,
+  "numeric_le25_ge75_post_2026-10-18": {
+   "invested_at_cutoff": true,
+   "ret_from_2026-10-19_open": null
+  },
+  "SPY_buyhold": {
+   "start": "2020-09-01",
+   "end": "2026-11-04",
+   "end_value": 2216.02,
+   "cagr": 0.1509,
+   "total_return": 1.3811,
+   "max_dd": -0.245,
+   "trades": 1
+  },
+  "flat6_end": 1333.6,
+  "caveat": "Short sample (~6y), one regime; thresholds are CNN band labels, author image marks zones not numbers; holdout after 2026-10-18 is 12 sessions"
+ },
+ "F3": {
+  "summary": [
+   {
+    "kind": "independent_cd252",
+    "label": "ge40",
+    "n": 9,
+    "hit_rate": 0.3333,
+    "median_ret": 0.2409,
+    "worst": -0.1467,
+    "n_pre_author": 9,
+    "hit_rate_pre": 0.3333,
+    "n_post_author": 0,
+    "hit_rate_post": null,
+    "author_claim_95pct": 0.95
+   },
+   {
+    "kind": "independent_cd252",
+    "label": "strict_gt40",
+    "n": 9,
+    "hit_rate": 0.3333,
+    "median_ret": 0.2409,
+    "worst": -0.1467,
+    "n_pre_author": 9,
+    "hit_rate_pre": 0.3333,
+    "n_post_author": 0,
+    "hit_rate_post": null,
+    "author_claim_95pct": 0.95
+   },
+   {
+    "kind": "overlapping_cd63",
+    "label": "ge40",
+    "n": 12,
+    "hit_rate": 0.4167,
+    "median_ret": 0.2761,
+    "worst": -0.1467,
+    "n_pre_author": 12,
+    "hit_rate_pre": 0.4167,
+    "n_post_author": 0,
+    "hit_rate_post": null,
+    "author_claim_95pct": 0.95
+   },
+   {
+    "kind": "overlapping_cd63",
+    "label": "strict_gt40",
+    "n": 12,
+    "hit_rate": 0.4167,
+    "median_ret": 0.2761,
+    "worst": -0.1467,
+    "n_pre_author": 12,
+    "hit_rate_pre": 0.4167,
+    "n_post_author": 0,
+    "hit_rate_post": null,
+    "author_claim_95pct": 0.95
+   }
+  ],
+  "indep_strict_events": [
+   {
+    "event": "1998-08-31",
+    "mature": true,
+    "ret": 0.3917,
+    "hit_30": true
+   },
+   {
+    "event": "2001-09-17",
+    "mature": true,
+    "ret": -0.1467,
+    "hit_30": false
+   },
+   {
+    "event": "2002-09-19",
+    "mature": true,
+    "ret": 0.2409,
+    "hit_30": false
+   },
+   {
+    "event": "2008-09-29",
+    "mature": true,
+    "ret": -0.0419,
+    "hit_30": false
+   },
+   {
+    "event": "2010-05-07",
+    "mature": true,
+    "ret": 0.1818,
+    "hit_30": false
+   },
+   {
+    "event": "2011-08-08",
+    "mature": true,
+    "ret": 0.2563,
+    "hit_30": false
+   },
+   {
+    "event": "2015-08-24",
+    "mature": true,
+    "ret": 0.1447,
+    "hit_30": false
+   },
+   {
+    "event": "2020-02-28",
+    "mature": true,
+    "ret": 0.3308,
+    "hit_30": true
+   },
+   {
+    "event": "2025-04-04",
+    "mature": true,
+    "ret": 0.3977,
+    "hit_30": true
+   }
+  ]
+ },
+ "F3_calendar": {
+  "april_relief_SPY_Mar31_to_Apr30": 0.1051,
+  "vix_max_close_May1_Jun30": 22.22,
+  "vix_max_close_2026_ytd": 31.05,
+  "vix_max_close_date": "2026-03-27"
+ },
+ "events": [
+  {
+   "post": "https://x.com/MrMikeInvesting/status/2032871478534844830",
+   "created_utc": "2026-03-14T17:28:24.000Z",
+   "created_pt": "2026-03-14 10:28 PDT",
+   "ticker": "SPY",
+   "entry_open": "2026-03-16",
+   "note": "F4 McClellan/RSI most oversold; claim next 30 calendar days",
+   "20s_10bps": 0.0398,
+   "20s_10bps_SPY": 0.0398,
+   "20s_10bps_6pct": 0.0046,
+   "20s_25bps": 0.0367,
+   "20s_25bps_SPY": 0.0367,
+   "20s_25bps_6pct": 0.0046,
+   "60s_10bps": 0.0861,
+   "60s_10bps_SPY": 0.0861,
+   "60s_10bps_6pct": 0.0138,
+   "60s_25bps": 0.0829,
+   "60s_25bps_SPY": 0.0829,
+   "60s_25bps_6pct": 0.0138,
+   "126s_10bps": 0.1369,
+   "126s_10bps_SPY": 0.1369,
+   "126s_10bps_6pct": 0.0296,
+   "126s_25bps": 0.1335,
+   "126s_25bps_SPY": 0.1335,
+   "126s_25bps_6pct": 0.0296,
+   "to_cutoff": 0.1562,
+   "maxdd_from_entry_to_cutoff": -0.0559
+  },
+  {
+   "post": "https://x.com/MrMikeInvesting/status/2036628990551539765",
+   "created_utc": "2026-03-25T02:19:24.000Z",
+   "created_pt": "2026-03-24 19:19 PDT",
+   "ticker": "MSFT",
+   "entry_open": "2026-03-25",
+   "note": "F7 MSFT at 200SMA generational buy",
+   "20s_10bps": 0.1008,
+   "20s_10bps_SPY": 0.0734,
+   "20s_10bps_6pct": 0.0046,
+   "20s_25bps": 0.0975,
+   "20s_25bps_SPY": 0.0702,
+   "20s_25bps_6pct": 0.0046,
+   "60s_10bps": -0.0253,
+   "60s_10bps_SPY": 0.1308,
+   "60s_10bps_6pct": 0.0143,
+   "60s_25bps": -0.0282,
+   "60s_25bps_SPY": 0.1274,
+   "60s_25bps_6pct": 0.0143,
+   "126s_10bps": 0.3238,
+   "126s_10bps_SPY": 0.1683,
+   "126s_10bps_6pct": 0.0296,
+   "126s_25bps": 0.3198,
+   "126s_25bps_SPY": 0.1648,
+   "126s_25bps_6pct": 0.0296,
+   "to_cutoff": 0.4806,
+   "maxdd_from_entry_to_cutoff": -0.0715
+  },
+  {
+   "post": "https://x.com/MrMikeInvesting/status/2094623792488157457",
+   "created_utc": "2026-09-01T03:10:03.000Z",
+   "created_pt": "2026-08-31 20:10 PDT",
+   "ticker": "VST",
+   "entry_open": "2026-09-01",
+   "note": "F7 VST at 200EMA no brainer",
+   "20s_10bps": 0.0132,
+   "20s_10bps_SPY": 0.0013,
+   "20s_10bps_6pct": 0.0046,
+   "20s_25bps": 0.0101,
+   "20s_25bps_SPY": -0.0017,
+   "20s_25bps_6pct": 0.0046,
+   "60s_10bps": "unmatured",
+   "60s_25bps": "unmatured",
+   "126s_10bps": "unmatured",
+   "126s_25bps": "unmatured",
+   "to_cutoff": -0.1173,
+   "maxdd_from_entry_to_cutoff": -0.1395
+  },
+  {
+   "post": "https://x.com/MrMikeInvesting/status/2034824079480389714",
+   "created_utc": "2026-03-20T02:47:20.000Z",
+   "created_pt": "2026-03-19 19:47 PDT",
+   "ticker": "SPY",
+   "entry_open": "2026-03-20",
+   "note": "F8 Mar19 ET intern bottom ~645",
+   "20s_10bps": 0.0774,
+   "20s_10bps_SPY": 0.0774,
+   "20s_10bps_6pct": 0.005,
+   "20s_25bps": 0.0741,
+   "20s_25bps_SPY": 0.0741,
+   "20s_25bps_6pct": 0.005,
+   "60s_10bps": 0.1406,
+   "60s_10bps_SPY": 0.1406,
+   "60s_10bps_6pct": 0.0141,
+   "60s_25bps": 0.1372,
+   "60s_25bps_SPY": 0.1372,
+   "60s_25bps_6pct": 0.0141,
+   "126s_10bps": 0.1818,
+   "126s_10bps_SPY": 0.1818,
+   "126s_10bps_6pct": 0.03,
+   "126s_25bps": 0.1783,
+   "126s_25bps_SPY": 0.1783,
+   "126s_25bps_6pct": 0.03,
+   "to_cutoff": 0.1739,
+   "maxdd_from_entry_to_cutoff": -0.0415
+  },
+  {
+   "post": "https://x.com/MrMikeInvesting/status/2035132736331985344",
+   "created_utc": "2026-03-20T23:13:49.000Z",
+   "created_pt": "2026-03-20 16:13 PDT",
+   "ticker": "SPY",
+   "entry_open": "2026-03-23",
+   "note": "F8 Mar20 today bottom, rally to 696/702",
+   "20s_10bps": 0.0678,
+   "20s_10bps_SPY": 0.0678,
+   "20s_10bps_6pct": 0.0046,
+   "20s_25bps": 0.0646,
+   "20s_25bps_SPY": 0.0646,
+   "20s_25bps_6pct": 0.0046,
+   "60s_10bps": 0.1237,
+   "60s_10bps_SPY": 0.1237,
+   "60s_10bps_6pct": 0.0138,
+   "60s_25bps": 0.1203,
+   "60s_25bps_SPY": 0.1203,
+   "60s_25bps_6pct": 0.0138,
+   "126s_10bps": 0.1788,
+   "126s_10bps_SPY": 0.1788,
+   "126s_10bps_6pct": 0.0296,
+   "126s_25bps": 0.1753,
+   "126s_25bps_SPY": 0.1753,
+   "126s_25bps_6pct": 0.0296,
+   "to_cutoff": 0.1711,
+   "maxdd_from_entry_to_cutoff": -0.0437
+  },
+  {
+   "post": "https://x.com/MrMikeInvesting/status/2094951501256872313",
+   "created_utc": "2026-09-02T00:52:14.000Z",
+   "created_pt": "2026-09-01 17:52 PDT",
+   "ticker": "SPY",
+   "entry_open": "2026-09-02",
+   "note": "F8 Sep VIX 25-30 then rip EOM",
+   "20s_10bps": 0.0025,
+   "20s_10bps_SPY": 0.0025,
+   "20s_10bps_6pct": 0.0046,
+   "20s_25bps": -0.0005,
+   "20s_25bps_SPY": -0.0005,
+   "20s_25bps_6pct": 0.0046,
+   "60s_10bps": "unmatured",
+   "60s_25bps": "unmatured",
+   "126s_10bps": "unmatured",
+   "126s_25bps": "unmatured",
+   "to_cutoff": 0.0082,
+   "maxdd_from_entry_to_cutoff": -0.0169
+  },
+  {
+   "post": "https://x.com/MrMikeInvesting/status/2114035967598235819",
+   "created_utc": "2026-10-24T16:47:06.000Z",
+   "created_pt": "2026-10-24 09:47 PDT",
+   "ticker": "SPY",
+   "entry_open": "2026-10-26",
+   "note": "F8 bottom Oct 30",
+   "20s_10bps": "unmatured",
+   "20s_25bps": "unmatured",
+   "60s_10bps": "unmatured",
+   "60s_25bps": "unmatured",
+   "126s_10bps": "unmatured",
+   "126s_25bps": "unmatured",
+   "to_cutoff": 0.006,
+   "maxdd_from_entry_to_cutoff": -0.0156
+  },
+  {
+   "post": "https://x.com/MrMikeInvesting/status/2064903859919589575",
+   "created_utc": "2026-06-11T02:53:38.000Z",
+   "created_pt": "2026-06-10 19:53 PDT",
+   "ticker": "SPY",
+   "entry_open": "2026-06-11",
+   "note": "F9 pullback done in 2-3wk then V to ATH",
+   "20s_10bps": 0.0286,
+   "20s_10bps_SPY": 0.0286,
+   "20s_10bps_6pct": 0.0051,
+   "20s_25bps": 0.0255,
+   "20s_25bps_SPY": 0.0255,
+   "20s_25bps_6pct": 0.0051,
+   "60s_10bps": 0.0516,
+   "60s_10bps_SPY": 0.0516,
+   "60s_10bps_6pct": 0.0143,
+   "60s_25bps": 0.0485,
+   "60s_25bps_SPY": 0.0485,
+   "60s_25bps_6pct": 0.0143,
+   "126s_10bps": "unmatured",
+   "126s_25bps": "unmatured",
+   "to_cutoff": 0.0575,
+   "maxdd_from_entry_to_cutoff": -0.0142
+  }
+ ],
+ "scored": {
+  "F4_30cal": {
+   "entry": "2026-03-16",
+   "exit": "2026-04-15",
+   "spy_ret_net10": 0.048,
+   "flat6": 0.0048,
+   "first_new_ATH_close_after": "2026-04-15"
+  },
+  "F4_Nov23_2025_702": {
+   "entry": "2025-11-24",
+   "entry_raw_open": 662.69,
+   "first_intraday_ge702": "2026-04-16",
+   "first_close_ge702": "2026-04-17",
+   "deadline": "\"soon\" unspecified"
+  },
+  "F8_Mar_bottom": {
+   "min_low_Mar16_31": 629.28,
+   "date": "2026-03-30",
+   "mar20_low": 644.72,
+   "lower_low_after_Mar20_before_cutoff": true,
+   "first_lower_low_date": "2026-03-27",
+   "first_high_ge696": "2026-04-15",
+   "first_high_ge702": "2026-04-16"
+  },
+  "F8_645": {
+   "min_low_Mar20_Apr3": 629.28,
+   "date": "2026-03-30",
+   "within_2pct_of_645": false
+  },
+  "F8_path_690_615": {
+   "rule": "frozen: top=max High Mar23-Jun12 must fall Apr15-30 and be 676.2-703.8; early-June (Jun1-12) low 602.7-627.3",
+   "actual_top": 760.4,
+   "top_date": "2026-06-02",
+   "late_april_max_high": 719.79,
+   "early_june_min_low": 722.59,
+   "first_close_above_690": "2026-04-14",
+   "top_hit": false,
+   "june_hit": false
+  },
+  "F8_Sep": {
+   "vix_max_close_Sep1_15": 17.84,
+   "vix_max_close_Sep": 17.84,
+   "vix_max_date": "2026-09-10",
+   "spy_Aug31_close": 767.05,
+   "spy_Sep_low_close": 754.05,
+   "spy_Sep_low_date": "2026-09-16",
+   "spy_Sep30_close": 762.63,
+   "spy_Sep_total": -0.0058
+  },
+  "F8_Oct30": {
+   "spy_closes": {
+    "2026-10-01": 763.99,
+    "2026-10-02": 769.64,
+    "2026-10-05": 774.83,
+    "2026-10-06": 779.09,
+    "2026-10-07": 777.22,
+    "2026-10-08": 773.93,
+    "2026-10-09": 778.57,
+    "2026-10-12": 778.1,
+    "2026-10-13": 778.01,
+    "2026-10-14": 769.6,
+    "2026-10-15": 771.79,
+    "2026-10-16": 763.25,
+    "2026-10-19": 766.48,
+    "2026-10-20": 769.05,
+    "2026-10-21": 773.09,
+    "2026-10-22": 763.96,
+    "2026-10-23": 759.97,
+    "2026-10-26": 765.37,
+    "2026-10-27": 769.66,
+    "2026-10-28": 772.31,
+    "2026-10-29": 769.36,
+    "2026-10-30": 755.72,
+    "2026-11-02": 752.1,
+    "2026-11-03": 754.35,
+    "2026-11-04": 766.81
+   },
+   "low_close_Oct": "2026-11-02",
+   "oct30_close": 755.72,
+   "oct30_low": 750.36,
+   "min_low_Oct1_cut": 750.36,
+   "min_low_date": "2026-10-30",
+   "lower_low_after_oct30_by_cutoff": false
+  },
+  "F8_Oct2_midterm_ATH": {
+   "new_ATH_closes_Oct2_Nov3": [
+    "2026-10-06"
+   ],
+   "prior_ATH_close": 777.88,
+   "max_close_Oct2_Nov3": 779.09
+  },
+  "F9_Vshape": {
+   "prior_ATH_close_before_Jun11": 759.57,
+   "ath_date": "2026-06-02",
+   "low_close_Jun11_Jul2": 728.99,
+   "low_date": "2026-06-26",
+   "lower_close_after_Jul2_before_new_ATH": null,
+   "first_new_ATH_close_after_Jun11": "2026-08-04"
+  }
+ },
+ "F5": {
+  "n": 8499,
+  "mean_gross_bps": 4.02,
+  "median_bps": 6.16,
+  "pct_pos": 0.5641,
+  "end_$0bps_per_side": 23540.0,
+  "end_$10bps_per_side": 0.0,
+  "end_$25bps_per_side": 0.0,
+  "end_SPY_buyhold_same_dates": 29668.8,
+  "period": "1993-01-29->2026-11-04"
+ },
+ "F6": {
+  "historical_common_2021-11-18": {
+   "sell_full|start_cash|rsi30_False|10bps|ath_yahoo": {
+    "start": "2021-11-18",
+    "end": "2026-11-04",
+    "end_value": 1980.77,
+    "cagr": 0.1645,
+    "total_return": 1.1283,
+    "max_dd": -0.7885,
+    "trades": 40
+   },
+   "sell_full|start_cash|rsi30_False|10bps|ath_operating": {
+    "start": "2021-11-18",
+    "end": "2026-11-04",
+    "end_value": 2752.32,
+    "cagr": 0.2443,
+    "total_return": 1.9574,
+    "max_dd": -0.7055,
+    "trades": 44
+   },
+   "sell_full|start_cash|rsi30_False|25bps|ath_yahoo": {
+    "start": "2021-11-18",
+    "end": "2026-11-04",
+    "end_value": 1964.94,
+    "cagr": 0.1626,
+    "total_return": 1.1113,
+    "max_dd": -0.7885,
+    "trades": 40
+   },
+   "sell_full|start_cash|rsi30_True|10bps|ath_yahoo": {
+    "start": "2021-11-18",
+    "end": "2026-11-04",
+    "end_value": 1887.56,
+    "cagr": 0.1532,
+    "total_return": 1.0282,
+    "max_dd": -0.7967,
+    "trades": 29
+   },
+   "sell_full|start_cash|rsi30_True|25bps|ath_yahoo": {
+    "start": "2021-11-18",
+    "end": "2026-11-04",
+    "end_value": 1878.88,
+    "cagr": 0.1521,
+    "total_return": 1.0189,
+    "max_dd": -0.7967,
+    "trades": 29
+   },
+   "sell_full|start_cash|FIXED_initial_budget_sens|10bps": {
+    "start": "2021-11-18",
+    "end": "2026-11-04",
+    "end_value": 1869.14,
+    "cagr": 0.1509,
+    "total_return": 1.0084,
+    "max_dd": -0.7885,
+    "trades": 40
+   },
+   "sell_full|start_owned|rsi30_False|10bps|ath_yahoo": {
+    "start": "2021-11-18",
+    "end": "2026-11-04",
+    "end_value": 1550.48,
+    "cagr": 0.1084,
+    "total_return": 0.666,
+    "max_dd": -0.8219,
+    "trades": 34
+   },
+   "sell_full|start_owned|rsi30_False|10bps|ath_operating": {
+    "start": "2021-11-18",
+    "end": "2026-11-04",
+    "end_value": 1723.29,
+    "cagr": 0.1322,
+    "total_return": 0.8517,
+    "max_dd": -0.7632,
+    "trades": 38
+   },
+   "sell_full|start_owned|rsi30_False|25bps|ath_yahoo": {
+    "start": "2021-11-18",
+    "end": "2026-11-04",
+    "end_value": 1537.88,
+    "cagr": 0.1065,
+    "total_return": 0.6525,
+    "max_dd": -0.8221,
+    "trades": 34
+   },
+   "sell_full|start_owned|rsi30_True|10bps|ath_yahoo": {
+    "start": "2021-11-18",
+    "end": "2026-11-04",
+    "end_value": 1275.87,
+    "cagr": 0.0657,
+    "total_return": 0.3709,
+    "max_dd": -0.8219,
+    "trades": 23
+   },
+   "sell_full|start_owned|rsi30_True|25bps|ath_yahoo": {
+    "start": "2021-11-18",
+    "end": "2026-11-04",
+    "end_value": 1268.97,
+    "cagr": 0.0645,
+    "total_return": 0.3635,
+    "max_dd": -0.8221,
+    "trades": 23
+   },
+   "sell_half|start_cash|rsi30_False|10bps|ath_yahoo": {
+    "start": "2021-11-18",
+    "end": "2026-11-04",
+    "end_value": 2115.76,
+    "cagr": 0.18,
+    "total_return": 1.2734,
+    "max_dd": -0.7885,
+    "trades": 124
+   },
+   "sell_half|start_cash|rsi30_False|10bps|ath_operating": {
+    "start": "2021-11-18",
+    "end": "2026-11-04",
+    "end_value": 2534.63,
+    "cagr": 0.2238,
+    "total_return": 1.7235,
+    "max_dd": -0.7396,
+    "trades": 133
+   },
+   "sell_half|start_cash|rsi30_False|25bps|ath_yahoo": {
+    "start": "2021-11-18",
+    "end": "2026-11-04",
+    "end_value": 2099.35,
+    "cagr": 0.1782,
+    "total_return": 1.2558,
+    "max_dd": -0.7885,
+    "trades": 124
+   },
+   "sell_half|start_cash|rsi30_True|10bps|ath_yahoo": {
+    "start": "2021-11-18",
+    "end": "2026-11-04",
+    "end_value": 2070.88,
+    "cagr": 0.1749,
+    "total_return": 1.2252,
+    "max_dd": -0.7967,
+    "trades": 118
+   },
+   "sell_half|start_cash|rsi30_True|25bps|ath_yahoo": {
+    "start": "2021-11-18",
+    "end": "2026-11-04",
+    "end_value": 2061.26,
+    "cagr": 0.1738,
+    "total_return": 1.2148,
+    "max_dd": -0.7967,
+    "trades": 118
+   },
+   "sell_half|start_cash|FIXED_initial_budget_sens|10bps": {
+    "start": "2021-11-18",
+    "end": "2026-11-04",
+    "end_value": 2058.17,
+    "cagr": 0.1735,
+    "total_return": 1.2115,
+    "max_dd": -0.7885,
+    "trades": 124
+   },
+   "sell_half|start_owned|rsi30_False|10bps|ath_yahoo": {
+    "start": "2021-11-18",
+    "end": "2026-11-04",
+    "end_value": 1575.91,
+    "cagr": 0.112,
+    "total_return": 0.6933,
+    "max_dd": -0.8376,
+    "trades": 118
+   },
+   "sell_half|start_owned|rsi30_False|10bps|ath_operating": {
+    "start": "2021-11-18",
+    "end": "2026-11-04",
+    "end_value": 1550.38,
+    "cagr": 0.1084,
+    "total_return": 0.6659,
+    "max_dd": -0.8082,
+    "trades": 127
+   },
+   "sell_half|start_owned|rsi30_False|25bps|ath_yahoo": {
+    "start": "2021-11-18",
+    "end": "2026-11-04",
+    "end_value": 1563.78,
+    "cagr": 0.1103,
+    "total_return": 0.6803,
+    "max_dd": -0.8377,
+    "trades": 118
+   },
+   "sell_half|start_owned|rsi30_True|10bps|ath_yahoo": {
+    "start": "2021-11-18",
+    "end": "2026-11-04",
+    "end_value": 1309.22,
+    "cagr": 0.0712,
+    "total_return": 0.4068,
+    "max_dd": -0.8376,
+    "trades": 112
+   },
+   "sell_half|start_owned|rsi30_True|25bps|ath_yahoo": {
+    "start": "2021-11-18",
+    "end": "2026-11-04",
+    "end_value": 1302.64,
+    "cagr": 0.0701,
+    "total_return": 0.3997,
+    "max_dd": -0.8377,
+    "trades": 112
+   },
+   "BH_same5_eqwt": {
+    "start": "2021-11-18",
+    "end": "2026-11-04",
+    "end_value": 1507.62,
+    "cagr": 0.1021,
+    "total_return": 0.6199,
+    "max_dd": -0.8533,
+    "trades": 5
+   },
+   "SPY_BH": {
+    "start": "2021-11-18",
+    "end": "2026-11-04",
+    "end_value": 1624.42,
+    "cagr": 0.1188,
+    "total_return": 0.7454,
+    "max_dd": -0.245,
+    "trades": 1
+   },
+   "flat6_end": 1242.6,
+   "tbill_end": 1111.21,
+   "preexisting_ATH_yahoo_adj": {
+    "RKLB": {
+     "ath_close_before": 20.72,
+     "date": "2021-09-09",
+     "start_close_dd": -0.214
+    },
+    "ASTS": {
+     "ath_close_before": 22.5,
+     "date": "2021-02-09",
+     "start_close_dd": -0.463
+    },
+    "IREN": {
+     "ath_close_before": 24.45,
+     "date": "2021-11-17",
+     "start_close_dd": 0.0
+    },
+    "ONDS": {
+     "ath_close_before": 15.4,
+     "date": "2021-02-16",
+     "start_close_dd": -0.36
+    },
+    "OUST": {
+     "ath_close_before": 162.5,
+     "date": "2020-12-24",
+     "start_close_dd": -0.587
+    }
+   }
+  },
+  "post_2026-07-27": {
+   "sell_full|start_cash|rsi30_False|10bps|ath_yahoo": {
+    "start": "2026-07-27",
+    "end": "2026-11-04",
+    "end_value": 723.42,
+    "cagr": null,
+    "total_return": -0.2227,
+    "max_dd": -0.4134,
+    "trades": 15
+   },
+   "sell_full|start_cash|rsi30_False|10bps|ath_operating": {
+    "start": "2026-07-27",
+    "end": "2026-11-04",
+    "end_value": 723.42,
+    "cagr": null,
+    "total_return": -0.2227,
+    "max_dd": -0.4134,
+    "trades": 15
+   },
+   "sell_full|start_cash|rsi30_False|25bps|ath_yahoo": {
+    "start": "2026-07-27",
+    "end": "2026-11-04",
+    "end_value": 722.27,
+    "cagr": null,
+    "total_return": -0.2239,
+    "max_dd": -0.4135,
+    "trades": 15
+   },
+   "sell_full|start_cash|rsi30_True|10bps|ath_yahoo": {
+    "start": "2026-07-27",
+    "end": "2026-11-04",
+    "end_value": 839.68,
+    "cagr": null,
+    "total_return": -0.0978,
+    "max_dd": -0.173,
+    "trades": 15
+   },
+   "sell_full|start_cash|rsi30_True|25bps|ath_yahoo": {
+    "start": "2026-07-27",
+    "end": "2026-11-04",
+    "end_value": 838.32,
+    "cagr": null,
+    "total_return": -0.0992,
+    "max_dd": -0.174,
+    "trades": 15
+   },
+   "sell_full|start_cash|FIXED_initial_budget_sens|10bps": {
+    "start": "2026-07-27",
+    "end": "2026-11-04",
+    "end_value": 723.42,
+    "cagr": null,
+    "total_return": -0.2227,
+    "max_dd": -0.4134,
+    "trades": 15
+   },
+   "sell_full|start_owned|rsi30_False|10bps|ath_yahoo": {
+    "start": "2026-07-27",
+    "end": "2026-11-04",
+    "end_value": 675.15,
+    "cagr": null,
+    "total_return": -0.2745,
+    "max_dd": -0.4326,
+    "trades": 5
+   },
+   "sell_full|start_owned|rsi30_False|10bps|ath_operating": {
+    "start": "2026-07-27",
+    "end": "2026-11-04",
+    "end_value": 675.15,
+    "cagr": null,
+    "total_return": -0.2745,
+    "max_dd": -0.4326,
+    "trades": 5
+   },
+   "sell_full|start_owned|rsi30_False|25bps|ath_yahoo": {
+    "start": "2026-07-27",
+    "end": "2026-11-04",
+    "end_value": 674.14,
+    "cagr": null,
+    "total_return": -0.2756,
+    "max_dd": -0.4326,
+    "trades": 5
+   },
+   "sell_full|start_owned|rsi30_True|10bps|ath_yahoo": {
+    "start": "2026-07-27",
+    "end": "2026-11-04",
+    "end_value": 675.15,
+    "cagr": null,
+    "total_return": -0.2745,
+    "max_dd": -0.4326,
+    "trades": 5
+   },
+   "sell_full|start_owned|rsi30_True|25bps|ath_yahoo": {
+    "start": "2026-07-27",
+    "end": "2026-11-04",
+    "end_value": 674.14,
+    "cagr": null,
+    "total_return": -0.2756,
+    "max_dd": -0.4326,
+    "trades": 5
+   },
+   "sell_half|start_cash|rsi30_False|10bps|ath_yahoo": {
+    "start": "2026-07-27",
+    "end": "2026-11-04",
+    "end_value": 723.42,
+    "cagr": null,
+    "total_return": -0.2227,
+    "max_dd": -0.4134,
+    "trades": 15
+   },
+   "sell_half|start_cash|rsi30_False|10bps|ath_operating": {
+    "start": "2026-07-27",
+    "end": "2026-11-04",
+    "end_value": 723.42,
+    "cagr": null,
+    "total_return": -0.2227,
+    "max_dd": -0.4134,
+    "trades": 15
+   },
+   "sell_half|start_cash|rsi30_False|25bps|ath_yahoo": {
+    "start": "2026-07-27",
+    "end": "2026-11-04",
+    "end_value": 722.27,
+    "cagr": null,
+    "total_return": -0.2239,
+    "max_dd": -0.4135,
+    "trades": 15
+   },
+   "sell_half|start_cash|rsi30_True|10bps|ath_yahoo": {
+    "start": "2026-07-27",
+    "end": "2026-11-04",
+    "end_value": 839.68,
+    "cagr": null,
+    "total_return": -0.0978,
+    "max_dd": -0.173,
+    "trades": 15
+   },
+   "sell_half|start_cash|rsi30_True|25bps|ath_yahoo": {
+    "start": "2026-07-27",
+    "end": "2026-11-04",
+    "end_value": 838.32,
+    "cagr": null,
+    "total_return": -0.0992,
+    "max_dd": -0.174,
+    "trades": 15
+   },
+   "sell_half|start_cash|FIXED_initial_budget_sens|10bps": {
+    "start": "2026-07-27",
+    "end": "2026-11-04",
+    "end_value": 723.42,
+    "cagr": null,
+    "total_return": -0.2227,
+    "max_dd": -0.4134,
+    "trades": 15
+   },
+   "sell_half|start_owned|rsi30_False|10bps|ath_yahoo": {
+    "start": "2026-07-27",
+    "end": "2026-11-04",
+    "end_value": 675.15,
+    "cagr": null,
+    "total_return": -0.2745,
+    "max_dd": -0.4326,
+    "trades": 5
+   },
+   "sell_half|start_owned|rsi30_False|10bps|ath_operating": {
+    "start": "2026-07-27",
+    "end": "2026-11-04",
+    "end_value": 675.15,
+    "cagr": null,
+    "total_return": -0.2745,
+    "max_dd": -0.4326,
+    "trades": 5
+   },
+   "sell_half|start_owned|rsi30_False|25bps|ath_yahoo": {
+    "start": "2026-07-27",
+    "end": "2026-11-04",
+    "end_value": 674.14,
+    "cagr": null,
+    "total_return": -0.2756,
+    "max_dd": -0.4326,
+    "trades": 5
+   },
+   "sell_half|start_owned|rsi30_True|10bps|ath_yahoo": {
+    "start": "2026-07-27",
+    "end": "2026-11-04",
+    "end_value": 675.15,
+    "cagr": null,
+    "total_return": -0.2745,
+    "max_dd": -0.4326,
+    "trades": 5
+   },
+   "sell_half|start_owned|rsi30_True|25bps|ath_yahoo": {
+    "start": "2026-07-27",
+    "end": "2026-11-04",
+    "end_value": 674.14,
+    "cagr": null,
+    "total_return": -0.2756,
+    "max_dd": -0.4326,
+    "trades": 5
+   },
+   "BH_same5_eqwt": {
+    "start": "2026-07-27",
+    "end": "2026-11-04",
+    "end_value": 675.15,
+    "cagr": null,
+    "total_return": -0.2745,
+    "max_dd": -0.4326,
+    "trades": 5
+   },
+   "SPY_BH": {
+    "start": "2026-07-27",
+    "end": "2026-11-04",
+    "end_value": 959.44,
+    "cagr": null,
+    "total_return": 0.0309,
+    "max_dd": -0.0346,
+    "trades": 1
+   },
+   "flat6_end": 945.63,
+   "tbill_end": 934.36,
+   "preexisting_ATH_yahoo_adj": {
+    "RKLB": {
+     "ath_close_before": 150.23,
+     "date": "2026-05-27",
+     "start_close_dd": -0.575
+    },
+    "ASTS": {
+     "ath_close_before": 133.09,
+     "date": "2026-05-28",
+     "start_close_dd": -0.578
+    },
+    "IREN": {
+     "ath_close_before": 76.41,
+     "date": "2025-11-05",
+     "start_close_dd": -0.515
+    },
+    "ONDS": {
+     "ath_close_before": 15.4,
+     "date": "2021-02-16",
+     "start_close_dd": -0.494
+    },
+    "OUST": {
+     "ath_close_before": 162.5,
+     "date": "2020-12-24",
+     "start_close_dd": -0.791
+    }
+   }
+  }
+ }
+}

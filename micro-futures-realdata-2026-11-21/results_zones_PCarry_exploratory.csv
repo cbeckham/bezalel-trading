@@ -1,0 +1,17 @@
+trial,official,IS_trades,IS_net,IS_pf,IS_avg,IS_wr,IS_2x,OOS_trades,OOS_net,OOS_pf,OOS_avg,OOS_wr,OOS_2x,note
+PCarry_Z_MES_5m_T40,Z_MES_5m_T40,2,-11.35,0.434,-5.68,0.5,-18.95,1,-23.8,0.0,-23.8,0.0,-27.6,exploratory; cannot pass
+PCarry_Z_MES_5m_R1,Z_MES_5m_R1,2,-17.6,0.122,-8.8,0.5,-21.45,1,-23.8,0.0,-23.8,0.0,-27.6,exploratory; cannot pass
+PCarry_Z_MES_5m_R2,Z_MES_5m_R2,2,-13.85,0.309,-6.93,0.5,-16.45,1,-23.8,0.0,-23.8,0.0,-27.6,exploratory; cannot pass
+PCarry_Z_MES_5m_IMP,Z_MES_5m_IMP,2,-13.85,0.309,-6.93,0.5,-20.2,1,-23.8,0.0,-23.8,0.0,-27.6,exploratory; cannot pass
+PCarry_Z_MES_15m_T40,Z_MES_15m_T40,1,-31.3,0.0,-31.3,0.0,-35.1,0,0.0,,,,0.0,exploratory; cannot pass
+PCarry_Z_MES_15m_R1,Z_MES_15m_R1,1,-31.3,0.0,-31.3,0.0,-35.1,0,0.0,,,,0.0,exploratory; cannot pass
+PCarry_Z_MES_15m_R2,Z_MES_15m_R2,1,-31.3,0.0,-31.3,0.0,-35.1,0,0.0,,,,0.0,exploratory; cannot pass
+PCarry_Z_MES_15m_IMP,Z_MES_15m_IMP,1,-31.3,0.0,-31.3,0.0,-35.1,0,0.0,,,,0.0,exploratory; cannot pass
+PCarry_Z_MNQ_5m_T40,Z_MNQ_5m_T40,4,34.3,1.796,8.58,0.5,27.1,2,12.4,1.471,6.2,0.5,8.8,exploratory; cannot pass
+PCarry_Z_MNQ_5m_R1,Z_MNQ_5m_R1,4,25.3,1.878,6.32,0.75,20.6,2,0.9,1.034,0.45,0.5,-2.2,exploratory; cannot pass
+PCarry_Z_MNQ_5m_R2,Z_MNQ_5m_R2,4,45.3,2.051,11.32,0.5,40.1,2,29.4,2.118,14.7,0.5,26.8,exploratory; cannot pass
+PCarry_Z_MNQ_5m_IMP,Z_MNQ_5m_IMP,4,176.3,5.09,44.07,0.5,168.1,2,104.9,4.989,52.45,0.5,100.8,exploratory; cannot pass
+PCarry_Z_MNQ_15m_T40,Z_MNQ_15m_T40,1,-11.8,0.0,-11.8,0.0,-14.1,1,35.2,inf,35.2,1.0,32.9,exploratory; cannot pass
+PCarry_Z_MNQ_15m_R1,Z_MNQ_15m_R1,1,8.7,inf,8.7,1.0,7.9,1,37.2,inf,37.2,1.0,32.9,exploratory; cannot pass
+PCarry_Z_MNQ_15m_R2,Z_MNQ_15m_R2,1,-11.8,0.0,-11.8,0.0,-14.1,1,35.2,inf,35.2,1.0,32.9,exploratory; cannot pass
+PCarry_Z_MNQ_15m_IMP,Z_MNQ_15m_IMP,1,-11.8,0.0,-11.8,0.0,-14.1,1,35.2,inf,35.2,1.0,32.9,exploratory; cannot pass

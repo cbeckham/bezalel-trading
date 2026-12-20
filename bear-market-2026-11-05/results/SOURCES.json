@@ -1,0 +1,31 @@
+{
+  "price_data": "Yahoo Finance daily OHLC + Adj Close via yfinance (auto_adjust=False)",
+  "tickers": [
+    "SPY",
+    "QQQ",
+    "XLK",
+    "SMH",
+    "SH",
+    "BIL",
+    "SHV",
+    "IEF",
+    "SGOV(not used in primary sample)"
+  ],
+  "download_script": "inline download in session; CSVs in raw/",
+  "adjustment": "OHLC * (AdjClose/Close) for dividend/split consistency; SH actual series since 2006-06-21 (no synthetic -1x)",
+  "history_cutoff": "2026-11-04",
+  "sample_start_cash_era": "2007-06-01",
+  "urls": [
+    "https://finance.yahoo.com/quote/SPY/history",
+    "https://finance.yahoo.com/quote/QQQ/history",
+    "https://finance.yahoo.com/quote/XLK/history",
+    "https://finance.yahoo.com/quote/SMH/history",
+    "https://finance.yahoo.com/quote/SH/history",
+    "https://finance.yahoo.com/quote/BIL/history",
+    "https://finance.yahoo.com/quote/SHV/history",
+    "https://finance.yahoo.com/quote/IEF/history",
+    "https://github.com/ranaroussi/yfinance"
+  ],
+  "flat6_label": "HYPOTHETICAL constant 6% APY counterfactual (user savings alternative). NOT historical guaranteed. NOT modeled as seamless RH\u2194savings overnight transfers.",
+  "tax_note": "40% gain haircut is sensitivity on cumulative gain vs start only \u2014 NOT actual tax lots and NOT the live 40% realized-gain reserve rule."
+}

@@ -1,0 +1,8 @@
+strategy,start,end,years,end_equity,cagr,max_drawdown,max_dollar_dd,worst_month,pct_pos_months,n_trades,trades_per_year,flat6_same_start_end,flat6_same_start_cagr,beats_flat6_pretax,end_after_40pct_gain_haircut,flat6_after_40pct_gain_haircut,beats_flat6_after_40pct_gain_haircut,bil_same_start_end,beats_bil_pretax
+A_flat6_hypothetical,2007-06-01,2026-11-04,19.428,2886.88,0.06,0.0,0.0,0.0008,1.0,0,0.0,2886.88,0.06,True,2104.39,2104.39,True,1212.36,True
+B_bil_cash_proxy,2007-06-01,2026-11-04,19.428,1211.15,0.0137,-0.0078,-7.6,-0.0031,0.588,1,0.05,2886.88,0.06,False,1098.96,2104.39,False,1212.36,False
+C_trend_core_approx,2007-11-26,2026-11-04,18.94,9689.47,0.1317,-0.3217,-1856.91,-0.1552,0.6228,736,38.86,2806.05,0.06,True,6185.95,2055.89,True,1186.58,True
+D_spy_200d_cash,2007-11-26,2026-11-04,18.94,3829.29,0.0775,-0.258,-553.53,-0.1223,0.6447,203,10.72,2806.05,0.06,True,2669.84,2055.89,True,1186.58,True
+E_spy_200d_sh10,2007-11-26,2026-11-04,18.94,3493.05,0.0723,-0.2737,-525.72,-0.1262,0.6228,306,16.16,2806.05,0.06,True,2468.1,2055.89,True,1186.58,True
+F_strict_sh_gate_10pct,2007-11-26,2026-11-04,18.94,1093.74,0.0086,-0.0729,-73.67,-0.0172,0.5439,316,16.68,2806.05,0.06,False,1028.51,2055.89,False,1186.58,False
+G_monthly_spy_ief_cash,2008-01-11,2026-11-04,18.815,4366.04,0.0856,-0.1968,-641.92,-0.088,0.646,47,2.5,2785.53,0.06,True,2991.89,2043.58,True,1182.5,True

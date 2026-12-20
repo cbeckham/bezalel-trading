@@ -1,0 +1,112 @@
+{
+  "SPY": {
+    "rows": 5244,
+    "first": "2006-01-03",
+    "last": "2026-11-05",
+    "adj_factor_jumps_gt15pct": 0,
+    "adj_jump_dates": [],
+    "suspicious_close_moves_gt25pct_no_adj": 0,
+    "sus_dates": [],
+    "last_close": 736.0,
+    "last_adj": 736.0,
+    "nan_close": 0
+  },
+  "QQQ": {
+    "rows": 5244,
+    "first": "2006-01-03",
+    "last": "2026-11-05",
+    "adj_factor_jumps_gt15pct": 0,
+    "adj_jump_dates": [],
+    "suspicious_close_moves_gt25pct_no_adj": 0,
+    "sus_dates": [],
+    "last_close": 651.8150024414062,
+    "last_adj": 651.8150024414062,
+    "nan_close": 0
+  },
+  "XLK": {
+    "rows": 5244,
+    "first": "2006-01-03",
+    "last": "2026-11-05",
+    "adj_factor_jumps_gt15pct": 0,
+    "adj_jump_dates": [],
+    "suspicious_close_moves_gt25pct_no_adj": 0,
+    "sus_dates": [],
+    "last_close": 163.74000549316406,
+    "last_adj": 163.74000549316406,
+    "nan_close": 0
+  },
+  "SMH": {
+    "rows": 5244,
+    "first": "2006-01-03",
+    "last": "2026-11-05",
+    "adj_factor_jumps_gt15pct": 0,
+    "adj_jump_dates": [],
+    "suspicious_close_moves_gt25pct_no_adj": 0,
+    "sus_dates": [],
+    "last_close": 452.7099914550781,
+    "last_adj": 452.7099914550781,
+    "nan_close": 0
+  },
+  "SH": {
+    "rows": 5127,
+    "first": "2006-06-21",
+    "last": "2026-11-05",
+    "adj_factor_jumps_gt15pct": 1,
+    "adj_jump_dates": [
+      "2008-12-23"
+    ],
+    "suspicious_close_moves_gt25pct_no_adj": 0,
+    "sus_dates": [],
+    "last_close": 33.709999084472656,
+    "last_adj": 33.709999084472656,
+    "nan_close": 0
+  },
+  "BIL": {
+    "rows": 4892,
+    "first": "2007-05-30",
+    "last": "2026-11-05",
+    "adj_factor_jumps_gt15pct": 0,
+    "adj_jump_dates": [],
+    "suspicious_close_moves_gt25pct_no_adj": 0,
+    "sus_dates": [],
+    "last_close": 91.43499755859375,
+    "last_adj": 91.43499755859375,
+    "nan_close": 0
+  },
+  "SHV": {
+    "rows": 4987,
+    "first": "2007-01-11",
+    "last": "2026-11-05",
+    "adj_factor_jumps_gt15pct": 0,
+    "adj_jump_dates": [],
+    "suspicious_close_moves_gt25pct_no_adj": 0,
+    "sus_dates": [],
+    "last_close": 110.10769653320312,
+    "last_adj": 110.10769653320312,
+    "nan_close": 0
+  },
+  "IEF": {
+    "rows": 5244,
+    "first": "2006-01-03",
+    "last": "2026-11-05",
+    "adj_factor_jumps_gt15pct": 0,
+    "adj_jump_dates": [],
+    "suspicious_close_moves_gt25pct_no_adj": 0,
+    "sus_dates": [],
+    "last_close": 91.99500274658203,
+    "last_adj": 91.99500274658203,
+    "nan_close": 0
+  },
+  "SGOV": {
+    "rows": 1618,
+    "first": "2020-06-01",
+    "last": "2026-11-05",
+    "adj_factor_jumps_gt15pct": 0,
+    "adj_jump_dates": [],
+    "suspicious_close_moves_gt25pct_no_adj": 0,
+    "sus_dates": [],
+    "last_close": 100.45500183105469,
+    "last_adj": 100.45500183105469,
+    "nan_close": 0
+  }
+}

@@ -1,0 +1,133 @@
+{
+ "bench_intraday_long_MES_IS": {
+  "trades": 1162,
+  "net_usd": 559.4,
+  "avg_trade": 0.48,
+  "pf": 1.008,
+  "win_rate": 0.534
+ },
+ "bench_intraday_long_MES_OOS": {
+  "trades": 719,
+  "net_usd": -7278.45,
+  "avg_trade": -10.12,
+  "pf": 0.877,
+  "win_rate": 0.513
+ },
+ "bench_intraday_long_MNQ_IS": {
+  "trades": 1163,
+  "net_usd": 7119.6,
+  "avg_trade": 6.12,
+  "pf": 1.058,
+  "win_rate": 0.54
+ },
+ "bench_intraday_long_MNQ_OOS": {
+  "trades": 720,
+  "net_usd": -6311.5,
+  "avg_trade": -8.77,
+  "pf": 0.946,
+  "win_rate": 0.536
+ },
+ "R2_MNQ_NF_IS_under100": {
+  "trades": 1062,
+  "frac_winning_trades_profit_lt_100": 0.237,
+  "frac_all_trades_abs_pnl_lt_100": 0.709,
+  "frac_all_trades_profit_lt_100": 0.709,
+  "net_usd": 2024.9,
+  "avg_trade": 1.91
+ },
+ "R2_MNQ_NF_OOS_under100": {
+  "trades": 662,
+  "frac_winning_trades_profit_lt_100": 0.066,
+  "frac_all_trades_abs_pnl_lt_100": 0.66,
+  "frac_all_trades_profit_lt_100": 0.66,
+  "net_usd": 2145.9,
+  "avg_trade": 3.24
+ },
+ "R2_MNQ_NF_ALL_under100": {
+  "trades": 1724,
+  "frac_winning_trades_profit_lt_100": 0.173,
+  "frac_all_trades_abs_pnl_lt_100": 0.69,
+  "frac_all_trades_profit_lt_100": 0.69,
+  "net_usd": 4170.8,
+  "avg_trade": 2.42
+ },
+ "primary_trial": "R2_MNQ_NF",
+ "oos_sessions": 720,
+ "oos_trade_days": 662,
+ "fixed1_R2_MNQ_NF_2000": {
+  "start": 2000,
+  "end_equity": 4145.9,
+  "return_pct": 107.3,
+  "max_dd_usd": -2794.1,
+  "max_dd_pct_of_start": -139.7,
+  "min_equity": 649.9,
+  "hit_ruin_lt500": false,
+  "hit_zero_or_below": false,
+  "sessions": 720
+ },
+ "fixed1_R2_MNQ_NF_5000": {
+  "start": 5000,
+  "end_equity": 7145.9,
+  "return_pct": 42.9,
+  "max_dd_usd": -2794.1,
+  "max_dd_pct_of_start": -55.9,
+  "min_equity": 3649.9,
+  "hit_ruin_lt500": false,
+  "hit_zero_or_below": false,
+  "sessions": 720
+ },
+ "mc_fixed1_R2_MNQ_NF_OOS_empirical_2000_40sess": {
+  "P_ruin_lt500": 0.0081,
+  "P_plus500pct": 0.0,
+  "median_end": 2098.0,
+  "p05_end": 1002.0,
+  "p95_end": 3246.0
+ },
+ "mc_sized_R2_MNQ_NF_OOS_empirical_f0.02_2000": {
+  "P_ruin_lt500": 0.0,
+  "P_plus500pct": 0.0,
+  "median_end": 2000.0
+ },
+ "mc_sized_R2_MNQ_NF_OOS_empirical_f0.1_2000": {
+  "P_ruin_lt500": 0.0,
+  "P_plus500pct": 0.0057,
+  "median_end": 1609.0
+ },
+ "mc_sized_R2_MNQ_NF_OOS_empirical_f0.25_2000": {
+  "P_ruin_lt500": 0.6746,
+  "P_plus500pct": 0.0359,
+  "median_end": 483.0
+ },
+ "mc_sized_R2_MNQ_NF_OOS_empirical_f0.5_2000": {
+  "P_ruin_lt500": 0.9777,
+  "P_plus500pct": 0.0066,
+  "median_end": 305.0
+ },
+ "mc_fixed1_zero_edge_2000_40sess": {
+  "P_ruin_lt500": 0.0129,
+  "P_plus500pct": 0.0,
+  "median_end": 1980.0,
+  "p05_end": 882.0,
+  "p95_end": 3126.0
+ },
+ "mc_sized_zero_edge_f0.02_2000": {
+  "P_ruin_lt500": 0.0,
+  "P_plus500pct": 0.0,
+  "median_end": 2000.0
+ },
+ "mc_sized_zero_edge_f0.1_2000": {
+  "P_ruin_lt500": 0.0,
+  "P_plus500pct": 0.0033,
+  "median_end": 1470.0
+ },
+ "mc_sized_zero_edge_f0.25_2000": {
+  "P_ruin_lt500": 0.7432,
+  "P_plus500pct": 0.0255,
+  "median_end": 475.0
+ },
+ "mc_sized_zero_edge_f0.5_2000": {
+  "P_ruin_lt500": 0.9864,
+  "P_plus500pct": 0.0034,
+  "median_end": 467.0
+ }
+}

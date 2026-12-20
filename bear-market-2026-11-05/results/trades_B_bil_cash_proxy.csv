@@ -1,0 +1,2 @@
+date,ticker,side,shares,px,cost,note
+2007-06-01,CASH,buy,13.248224084738897,70.17765808105469,0.92972934,init_cash

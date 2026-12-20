@@ -1,0 +1,60 @@
+{
+  "SHV_first": "2007-01-11",
+  "BIL_first": "2007-05-30",
+  "SH_first": "2006-06-21",
+  "cash_bridge": "SHV until day before 2007-05-30; BIL thereafter. No BIL prices before inception.",
+  "cutoff": "2026-11-04",
+  "broker_vs_yahoo_nov4_raw_close": {
+    "SPY": {
+      "broker": 766.81,
+      "yahoo": 766.8099975585938,
+      "abs_diff": 2.441406195430318e-06
+    },
+    "QQQ": {
+      "broker": 691.95,
+      "yahoo": 691.9500122070312,
+      "abs_diff": 1.2207031204525265e-05
+    },
+    "XLK": {
+      "broker": 176.5,
+      "yahoo": 176.5,
+      "abs_diff": 0.0
+    },
+    "SMH": {
+      "broker": 504.27,
+      "yahoo": 504.2699890136719,
+      "abs_diff": 1.0986328106810106e-05
+    },
+    "SH": {
+      "broker": 32.41,
+      "yahoo": 32.40999984741211,
+      "abs_diff": 1.5258788721439487e-07
+    },
+    "BIL": {
+      "broker": 91.42,
+      "yahoo": 91.41999816894533,
+      "abs_diff": 1.8310546749944479e-06
+    },
+    "SHV": {
+      "broker": 110.07,
+      "yahoo": 110.06999969482422,
+      "abs_diff": 3.0517577442878974e-07
+    },
+    "IEF": {
+      "broker": 91.66,
+      "yahoo": 91.66000366210938,
+      "abs_diff": 3.662109378410605e-06
+    }
+  },
+  "nov4_match": true,
+  "nov5_excluded": true,
+  "nov5_reason": "Session incomplete / live bar during research; broker last\u2260yahoo close. Cutoff=2026-11-04 matched broker official prior close.",
+  "common_start": "2008-01-11",
+  "common_end": "2026-11-04",
+  "common_days": 4734,
+  "flat6_worst_month_complete_months_only": 0.004476875525401436,
+  "flat6_median_month": 0.0049577279198755875,
+  "peak_dollar_dd_definition": "min(equity - running_peak). After growth this $ can exceed initial capital; see also max_drawdown_pct.",
+  "chronological_split": "TRAIN_2008_2015 vs TEST_2016_2026 is retrospective validation, NOT true out-of-sample.",
+  "trend_core_fix": "v1 equal-weight-among-survivors caused ~39 trades/yr churn and concentrated into last longs in 2022 (~-32% segment). v2 independent 1/3 sleeves: ~18 trades/yr; 2022 calendar ret ~-23.5%."
+}

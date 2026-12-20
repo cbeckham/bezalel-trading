@@ -1,0 +1,326 @@
+{
+  "prereg_sha256": "f8c1066c6bc1d34d3d8aef2a62f8b0bd288478562ea73eec149f503f1200845c",
+  "selection": {
+    "MNQ_GP": {
+      "base": "MNQ_GP",
+      "parent": "ZF_MNQ_5m_GP_T40",
+      "chosen": "PB+VWAP",
+      "filters": [
+        "PB",
+        "VWAP"
+      ],
+      "eligible": [
+        "PB",
+        "IMP",
+        "VWAP",
+        "PB+VWAP"
+      ],
+      "positive_net_pool": [
+        "IMP",
+        "VWAP",
+        "PB+VWAP"
+      ],
+      "count_relaxed": false,
+      "candidates": {
+        "PB": {
+          "trades": 1053,
+          "net_usd": -146.89,
+          "avg_trade": -0.14,
+          "pf": 0.994
+        },
+        "IMP": {
+          "trades": 102,
+          "net_usd": 40.66,
+          "avg_trade": 0.4,
+          "pf": 1.02
+        },
+        "REJ": {
+          "trades": 78,
+          "net_usd": 80.6,
+          "avg_trade": 1.03,
+          "pf": 1.059
+        },
+        "VWAP": {
+          "trades": 1474,
+          "net_usd": 2334.5,
+          "avg_trade": 1.58,
+          "pf": 1.084
+        },
+        "PB+IMP": {
+          "trades": 76,
+          "net_usd": -79.09,
+          "avg_trade": -1.04,
+          "pf": 0.949
+        },
+        "PB+REJ": {
+          "trades": 17,
+          "net_usd": -314.1,
+          "avg_trade": -18.48,
+          "pf": 0.463
+        },
+        "PB+VWAP": {
+          "trades": 281,
+          "net_usd": 664.85,
+          "avg_trade": 2.37,
+          "pf": 1.126
+        },
+        "IMP+REJ": {
+          "trades": 3,
+          "net_usd": -201.9,
+          "avg_trade": -67.3,
+          "pf": 0.0
+        },
+        "IMP+VWAP": {
+          "trades": 23,
+          "net_usd": 57.3,
+          "avg_trade": 2.49,
+          "pf": 1.144
+        },
+        "REJ+VWAP": {
+          "trades": 43,
+          "net_usd": 326.6,
+          "avg_trade": 7.6,
+          "pf": 1.52
+        }
+      }
+    },
+    "MNQ_F618": {
+      "base": "MNQ_F618",
+      "parent": "ZF_MNQ_5m_F618_T40",
+      "chosen": "VWAP",
+      "filters": [
+        "VWAP"
+      ],
+      "eligible": [
+        "PB",
+        "IMP",
+        "VWAP",
+        "PB+VWAP"
+      ],
+      "positive_net_pool": [
+        "IMP",
+        "VWAP",
+        "PB+VWAP"
+      ],
+      "count_relaxed": false,
+      "candidates": {
+        "PB": {
+          "trades": 1103,
+          "net_usd": -390.45,
+          "avg_trade": -0.35,
+          "pf": 0.984
+        },
+        "IMP": {
+          "trades": 113,
+          "net_usd": 113.73,
+          "avg_trade": 1.01,
+          "pf": 1.053
+        },
+        "REJ": {
+          "trades": 89,
+          "net_usd": 86.3,
+          "avg_trade": 0.97,
+          "pf": 1.056
+        },
+        "VWAP": {
+          "trades": 1595,
+          "net_usd": 2603.06,
+          "avg_trade": 1.63,
+          "pf": 1.086
+        },
+        "PB+IMP": {
+          "trades": 82,
+          "net_usd": -150.97,
+          "avg_trade": -1.84,
+          "pf": 0.911
+        },
+        "PB+REJ": {
+          "trades": 18,
+          "net_usd": -289.4,
+          "avg_trade": -16.08,
+          "pf": 0.505
+        },
+        "PB+VWAP": {
+          "trades": 302,
+          "net_usd": 457.25,
+          "avg_trade": 1.51,
+          "pf": 1.078
+        },
+        "IMP+REJ": {
+          "trades": 4,
+          "net_usd": -177.2,
+          "avg_trade": -44.3,
+          "pf": 0.122
+        },
+        "IMP+VWAP": {
+          "trades": 28,
+          "net_usd": 102.21,
+          "avg_trade": 3.65,
+          "pf": 1.218
+        },
+        "REJ+VWAP": {
+          "trades": 51,
+          "net_usd": 370.2,
+          "avg_trade": 7.26,
+          "pf": 1.511
+        }
+      }
+    },
+    "MES_F618": {
+      "base": "MES_F618",
+      "parent": "ZF_MES_15m_F618_T40",
+      "chosen": "PB",
+      "filters": [
+        "PB"
+      ],
+      "eligible": [
+        "PB",
+        "VWAP"
+      ],
+      "positive_net_pool": [
+        "PB",
+        "VWAP"
+      ],
+      "count_relaxed": false,
+      "candidates": {
+        "PB": {
+          "trades": 228,
+          "net_usd": 392.12,
+          "avg_trade": 1.72,
+          "pf": 1.093
+        },
+        "IMP": {
+          "trades": 17,
+          "net_usd": -247.48,
+          "avg_trade": -14.56,
+          "pf": 0.432
+        },
+        "REJ": {
+          "trades": 4,
+          "net_usd": -50.2,
+          "avg_trade": -12.55,
+          "pf": 0.577
+        },
+        "VWAP": {
+          "trades": 108,
+          "net_usd": 174.98,
+          "avg_trade": 1.62,
+          "pf": 1.103
+        },
+        "PB+IMP": {
+          "trades": 15,
+          "net_usd": -274.51,
+          "avg_trade": -18.3,
+          "pf": 0.352
+        },
+        "PB+REJ": {
+          "trades": 0,
+          "net_usd": 0.0,
+          "avg_trade": null,
+          "pf": null
+        },
+        "PB+VWAP": {
+          "trades": 15,
+          "net_usd": 169.62,
+          "avg_trade": 11.31,
+          "pf": 1.814
+        },
+        "IMP+REJ": {
+          "trades": 0,
+          "net_usd": 0.0,
+          "avg_trade": null,
+          "pf": null
+        },
+        "IMP+VWAP": {
+          "trades": 2,
+          "net_usd": 77.4,
+          "avg_trade": 38.7,
+          "pf": "inf"
+        },
+        "REJ+VWAP": {
+          "trades": 0,
+          "net_usd": 0.0,
+          "avg_trade": null,
+          "pf": null
+        }
+      }
+    }
+  },
+  "is_trials": {
+    "ZFV_MNQ_5m_GP_T40_PB": {
+      "applied": "PB",
+      "trades": 1053,
+      "net_usd": -146.89
+    },
+    "ZFV_MNQ_5m_GP_T40_IMP": {
+      "applied": "IMP",
+      "trades": 102,
+      "net_usd": 40.66
+    },
+    "ZFV_MNQ_5m_GP_T40_REJ": {
+      "applied": "REJ",
+      "trades": 78,
+      "net_usd": 80.6
+    },
+    "ZFV_MNQ_5m_GP_T40_VWAP": {
+      "applied": "VWAP",
+      "trades": 1474,
+      "net_usd": 2334.5
+    },
+    "ZFV_MNQ_5m_GP_T40_COMBO": {
+      "applied": "PB+VWAP",
+      "trades": 281,
+      "net_usd": 664.85
+    },
+    "ZFV_MNQ_5m_F618_T40_PB": {
+      "applied": "PB",
+      "trades": 1103,
+      "net_usd": -390.45
+    },
+    "ZFV_MNQ_5m_F618_T40_IMP": {
+      "applied": "IMP",
+      "trades": 113,
+      "net_usd": 113.73
+    },
+    "ZFV_MNQ_5m_F618_T40_REJ": {
+      "applied": "REJ",
+      "trades": 89,
+      "net_usd": 86.3
+    },
+    "ZFV_MNQ_5m_F618_T40_VWAP": {
+      "applied": "VWAP",
+      "trades": 1595,
+      "net_usd": 2603.06
+    },
+    "ZFV_MNQ_5m_F618_T40_COMBO": {
+      "applied": "VWAP",
+      "trades": 1595,
+      "net_usd": 2603.06
+    },
+    "ZFV_MES_15m_F618_T40_PB": {
+      "applied": "PB",
+      "trades": 228,
+      "net_usd": 392.12
+    },
+    "ZFV_MES_15m_F618_T40_IMP": {
+      "applied": "IMP",
+      "trades": 17,
+      "net_usd": -247.48
+    },
+    "ZFV_MES_15m_F618_T40_REJ": {
+      "applied": "REJ",
+      "trades": 4,
+      "net_usd": -50.2
+    },
+    "ZFV_MES_15m_F618_T40_VWAP": {
+      "applied": "VWAP",
+      "trades": 108,
+      "net_usd": 174.98
+    },
+    "ZFV_MES_15m_F618_T40_COMBO": {
+      "applied": "PB",
+      "trades": 228,
+      "net_usd": 392.12
+    }
+  }
+}

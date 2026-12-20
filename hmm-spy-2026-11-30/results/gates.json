@@ -1,0 +1,81 @@
+{
+  "A1_sharpe_gt": true,
+  "A2_dd": true,
+  "A3_cagr": true,
+  "GateA": true,
+  "B_sharpe_percentile_OOS": 69.3,
+  "GateB": false,
+  "C1_6bp_A1": true,
+  "C1_6bp_A2": true,
+  "GateC1": true,
+  "C2_cells": {
+    "C": true,
+    "S1": true,
+    "S3": true,
+    "S5": true,
+    "S6": true
+  },
+  "C2_n_pass": 5,
+  "GateC2": true,
+  "GateC": true,
+  "D_cagr_edge": 0.00856961859935712,
+  "D_dd_edge": 0.06100270428631116,
+  "GateD": true,
+  "verdict": "REJECT",
+  "standard_verdict": "REJECT",
+  "p_oos": {
+    "cagr": 0.0941435219460347,
+    "max_dd": -0.20063911618342278,
+    "sharpe": 0.6533653144240044,
+    "sortino": 0.88488287376554,
+    "time_invested": 0.7515054195102369,
+    "switches_per_year": 12.038538739462064,
+    "n_days": 2491,
+    "n_switches": 119,
+    "end_wealth": 2.433583706517153
+  },
+  "sma_oos": {
+    "cagr": 0.08557390334667758,
+    "max_dd": -0.26164182046973394,
+    "sharpe": 0.5083570440057327,
+    "sortino": 0.688651170062087,
+    "time_invested": 0.8317944600562023,
+    "switches_per_year": 2.02328382175833,
+    "n_days": 2491,
+    "n_switches": 20,
+    "end_wealth": 2.2515950492175567
+  },
+  "bh_oos": {
+    "cagr": 0.1451134646308967,
+    "max_dd": -0.3371724567566039,
+    "sharpe": 0.6984831381743777,
+    "sortino": 0.9793394845071943,
+    "time_invested": 1.0,
+    "switches_per_year": 0.0,
+    "n_days": 2491,
+    "n_switches": 0,
+    "end_wealth": 3.8169191633278157
+  },
+  "p_oos_6bp": {
+    "cagr": 0.0901973096539399,
+    "max_dd": -0.20709067847673268,
+    "sharpe": 0.6199191920709057,
+    "sortino": 0.838313375852838,
+    "time_invested": 0.7515054195102369,
+    "switches_per_year": 12.038538739462064,
+    "n_days": 2491,
+    "n_switches": 119,
+    "end_wealth": 2.34819952464863
+  },
+  "sma_oos_6bp": {
+    "cagr": 0.08491487957530985,
+    "max_dd": -0.2629702670430556,
+    "sharpe": 0.5036802398522677,
+    "sortino": 0.6821933671241467,
+    "time_invested": 0.8317944600562023,
+    "switches_per_year": 2.02328382175833,
+    "n_days": 2491,
+    "n_switches": 20,
+    "end_wealth": 2.23811988094393
+  }
+}

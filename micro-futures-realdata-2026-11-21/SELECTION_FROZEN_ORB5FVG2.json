@@ -1,0 +1,8 @@
+{
+  "family": "ORB5FVG2",
+  "trial": "ORB5FVG2_MNQ_ENGB_C1_3R_1100",
+  "reason": "highest IS net $ among promotable trials with IS trades>=200 and IS net>0",
+  "eligible": true,
+  "is_net_usd": 1253.3,
+  "is_trades": 264
+}

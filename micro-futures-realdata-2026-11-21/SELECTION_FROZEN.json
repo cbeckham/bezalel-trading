@@ -1,0 +1,124 @@
+{
+ "frozen_at": "2026-11-21T11:00:52.758764-08:00",
+ "n_trials": 16,
+ "bonferroni_alpha": 0.003125,
+ "primary": {
+  "trial": "R2_MNQ_NF",
+  "reason": "highest IS net $ among IS trades>=200 and IS net>0",
+  "eligible": true
+ },
+ "is_net_ranked": [
+  {
+   "trial": "R2_MNQ_NF",
+   "trades": 1062,
+   "net_usd": 2024.9,
+   "pf": 1.039,
+   "net_usd_2x": -539.2
+  },
+  {
+   "trial": "R2_MNQ_RV",
+   "trades": 939,
+   "net_usd": 1433.3,
+   "pf": 1.031,
+   "net_usd_2x": -432.4
+  },
+  {
+   "trial": "R2_MNQ_TOD",
+   "trades": 542,
+   "net_usd": 757.4,
+   "pf": 1.029,
+   "net_usd_2x": -1152.2
+  },
+  {
+   "trial": "R5_MNQ_RV10",
+   "trades": 595,
+   "net_usd": 493.0,
+   "pf": 1.022,
+   "net_usd_2x": -875.0
+  },
+  {
+   "trial": "R5_MNQ_NF",
+   "trades": 719,
+   "net_usd": 380.3,
+   "pf": 1.014,
+   "net_usd_2x": -1128.4
+  },
+  {
+   "trial": "R5_MES_RV10",
+   "trades": 443,
+   "net_usd": 360.35,
+   "pf": 1.03,
+   "net_usd_2x": -1211.9
+  },
+  {
+   "trial": "R5_MES_RV12",
+   "trades": 376,
+   "net_usd": 351.2,
+   "pf": 1.035,
+   "net_usd_2x": -985.2
+  },
+  {
+   "trial": "R5_MES_NF",
+   "trades": 521,
+   "net_usd": -198.55,
+   "pf": 0.986,
+   "net_usd_2x": -1824.7
+  },
+  {
+   "trial": "R5_MNQ_RV12",
+   "trades": 475,
+   "net_usd": -581.0,
+   "pf": 0.968,
+   "net_usd_2x": -1698.1
+  },
+  {
+   "trial": "R2_MES_RV",
+   "trades": 938,
+   "net_usd": -1246.9,
+   "pf": 0.957,
+   "net_usd_2x": -3953.8
+  },
+  {
+   "trial": "R2_MES_TOD",
+   "trades": 584,
+   "net_usd": -1940.45,
+   "pf": 0.896,
+   "net_usd_2x": -3768.4
+  },
+  {
+   "trial": "R2_MES_NF",
+   "trades": 1076,
+   "net_usd": -2227.55,
+   "pf": 0.934,
+   "net_usd_2x": -5631.35
+  },
+  {
+   "trial": "R7_MNQ_T30",
+   "trades": 3022,
+   "net_usd": -6476.6,
+   "pf": 0.882,
+   "net_usd_2x": -11930.2
+  },
+  {
+   "trial": "R7_MES_T30",
+   "trades": 2878,
+   "net_usd": -6505.15,
+   "pf": 0.875,
+   "net_usd_2x": -15685.0
+  },
+  {
+   "trial": "R7_MES_T20",
+   "trades": 3032,
+   "net_usd": -10520.35,
+   "pf": 0.752,
+   "net_usd_2x": -20105.4
+  },
+  {
+   "trial": "R7_MNQ_T20",
+   "trades": 3081,
+   "net_usd": -13025.8,
+   "pf": 0.707,
+   "net_usd_2x": -18946.2
+  }
+ ]
+}

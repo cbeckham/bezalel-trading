@@ -1,0 +1,144 @@
+{
+  "meta": {
+    "cutoff": "2026-11-04",
+    "spy_start": "1993-01-29",
+    "vix_source": "CBOE official",
+    "seed_sell_rule": "note_tweet: sell when VIX back under $14 \u2192 strict <14"
+  },
+  "F1": {
+    "strict_lt14": {
+      "start": "1993-01-29",
+      "end": "2026-11-04",
+      "years": 33.763,
+      "end_equity": 6560.28,
+      "cagr": 0.0595,
+      "max_drawdown_pct": -0.5045,
+      "peak_dollar_dd": -1055.17,
+      "worst_month": -0.1652,
+      "pct_pos_months": 0.6906,
+      "n_trades": 25,
+      "trades_per_year": 0.74,
+      "pct_days_invested": 54.38,
+      "avg_exposure": 47.47,
+      "beats_flat6": false,
+      "beats_bh": false,
+      "illegal_exits": []
+    },
+    "le15_compare": {
+      "start": "1993-01-29",
+      "end": "2026-11-04",
+      "years": 33.763,
+      "end_equity": 6944.56,
+      "cagr": 0.0613,
+      "max_drawdown_pct": -0.506,
+      "peak_dollar_dd": -1175.67,
+      "worst_month": -0.1652,
+      "pct_pos_months": 0.7203,
+      "n_trades": 37,
+      "trades_per_year": 1.1,
+      "pct_days_invested": 47.4,
+      "avg_exposure": 41.59,
+      "beats_flat6": true
+    },
+    "delta_end_lt14_minus_le15": -384.2796708984897
+  },
+  "F2": "SKIP_untestable_no_metric",
+  "F3": [
+    {
+      "kind": "independent_cd252",
+      "label": "ge40",
+      "n": 9,
+      "hit_rate": 0.3333333333333333,
+      "median_ret": 0.2409368843024966,
+      "worst": -0.14668093787714687,
+      "n_pre_author": 9,
+      "hit_rate_pre": 0.3333333333333333,
+      "n_post_author": 0,
+      "hit_rate_post": null,
+      "author_claim_95pct": 0.95
+    },
+    {
+      "kind": "independent_cd252",
+      "label": "strict_gt40",
+      "n": 9,
+      "hit_rate": 0.3333333333333333,
+      "median_ret": 0.2409368843024966,
+      "worst": -0.14668093787714687,
+      "n_pre_author": 9,
+      "hit_rate_pre": 0.3333333333333333,
+      "n_post_author": 0,
+      "hit_rate_post": null,
+      "author_claim_95pct": 0.95
+    },
+    {
+      "kind": "overlapping_cd63",
+      "label": "ge40",
+      "n": 12,
+      "hit_rate": 0.4166666666666667,
+      "median_ret": 0.2760513255607109,
+      "worst": -0.14668093787714687,
+      "n_pre_author": 12,
+      "hit_rate_pre": 0.4166666666666667,
+      "n_post_author": 0,
+      "hit_rate_post": null,
+      "author_claim_95pct": 0.95
+    },
+    {
+      "kind": "overlapping_cd63",
+      "label": "strict_gt40",
+      "n": 12,
+      "hit_rate": 0.4166666666666667,
+      "median_ret": 0.2760513255607109,
+      "worst": -0.14668093787714687,
+      "n_pre_author": 12,
+      "hit_rate_pre": 0.4166666666666667,
+      "n_post_author": 0,
+      "hit_rate_post": null,
+      "author_claim_95pct": 0.95
+    }
+  ],
+  "F5": {
+    "n": 5494,
+    "mean": 0.00034084726897423077,
+    "median": 0.0005732882988824795,
+    "pct_pos": 0.5573352748452858,
+    "worst": -0.10448516595491886,
+    "best": 0.06132545877938256,
+    "naive_end": 5258.531722448412,
+    "note": "Overnight close->next open on daily data. Intraday 9:30-10 and 14:00-15:00 ET NOT tested \u2014 no public minute data in this environment; do not fabricate."
+  },
+  "F6_portfolio": {
+    "start": "2021-11-17",
+    "end": "2026-11-04",
+    "years": 4.964,
+    "end_equity": 2350.43,
+    "cagr": 0.2052,
+    "max_drawdown_pct": -0.6806,
+    "peak_dollar_dd": -805.05,
+    "worst_month": -0.2834,
+    "pct_pos_months": 0.569,
+    "n_trades": 49,
+    "trades_per_year": 9.87,
+    "beats_flat6": true,
+    "beats_spy": true,
+    "flat6_end": 1242.8,
+    "spy_bh_end": 1625.25,
+    "window": "common_5ticker_cash",
+    "init": "cash_sleeve"
+  },
+  "F6_port_25bps_end": 2340.6688972007883,
+  "CALLS_summary": {
+    "n_posts": 67,
+    "n_with_20d": 37,
+    "mean_20d": -0.055093381219060635,
+    "median_20d": -0.021505454268615453,
+    "mean_excess_20d": -0.06185427530344827,
+    "stance_counts": {
+      "priced_targets": 29,
+      "conditional": 20,
+      "buy_bias": 18
+    },
+    "spcx_posts": 4,
+    "spcx_note": "Yahoo lists SPCX as Space Exploration Technologies Corp. equity NMS \u2014 verify issuer identity before any action; a standing exclusion may still apply"
+  }
+}

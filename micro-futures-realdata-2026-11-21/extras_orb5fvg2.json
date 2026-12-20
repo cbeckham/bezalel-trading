@@ -1,0 +1,602 @@
+{
+ "ORB5FVG2_MES_ENGW_C1_3R_1100": {
+  "lucky": {
+   "lucky_full": {
+    "n_windows": 1842,
+    "n_with_min_trades": 0,
+    "n_lucky": 0,
+    "frac_all_windows": 0.0,
+    "frac_of_active": null
+   },
+   "lucky_OOS": {
+    "n_windows": 680,
+    "n_with_min_trades": 0,
+    "n_lucky": 0,
+    "frac_all_windows": 0.0,
+    "frac_of_active": null
+   },
+   "wr_bar": 0.4,
+   "mc": {
+    "n1": {
+     "n_contracts": 1,
+     "P_ruin_lt500": 0.0,
+     "P_plus500pct": 0.0,
+     "median_end": 2000.0
+    },
+    "n2": {
+     "n_contracts": 2,
+     "P_ruin_lt500": 0.0,
+     "P_plus500pct": 0.0,
+     "median_end": 2000.0
+    },
+    "n3": {
+     "n_contracts": 3,
+     "P_ruin_lt500": 0.0,
+     "P_plus500pct": 0.0,
+     "median_end": 2000.0
+    }
+   }
+  },
+  "gates": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": false,
+   "boot_bonferroni": false
+  },
+  "verdict": "REJECT",
+  "boot_p": 1.0
+ },
+ "ORB5FVG2_MNQ_ENGW_C1_3R_1100": {
+  "lucky": {
+   "lucky_full": {
+    "n_windows": 1844,
+    "n_with_min_trades": 0,
+    "n_lucky": 0,
+    "frac_all_windows": 0.0,
+    "frac_of_active": null
+   },
+   "lucky_OOS": {
+    "n_windows": 681,
+    "n_with_min_trades": 0,
+    "n_lucky": 0,
+    "frac_all_windows": 0.0,
+    "frac_of_active": null
+   },
+   "wr_bar": 0.4,
+   "mc": {
+    "n1": {
+     "n_contracts": 1,
+     "P_ruin_lt500": 0.0,
+     "P_plus500pct": 0.0,
+     "median_end": 2000.0
+    },
+    "n2": {
+     "n_contracts": 2,
+     "P_ruin_lt500": 0.0,
+     "P_plus500pct": 0.0,
+     "median_end": 2000.0
+    },
+    "n3": {
+     "n_contracts": 3,
+     "P_ruin_lt500": 0.0,
+     "P_plus500pct": 0.0,
+     "median_end": 2000.0
+    }
+   }
+  },
+  "gates": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": true,
+   "oos_net_2x_pos": true,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": false,
+   "boot_bonferroni": true
+  },
+  "verdict": "REJECT",
+  "boot_p": 4.999750012499375e-05
+ },
+ "ORB5FVG2_MES_ENGW_C1_2R_1100": {
+  "lucky": {
+   "lucky_full": {
+    "n_windows": 1842,
+    "n_with_min_trades": 0,
+    "n_lucky": 0,
+    "frac_all_windows": 0.0,
+    "frac_of_active": null
+   },
+   "lucky_OOS": {
+    "n_windows": 680,
+    "n_with_min_trades": 0,
+    "n_lucky": 0,
+    "frac_all_windows": 0.0,
+    "frac_of_active": null
+   },
+   "wr_bar": 0.5,
+   "mc": {
+    "n1": {
+     "n_contracts": 1,
+     "P_ruin_lt500": 0.0,
+     "P_plus500pct": 0.0,
+     "median_end": 2000.0
+    },
+    "n2": {
+     "n_contracts": 2,
+     "P_ruin_lt500": 0.0,
+     "P_plus500pct": 0.0,
+     "median_end": 2000.0
+    },
+    "n3": {
+     "n_contracts": 3,
+     "P_ruin_lt500": 0.0,
+     "P_plus500pct": 0.0,
+     "median_end": 2000.0
+    }
+   }
+  },
+  "gates": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": false,
+   "boot_bonferroni": false
+  },
+  "verdict": "REJECT",
+  "boot_p": 1.0
+ },
+ "ORB5FVG2_MNQ_ENGW_C1_2R_1100": {
+  "lucky": {
+   "lucky_full": {
+    "n_windows": 1844,
+    "n_with_min_trades": 0,
+    "n_lucky": 0,
+    "frac_all_windows": 0.0,
+    "frac_of_active": null
+   },
+   "lucky_OOS": {
+    "n_windows": 681,
+    "n_with_min_trades": 0,
+    "n_lucky": 0,
+    "frac_all_windows": 0.0,
+    "frac_of_active": null
+   },
+   "wr_bar": 0.5,
+   "mc": {
+    "n1": {
+     "n_contracts": 1,
+     "P_ruin_lt500": 0.0,
+     "P_plus500pct": 0.0,
+     "median_end": 2000.0
+    },
+    "n2": {
+     "n_contracts": 2,
+     "P_ruin_lt500": 0.0,
+     "P_plus500pct": 0.0,
+     "median_end": 2000.0
+    },
+    "n3": {
+     "n_contracts": 3,
+     "P_ruin_lt500": 0.0,
+     "P_plus500pct": 0.0,
+     "median_end": 2000.0
+    }
+   }
+  },
+  "gates": {
+   "is_net_pos": true,
+   "is_net_2x_pos": true,
+   "oos_net_pos": true,
+   "oos_net_2x_pos": true,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": false,
+   "boot_bonferroni": true
+  },
+  "verdict": "MARGINAL (net>0 both periods at base, failed other gate)",
+  "boot_p": 4.999750012499375e-05
+ },
+ "ORB5FVG2_MES_ENGB_C1_3R_1100": {
+  "lucky": {
+   "lucky_full": {
+    "n_windows": 1842,
+    "n_with_min_trades": 1094,
+    "n_lucky": 247,
+    "frac_all_windows": 0.1341,
+    "frac_of_active": 0.2258
+   },
+   "lucky_OOS": {
+    "n_windows": 680,
+    "n_with_min_trades": 262,
+    "n_lucky": 27,
+    "frac_all_windows": 0.0397,
+    "frac_of_active": 0.1031
+   },
+   "wr_bar": 0.4,
+   "mc": {
+    "n1": {
+     "n_contracts": 1,
+     "P_ruin_lt500": 0.0,
+     "P_plus500pct": 0.0,
+     "median_end": 1925.0
+    },
+    "n2": {
+     "n_contracts": 2,
+     "P_ruin_lt500": 0.001,
+     "P_plus500pct": 0.0,
+     "median_end": 1849.0
+    },
+    "n3": {
+     "n_contracts": 3,
+     "P_ruin_lt500": 0.0234,
+     "P_plus500pct": 0.0,
+     "median_end": 1774.0
+    }
+   }
+  },
+  "gates": {
+   "is_net_pos": true,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": false,
+   "boot_bonferroni": false
+  },
+  "verdict": "REJECT",
+  "boot_p": 1.0
+ },
+ "ORB5FVG2_MNQ_ENGB_C1_3R_1100": {
+  "lucky": {
+   "lucky_full": {
+    "n_windows": 1844,
+    "n_with_min_trades": 582,
+    "n_lucky": 137,
+    "frac_all_windows": 0.0743,
+    "frac_of_active": 0.2354
+   },
+   "lucky_OOS": {
+    "n_windows": 681,
+    "n_with_min_trades": 63,
+    "n_lucky": 29,
+    "frac_all_windows": 0.0426,
+    "frac_of_active": 0.4603
+   },
+   "wr_bar": 0.4,
+   "mc": {
+    "n1": {
+     "n_contracts": 1,
+     "P_ruin_lt500": 0.0,
+     "P_plus500pct": 0.0,
+     "median_end": 1979.0
+    },
+    "n2": {
+     "n_contracts": 2,
+     "P_ruin_lt500": 0.0112,
+     "P_plus500pct": 0.0,
+     "median_end": 1959.0
+    },
+    "n3": {
+     "n_contracts": 3,
+     "P_ruin_lt500": 0.0882,
+     "P_plus500pct": 0.0,
+     "median_end": 1932.0
+    }
+   }
+  },
+  "gates": {
+   "is_net_pos": true,
+   "is_net_2x_pos": true,
+   "oos_net_pos": true,
+   "oos_net_2x_pos": true,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": false,
+   "boot_bonferroni": false
+  },
+  "verdict": "MARGINAL (net>0 both periods at base, failed other gate)",
+  "boot_p": 0.40812959352032396
+ },
+ "ORB5FVG2_MES_ENGW_C1_3R_FULL": {
+  "lucky": {
+   "lucky_full": {
+    "n_windows": 1842,
+    "n_with_min_trades": 0,
+    "n_lucky": 0,
+    "frac_all_windows": 0.0,
+    "frac_of_active": null
+   },
+   "lucky_OOS": {
+    "n_windows": 680,
+    "n_with_min_trades": 0,
+    "n_lucky": 0,
+    "frac_all_windows": 0.0,
+    "frac_of_active": null
+   },
+   "wr_bar": 0.4,
+   "mc": {
+    "n1": {
+     "n_contracts": 1,
+     "P_ruin_lt500": 0.0,
+     "P_plus500pct": 0.0,
+     "median_end": 2000.0
+    },
+    "n2": {
+     "n_contracts": 2,
+     "P_ruin_lt500": 0.0,
+     "P_plus500pct": 0.0,
+     "median_end": 2000.0
+    },
+    "n3": {
+     "n_contracts": 3,
+     "P_ruin_lt500": 0.0,
+     "P_plus500pct": 0.0,
+     "median_end": 2000.0
+    }
+   }
+  },
+  "gates": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": false,
+   "boot_bonferroni": false
+  },
+  "verdict": "REJECT",
+  "boot_p": 1.0
+ },
+ "ORB5FVG2_MNQ_ENGW_C1_3R_FULL": {
+  "lucky": {
+   "lucky_full": {
+    "n_windows": 1844,
+    "n_with_min_trades": 0,
+    "n_lucky": 0,
+    "frac_all_windows": 0.0,
+    "frac_of_active": null
+   },
+   "lucky_OOS": {
+    "n_windows": 681,
+    "n_with_min_trades": 0,
+    "n_lucky": 0,
+    "frac_all_windows": 0.0,
+    "frac_of_active": null
+   },
+   "wr_bar": 0.4,
+   "mc": {
+    "n1": {
+     "n_contracts": 1,
+     "P_ruin_lt500": 0.0,
+     "P_plus500pct": 0.0,
+     "median_end": 2000.0
+    },
+    "n2": {
+     "n_contracts": 2,
+     "P_ruin_lt500": 0.0,
+     "P_plus500pct": 0.0,
+     "median_end": 2000.0
+    },
+    "n3": {
+     "n_contracts": 3,
+     "P_ruin_lt500": 0.0,
+     "P_plus500pct": 0.0,
+     "median_end": 2000.0
+    }
+   }
+  },
+  "gates": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": true,
+   "oos_net_2x_pos": true,
+   "oos_pf_gt_1_2": true,
+   "oos_trades_ge_200": false,
+   "boot_bonferroni": false
+  },
+  "verdict": "REJECT",
+  "boot_p": 0.2635368231588421
+ },
+ "ORB5FVG2_MES_NOENG_C1_3R_1100": {
+  "lucky": {
+   "lucky_full": {
+    "n_windows": 1842,
+    "n_with_min_trades": 1842,
+    "n_lucky": 190,
+    "frac_all_windows": 0.1031,
+    "frac_of_active": 0.1031
+   },
+   "lucky_OOS": {
+    "n_windows": 680,
+    "n_with_min_trades": 680,
+    "n_lucky": 72,
+    "frac_all_windows": 0.1059,
+    "frac_of_active": 0.1059
+   },
+   "wr_bar": 0.4,
+   "mc": {
+    "n1": {
+     "n_contracts": 1,
+     "P_ruin_lt500": 0.0,
+     "P_plus500pct": 0.0,
+     "median_end": 1860.0
+    },
+    "n2": {
+     "n_contracts": 2,
+     "P_ruin_lt500": 0.0089,
+     "P_plus500pct": 0.0,
+     "median_end": 1721.0
+    },
+    "n3": {
+     "n_contracts": 3,
+     "P_ruin_lt500": 0.117,
+     "P_plus500pct": 0.0,
+     "median_end": 1581.0
+    }
+   }
+  },
+  "gates": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "verdict": "CONTROL (NOENG REJECT bookkeeping)",
+  "boot_p": 1.0
+ },
+ "ORB5FVG2_MNQ_NOENG_C1_3R_1100": {
+  "lucky": {
+   "lucky_full": {
+    "n_windows": 1844,
+    "n_with_min_trades": 1843,
+    "n_lucky": 168,
+    "frac_all_windows": 0.0911,
+    "frac_of_active": 0.0912
+   },
+   "lucky_OOS": {
+    "n_windows": 681,
+    "n_with_min_trades": 680,
+    "n_lucky": 71,
+    "frac_all_windows": 0.1043,
+    "frac_of_active": 0.1044
+   },
+   "wr_bar": 0.4,
+   "mc": {
+    "n1": {
+     "n_contracts": 1,
+     "P_ruin_lt500": 0.001,
+     "P_plus500pct": 0.0,
+     "median_end": 1890.0
+    },
+    "n2": {
+     "n_contracts": 2,
+     "P_ruin_lt500": 0.1419,
+     "P_plus500pct": 0.0,
+     "median_end": 1771.0
+    },
+    "n3": {
+     "n_contracts": 3,
+     "P_ruin_lt500": 0.3484,
+     "P_plus500pct": 0.0,
+     "median_end": 1505.0
+    }
+   }
+  },
+  "gates": {
+   "is_net_pos": true,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": true,
+   "boot_bonferroni": false
+  },
+  "verdict": "CONTROL (NOENG REJECT bookkeeping)",
+  "boot_p": 1.0
+ },
+ "ORB5FVG2_MES_RND_C1_3R_1100": {
+  "lucky": {
+   "lucky_full": {
+    "n_windows": 1842,
+    "n_with_min_trades": 0,
+    "n_lucky": 0,
+    "frac_all_windows": 0.0,
+    "frac_of_active": null
+   },
+   "lucky_OOS": {
+    "n_windows": 680,
+    "n_with_min_trades": 0,
+    "n_lucky": 0,
+    "frac_all_windows": 0.0,
+    "frac_of_active": null
+   },
+   "wr_bar": 0.4,
+   "mc": {
+    "n1": {
+     "n_contracts": 1,
+     "P_ruin_lt500": 0.0,
+     "P_plus500pct": 0.0,
+     "median_end": 2000.0
+    },
+    "n2": {
+     "n_contracts": 2,
+     "P_ruin_lt500": 0.0,
+     "P_plus500pct": 0.0,
+     "median_end": 2000.0
+    },
+    "n3": {
+     "n_contracts": 3,
+     "P_ruin_lt500": 0.0,
+     "P_plus500pct": 0.0,
+     "median_end": 2000.0
+    }
+   }
+  },
+  "gates": {
+   "is_net_pos": false,
+   "is_net_2x_pos": false,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": false,
+   "boot_bonferroni": false
+  },
+  "verdict": "CONTROL (RND REJECT bookkeeping; cannot promote)",
+  "boot_p": 1.0
+ },
+ "ORB5FVG2_MNQ_RND_C1_3R_1100": {
+  "lucky": {
+   "lucky_full": {
+    "n_windows": 1844,
+    "n_with_min_trades": 0,
+    "n_lucky": 0,
+    "frac_all_windows": 0.0,
+    "frac_of_active": null
+   },
+   "lucky_OOS": {
+    "n_windows": 681,
+    "n_with_min_trades": 0,
+    "n_lucky": 0,
+    "frac_all_windows": 0.0,
+    "frac_of_active": null
+   },
+   "wr_bar": 0.4,
+   "mc": {
+    "n1": {
+     "n_contracts": 1,
+     "P_ruin_lt500": 0.0,
+     "P_plus500pct": 0.0,
+     "median_end": 2000.0
+    },
+    "n2": {
+     "n_contracts": 2,
+     "P_ruin_lt500": 0.0,
+     "P_plus500pct": 0.0,
+     "median_end": 2000.0
+    },
+    "n3": {
+     "n_contracts": 3,
+     "P_ruin_lt500": 0.0,
+     "P_plus500pct": 0.0,
+     "median_end": 2000.0
+    }
+   }
+  },
+  "gates": {
+   "is_net_pos": true,
+   "is_net_2x_pos": true,
+   "oos_net_pos": false,
+   "oos_net_2x_pos": false,
+   "oos_pf_gt_1_2": false,
+   "oos_trades_ge_200": false,
+   "boot_bonferroni": false
+  },
+  "verdict": "CONTROL (RND REJECT bookkeeping; cannot promote)",
+  "boot_p": 1.0
+ }
+}

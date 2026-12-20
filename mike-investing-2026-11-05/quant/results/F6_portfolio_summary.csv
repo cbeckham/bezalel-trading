@@ -1,0 +1,2 @@
+start,end,years,end_equity,cagr,max_drawdown_pct,peak_dollar_dd,worst_month,pct_pos_months,n_trades,trades_per_year,beats_flat6,beats_spy,flat6_end,spy_bh_end,window,init
+2021-11-17,2026-11-04,4.964,2350.43,0.2052,-0.6806,-805.05,-0.2834,0.569,49,9.87,True,True,1242.8,1625.25,common_5ticker_cash,cash_sleeve

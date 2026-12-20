@@ -1,0 +1,134 @@
+{
+ "created": "2026-12-20 PT",
+ "primary_source": "Coinbase Exchange public candles API https://api.exchange.coinbase.com/products/BTC-USD/candles (UTC)",
+ "corroboration_source": "Yahoo Finance BTC-USD daily via yfinance",
+ "files": {
+  "data/coinbase_btc_usd_daily.csv": {
+   "sha256": "d4130ff2a1a54b16801cfbf2ee002c25e0cd369d55df56d10a7d1707f9fd82b1"
+  },
+  "data/coinbase_btc_usd_1h.csv": {
+   "sha256": "c38500ebbe8dc92981ad223f8f727671d09ca0e0b4d6af408fb5308d8c721931"
+  },
+  "data/yahoo_btc_usd_daily.csv": {
+   "sha256": "beb27b8db3d7e65ea67743d5bc18522c6574010657ff27946e0552a14045e142"
+  }
+ },
+ "daily": {
+  "granularity": "86400 (UTC days)",
+  "fetched_range": [
+   "2017-06-01 00:00:00+00:00",
+   "2026-12-20 00:00:00+00:00"
+  ],
+  "rows_fetched": 3490,
+  "used_range": [
+   "2017-06-01 (warm-up)",
+   "2026-12-19"
+  ],
+  "evaluation": "2018-01-01..2026-12-19",
+  "missing_days": 0,
+  "duplicates": 0,
+  "note": "2026-12-20 partial candle dropped"
+ },
+ "4h": {
+  "note": "Coinbase API rejects granularity=14400 (Unsupported granularity); fetched 3600 (1h) and resampled to 4h UTC buckets (00,04,08,12,16,20).",
+  "fetched_range_1h": [
+   "2020-07-01 00:00:00+00:00",
+   "2026-12-20 00:00:00+00:00"
+  ],
+  "rows_1h": 56713,
+  "missing_hours": 0,
+  "duplicates": 0,
+  "bars_4h_complete": 14178,
+  "incomplete_4h_buckets_dropped": 0,
+  "evaluation": "2021-01-01..2026-12-19"
+ },
+ "internal_consistency": {
+  "coinbase_daily_close_vs_1h_aggregated_daily_close_max_abs_diff": 58.67000000000007,
+  "days_compared": 2362,
+  "note": "Only 2020-09-04 differs (Coinbase daily close 10168.40 vs last 1h close of that UTC day, by $58.67); it is before the 4H evaluation start and daily tests use daily candles, so no effect. Open/high/low identical on all days.",
+  "days_differing": 1
+ },
+ "yahoo_reconciliation": {
+  "days_compared": 3275,
+  "close_median_abs_pct_diff": 0.0615031906960766,
+  "close_p99_abs_pct_diff": 1.8405111053993513,
+  "close_max_abs_pct_diff": 3.6280554652169865,
+  "days_close_diff_gt_1pct": 212,
+  "by_year_median_abs_pct": {
+   "2018": 0.5506,
+   "2019": 0.422,
+   "2020": 0.1609,
+   "2021": 0.0927,
+   "2022": 0.068,
+   "2023": 0.0221,
+   "2024": 0.0253,
+   "2025": 0.0221,
+   "2026": 0.0201
+  },
+  "by_year_days_gt_1pct": {
+   "2018": 102,
+   "2019": 98,
+   "2020": 7,
+   "2021": 4,
+   "2022": 1,
+   "2023": 0,
+   "2024": 0,
+   "2025": 0,
+   "2026": 0
+  },
+  "daily_log_return_correlation": 0.9952999232960421,
+  "recent_dec_2026": [
+   {
+    "date": "2026-12-10",
+    "coinbase_close": 46884.03,
+    "yahoo_close": 46876.62890625
+   },
+   {
+    "date": "2026-12-11",
+    "coinbase_close": 46934.52,
+    "yahoo_close": 46930.4453125
+   },
+   {
+    "date": "2026-12-12",
+    "coinbase_close": 47606.49,
+    "yahoo_close": 47602.0625
+   },
+   {
+    "date": "2026-12-13",
+    "coinbase_close": 47568.4,
+    "yahoo_close": 47585.7734375
+   },
+   {
+    "date": "2026-12-14",
+    "coinbase_close": 45702.56,
+    "yahoo_close": 45696.640625
+   },
+   {
+    "date": "2026-12-15",
+    "coinbase_close": 44237.8,
+    "yahoo_close": 44234.39453125
+   },
+   {
+    "date": "2026-12-16",
+    "coinbase_close": 43982.33,
+    "yahoo_close": 43988.5390625
+   },
+   {
+    "date": "2026-12-17",
+    "coinbase_close": 44770.85,
+    "yahoo_close": 44772.53515625
+   },
+   {
+    "date": "2026-12-18",
+    "coinbase_close": 45696.65,
+    "yahoo_close": 45702.828125
+   },
+   {
+    "date": "2026-12-19",
+    "coinbase_close": 47045.29,
+    "yahoo_close": 47046.83984375
+   }
+  ],
+  "comment": "Discrepancies concentrated in 2018-2019 (Yahoo BTC-USD is a composite across exchanges; median ~0.4-0.55% then). From 2023 on, median diff ~0.02-0.03% and no day differs by >1%. No date shift (lag +/-1 day worsens agreement). Coinbase used as primary."
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "frozen_at": "2026-11-21T09:54:01.894798-08:00",
+ "selection": {
+  "R1_MES": {
+   "trial": "R1_MES_V1",
+   "is_pass": false
+  },
+  "R1_MNQ": null,
+  "R2_MES": {
+   "trial": "R2_MES_V0",
+   "is_pass": false
+  },
+  "R2_MNQ": null,
+  "R3_MES": {
+   "trial": "R3_MES_V1",
+   "is_pass": false
+  },
+  "R3_MNQ": {
+   "trial": "R3_MNQ_V2",
+   "is_pass": false
+  },
+  "R4_MES": {
+   "trial": "R4_MES_V1",
+   "is_pass": false
+  },
+  "R4_MNQ": {
+   "trial": "R4_MNQ_V0",
+   "is_pass": false
+  },
+  "R5_MES": {
+   "trial": "R5_MES_V1",
+   "is_pass": false
+  },
+  "R5_MNQ": null,
+  "R6_SPRD": {
+   "trial": "R6_SPRD_V2",
+   "is_pass": false
+  }
+ }
+}

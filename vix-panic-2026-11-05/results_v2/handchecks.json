@@ -1,0 +1,355 @@
+[
+  {
+    "label": "P_severity_25_45_15_50_100_GFC",
+    "n_sells": 0,
+    "illegal_exits": [],
+    "ok": true,
+    "trades": [
+      {
+        "date": "2008-09-30 00:00:00",
+        "side": "buy",
+        "shares": 10.823934012367356,
+        "px": 81.92595721740481,
+        "cost": 0.8867611548212209,
+        "weight": 1.0,
+        "state": "panic",
+        "vix_prior": 46.72,
+        "note": "regime_open"
+      }
+    ],
+    "downgrade_sells_to_base": 0
+  },
+  {
+    "label": "P_severity_25_45_15_50_100_COVID",
+    "n_sells": 0,
+    "illegal_exits": [],
+    "ok": true,
+    "trades": [
+      {
+        "date": "2020-02-25 00:00:00",
+        "side": "buy",
+        "shares": 5.006540782989699,
+        "px": 294.5461162383918,
+        "cost": 1.474657143418733,
+        "weight": 0.5,
+        "state": "base",
+        "vix_prior": 25.03,
+        "note": "regime_open"
+      },
+      {
+        "date": "2020-03-10 00:00:00",
+        "side": "buy",
+        "shares": 5.697411433819706,
+        "px": 258.8121992811534,
+        "cost": 1.4745595833964678,
+        "weight": 1.0,
+        "state": "panic",
+        "vix_prior": 54.46,
+        "note": "regime_open"
+      }
+    ],
+    "downgrade_sells_to_base": 0
+  },
+  {
+    "label": "V_dynamic_resize_25_45_15_GFC",
+    "n_sells": 10,
+    "illegal_exits": [],
+    "ok": true,
+    "trades": [
+      {
+        "date": "2008-09-30 00:00:00",
+        "side": "buy",
+        "shares": 11.37197743050416,
+        "px": 81.92595721740481,
+        "cost": 0.931660136448777,
+        "weight": 1.0,
+        "state": "panic",
+        "vix_prior": 46.72,
+        "note": "regime_open"
+      },
+      {
+        "date": "2008-10-01 00:00:00",
+        "side": "sell",
+        "shares": 10.111956054948632,
+        "px": 83.19623451197221,
+        "cost": 0.8412766673222636,
+        "weight": 0.5,
+        "state": "base",
+        "vix_prior": 39.39,
+        "note": "regime_open"
+      },
+      {
+        "date": "2008-10-03 00:00:00",
+        "side": "buy",
+        "shares": 10.301205504647506,
+        "px": 81.4568004342158,
+        "cost": 0.839103241023917,
+        "weight": 1.0,
+        "state": "panic",
+        "vix_prior": 45.26,
+        "note": "regime_open"
+      },
+      {
+        "date": "2008-12-22 00:00:00",
+        "side": "sell",
+        "shares": 10.206580779798069,
+        "px": 64.45167693614249,
+        "cost": 0.6578312470421864,
+        "weight": 0.5,
+        "state": "base",
+        "vix_prior": 44.93,
+        "note": "regime_open"
+      },
+      {
+        "date": "2008-12-24 00:00:00",
+        "side": "buy",
+        "shares": 10.439440558487135,
+        "px": 62.901895925864785,
+        "cost": 0.6566606035342095,
+        "weight": 1.0,
+        "state": "panic",
+        "vix_prior": 45.02,
+        "note": "regime_open"
+      },
+      {
+        "date": "2008-12-26 00:00:00",
+        "side": "sell",
+        "shares": 10.323010669142601,
+        "px": 63.47669594560393,
+        "cost": 0.6552706094883903,
+        "weight": 0.5,
+        "state": "base",
+        "vix_prior": 44.21,
+        "note": "regime_open"
+      },
+      {
+        "date": "2009-01-13 00:00:00",
+        "side": "buy",
+        "shares": 10.351217597080744,
+        "px": 63.10562078083176,
+        "cost": 0.65322001230125,
+        "weight": 1.0,
+        "state": "panic",
+        "vix_prior": 45.84,
+        "note": "regime_open"
+      },
+      {
+        "date": "2009-01-14 00:00:00",
+        "side": "sell",
+        "shares": 10.337114133111674,
+        "px": 62.23974515694544,
+        "cost": 0.6433793493031297,
+        "weight": 0.5,
+        "state": "base",
+        "vix_prior": 43.27,
+        "note": "regime_open"
+      },
+      {
+        "date": "2009-01-15 00:00:00",
+        "side": "buy",
+        "shares": 10.492892753870578,
+        "px": 61.20656744124368,
+        "cost": 0.6422339479935166,
+        "weight": 1.0,
+        "state": "panic",
+        "vix_prior": 49.14,
+        "note": "regime_open"
+      },
+      {
+        "date": "2009-01-28 00:00:00",
+        "side": "sell",
+        "shares": 10.415003443491125,
+        "px": 62.865524819861214,
+        "cost": 0.6547446574757313,
+        "weight": 0.5,
+        "state": "base",
+        "vix_prior": 42.25,
+        "note": "regime_open"
+      },
+      {
+        "date": "2009-02-03 00:00:00",
+        "side": "buy",
+        "shares": 10.818271327005224,
+        "px": 60.46437244529313,
+        "cost": 0.6541199867302794,
+        "weight": 1.0,
+        "state": "panic",
+        "vix_prior": 45.52,
+        "note": "regime_open"
+      },
+      {
+        "date": "2009-02-04 00:00:00",
+        "side": "sell",
+        "shares": 10.616637385248172,
+        "px": 61.337519275156694,
+        "cost": 0.651198200255009,
+        "weight": 0.5,
+        "state": "base",
+        "vix_prior": 43.06,
+        "note": "regime_open"
+      },
+      {
+        "date": "2009-02-11 00:00:00",
+        "side": "buy",
+        "shares": 10.701012093939221,
+        "px": 60.719051056504384,
+        "cost": 0.6497552996881665,
+        "weight": 1.0,
+        "state": "panic",
+        "vix_prior": 46.67,
+        "note": "regime_open"
+      },
+      {
+        "date": "2009-02-12 00:00:00",
+        "side": "sell",
+        "shares": 10.658824739593697,
+        "px": 59.78770252692514,
+        "cost": 0.6372666428174584,
+        "weight": 0.5,
+        "state": "base",
+        "vix_prior": 44.53,
+        "note": "regime_open"
+      },
+      {
+        "date": "2009-02-18 00:00:00",
+        "side": "buy",
+        "shares": 10.964388283891283,
+        "px": 58.05599872863002,
+        "cost": 0.6365485122697983,
+        "weight": 1.0,
+        "state": "panic",
+        "vix_prior": 48.66,
+        "note": "regime_open"
+      },
+      {
+        "date": "2009-02-26 00:00:00",
+        "side": "sell",
+        "shares": 10.81160651174249,
+        "px": 56.622621200285195,
+        "cost": 0.6121815000809318,
+        "weight": 0.5,
+        "state": "base",
+        "vix_prior": 44.67,
+        "note": "regime_open"
+      },
+      {
+        "date": "2009-03-02 00:00:00",
+        "side": "buy",
+        "shares": 11.588691332838783,
+        "px": 52.76625291114174,
+        "cost": 0.6114918177777275,
+        "weight": 1.0,
+        "state": "panic",
+        "vix_prior": 46.35,
+        "note": "regime_open"
+      },
+      {
+        "date": "2009-03-11 00:00:00",
+        "side": "sell",
+        "shares": 11.200148922290639,
+        "px": 53.11552047196376,
+        "cost": 0.5949017393709713,
+        "weight": 0.5,
+        "state": "base",
+        "vix_prior": 44.37,
+        "note": "regime_open"
+      },
+      {
+        "date": "2009-03-23 00:00:00",
+        "side": "buy",
+        "shares": 10.287051188580325,
+        "px": 57.70205813904442,
+        "cost": 0.5935840257627879,
+        "weight": 1.0,
+        "state": "panic",
+        "vix_prior": 45.89,
+        "note": "regime_open"
+      },
+      {
+        "date": "2009-03-24 00:00:00",
+        "side": "sell",
+        "shares": 10.743600055435481,
+        "px": 59.53412369840172,
+        "cost": 0.6396108146664514,
+        "weight": 0.5,
+        "state": "base",
+        "vix_prior": 43.23,
+        "note": "regime_open"
+      },
+      {
+        "date": "2009-03-31 00:00:00",
+        "side": "buy",
+        "shares": 10.948543392212335,
+        "px": 58.302995029900366,
+        "cost": 0.6383328709808043,
+        "weight": 1.0,
+        "state": "panic",
+        "vix_prior": 45.54,
+        "note": "regime_open"
+      }
+    ]
+  },
+  {
+    "label": "V_dynamic_resize_25_45_15_COVID",
+    "n_sells": 2,
+    "illegal_exits": [],
+    "ok": true,
+    "trades": [
+      {
+        "date": "2020-02-25 00:00:00",
+        "side": "buy",
+        "shares": 4.041097880843243,
+        "px": 294.5461162383918,
+        "cost": 1.1902896861415728,
+        "weight": 0.5,
+        "state": "base",
+        "vix_prior": 25.03,
+        "note": "regime_open"
+      },
+      {
+        "date": "2020-03-10 00:00:00",
+        "side": "buy",
+        "shares": 4.598743577546975,
+        "px": 258.8121992811534,
+        "cost": 1.1902109392350122,
+        "weight": 1.0,
+        "state": "panic",
+        "vix_prior": 54.46,
+        "note": "regime_open"
+      },
+      {
+        "date": "2020-04-09 00:00:00",
+        "side": "sell",
+        "shares": 4.319920729195109,
+        "px": 253.87698064060288,
+        "cost": 1.096728431334806,
+        "weight": 0.5,
+        "state": "base",
+        "vix_prior": 43.35,
+        "note": "regime_open"
+      },
+      {
+        "date": "2020-04-22 00:00:00",
+        "side": "buy",
+        "shares": 4.2993627442032665,
+        "px": 254.58125560897903,
+        "cost": 1.0945371657377334,
+        "weight": 1.0,
+        "state": "panic",
+        "vix_prior": 45.41,
+        "note": "regime_open"
+      },
+      {
+        "date": "2020-04-23 00:00:00",
+        "side": "sell",
+        "shares": 4.309641736699188,
+        "px": 256.5383492087223,
+        "cost": 1.1055883768138208,
+        "weight": 0.5,
+        "state": "base",
+        "vix_prior": 41.98,
+        "note": "regime_open"
+      }
+    ]
+  }
+]

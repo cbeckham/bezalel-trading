@@ -1,0 +1,107 @@
+{
+  "preregistration_sha256_frozen": "19774b89c638527cd7c45321461825f3f162c3fbf128541b5740e89310e28a81",
+  "preregistration_sha256_checked": "19774b89c638527cd7c45321461825f3f162c3fbf128541b5740e89310e28a81",
+  "download_timestamp_utc": "2026-11-25T01:16:56Z",
+  "yahoo_spy_sha256": "7d3e5e9fb42d5d77389244e3aafc5d83f1e1b92b6a6cf5ad973dea831627ca0d",
+  "yahoo_irx_sha256": "85c8f701101e51104848c39045568193ab75e71b85874719ec5158dabb34f994",
+  "yahoo_sgov_sha256": "4b7ee011c177ab23b316031e0e0d14a536e7bc9c9cc7a2bab4cf81562d85aeff",
+  "notes": {
+    "spy_rows_raw": 8514,
+    "spy_first": "1993-01-29",
+    "spy_last": "2026-11-24",
+    "irx_rows": 14347,
+    "n_spy_missing_close_after_patch": 0,
+    "last_bar_patch": {
+      "date": "2026-11-24",
+      "close_used": 718.78,
+      "source": "Yahoo chart meta.regularMarketPrice; chart timeseries close was null. Corroborated by a contemporaneous market brief (SPY 718.78 vs Mon 722.29)."
+    },
+    "splits": "none in Yahoo events",
+    "n_dividends": 136,
+    "last_dividend": "2026-09-18 amount 1.889"
+  },
+  "common_window": {
+    "start": "1993-11-11",
+    "end": "2026-11-24",
+    "n": 8315
+  },
+  "windows": {
+    "full": [
+      "1993-11-11",
+      "2026-11-24"
+    ],
+    "is": [
+      "1993-11-11",
+      "2012-12-31"
+    ],
+    "oos": [
+      "2013-01-01",
+      "2026-11-24"
+    ],
+    "last5": [
+      "2021-11-24",
+      "2026-11-24"
+    ]
+  },
+  "corroboration": {
+    "stooq": "blocked (JS challenge); not used",
+    "fred_live": "timed out / HTTP errors; used Oct 16, 2026 desk snapshot instead",
+    "desk_spy_overlap_days": 8501,
+    "desk_spy_overlap_start": "1993-01-29",
+    "desk_spy_overlap_end": "2026-11-05",
+    "max_abs_close_diff": 0.0,
+    "n_close_diff_gt_0_01": 0,
+    "max_abs_rel_adj_diff": 1.4058087737245373e-06,
+    "irx_vs_fred_overlap_days": 8420,
+    "irx_vs_fred_median_abs_diff_pp": 0.010000000223517418,
+    "irx_vs_fred_max_abs_diff_pp": 0.5100000119209289,
+    "stress_days": {
+      "2008-10-15": {
+        "yahoo_close": 90.0199966430664,
+        "yahoo_adj": 64.97200012207031,
+        "desk_close": 90.0199966430664
+      },
+      "2020-03-23": {
+        "yahoo_close": 222.9499969482422,
+        "yahoo_adj": 203.9119110107422,
+        "desk_close": 222.9499969482422
+      },
+      "2022-10-12": {
+        "yahoo_close": 356.55999755859375,
+        "yahoo_adj": 338.5378723144531,
+        "desk_close": 356.55999755859375
+      },
+      "2026-11-05": {
+        "yahoo_close": 733.0,
+        "yahoo_adj": 733.0,
+        "desk_close": 733.0
+      }
+    },
+    "ex_div_check": {
+      "ex_date": "2026-09-18",
+      "div": 1.889,
+      "raw_close_chg": -0.0011932509489422927,
+      "adj_close_chg": 0.0012869590529585029,
+      "implied_tr_from_div": 0.0012838013202354226,
+      "adj_minus_implied_bp": 0.031577327230802865
+    },
+    "sgov_vs_irx": {
+      "start": "2020-06-02",
+      "end": "2026-11-23",
+      "days": 1629,
+      "irx_accrual_total": 0.21392471224207843,
+      "sgov_tr_total": 0.21175910338310766,
+      "irx_ann": 0.030443391921212593,
+      "sgov_ann": 0.030158801973563687
+    },
+    "vendor_limitation": "Full-history adjusted SPY is from Yahoo only. Overlap vs an earlier Yahoo desk snapshot (through 2026-11-05) is the same-vendor consistency check. Live Stooq download was blocked."
+  },
+  "bh_independent_check": {
+    "n": 8315,
+    "first_adj": 25.84868812561035,
+    "last_adj": 718.78,
+    "terminal_wealth_8100": 225193.38498392567,
+    "cagr": 0.10602508802123078
+  },
+  "n_configs": 12
+}

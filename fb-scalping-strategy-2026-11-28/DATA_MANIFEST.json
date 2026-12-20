@@ -1,0 +1,92 @@
+{
+ "EURUSD_5min": {
+  "source": "HistData.com free ASCII M1 bid, stamps = Europe/London local - 5h, converted to UTC",
+  "file": "fb-scalping-strategy-2026-11-28/data/processed/EURUSD_5min.csv",
+  "sha256": "0070bca7ac66bb9f367bac6386587b3cfaab635801b626f12b6df470fd0bb15b",
+  "first": "2016-12-01 00:00:00+00:00",
+  "last": "2026-11-13 21:55:00+00:00",
+  "bars": 733431,
+  "notes": "all sessions; bid-only, spread charged as cost"
+ },
+ "EURUSD_15min": {
+  "source": "HistData.com free ASCII M1 bid, stamps = Europe/London local - 5h, converted to UTC",
+  "file": "fb-scalping-strategy-2026-11-28/data/processed/EURUSD_15min.csv",
+  "sha256": "4c6027cc85661ddbf25586c5b4c2ca6cc3e0b761c9d2b36568df5c8b670606a6",
+  "first": "2016-12-01 00:00:00+00:00",
+  "last": "2026-11-13 21:45:00+00:00",
+  "bars": 244522,
+  "notes": "all sessions; bid-only, spread charged as cost"
+ },
+ "SPX_5min_rth": {
+  "source": "HistData.com free ASCII M1 SPXUSD (index CFD-style quote, PROXY for futures)",
+  "file": "fb-scalping-strategy-2026-11-28/data/processed/SPX_5min_rth.csv",
+  "sha256": "1f5e2d63b67e61fd233a0a13ac75a8b5af05a9d6b3e9bb8d81499135ae3bf960",
+  "first": "2016-12-01 14:30:00+00:00",
+  "last": "2026-11-13 20:55:00+00:00",
+  "bars": 192149,
+  "notes": "RTH 09:30-16:00 NY"
+ },
+ "SPX_15min_rth": {
+  "source": "HistData.com free ASCII M1 SPXUSD (index CFD-style quote, PROXY for futures)",
+  "file": "fb-scalping-strategy-2026-11-28/data/processed/SPX_15min_rth.csv",
+  "sha256": "8d5ba03363d5118098549daa856b68e63ba7d248e1dc2ad7661fd239a50c71b8",
+  "first": "2016-12-01 14:30:00+00:00",
+  "last": "2026-11-13 20:45:00+00:00",
+  "bars": 64096,
+  "notes": "RTH 09:30-16:00 NY"
+ },
+ "NDX_5min_rth": {
+  "source": "HistData.com free ASCII M1 NSXUSD (index CFD-style quote, PROXY for futures)",
+  "file": "fb-scalping-strategy-2026-11-28/data/processed/NDX_5min_rth.csv",
+  "sha256": "7ac47108ec03a3d84f2bb8069f754c1c3dfbb0b8faddd4bad08381e917fa61c7",
+  "first": "2016-12-01 14:30:00+00:00",
+  "last": "2026-11-13 20:55:00+00:00",
+  "bars": 192233,
+  "notes": "RTH 09:30-16:00 NY"
+ },
+ "NDX_15min_rth": {
+  "source": "HistData.com free ASCII M1 NSXUSD (index CFD-style quote, PROXY for futures)",
+  "file": "fb-scalping-strategy-2026-11-28/data/processed/NDX_15min_rth.csv",
+  "sha256": "c0edd0b99ab5e1a8434aab9779d7432728a988b27b9aec8eee3130c761739f0c",
+  "first": "2016-12-01 14:30:00+00:00",
+  "last": "2026-11-13 20:45:00+00:00",
+  "bars": 64096,
+  "notes": "RTH 09:30-16:00 NY"
+ },
+ "MES_5min_rth": {
+  "source": "Databento GLBX.MDP3 ohlcv-1m continuous volume-rank, CACHED from 2026-11-21 study (no new spend), 5m RTH as processed there",
+  "file": "fb-scalping-strategy-2026-11-28/data/processed/MES_5min_rth.csv",
+  "sha256": "5a48e08ab87f998530c24c4075f1d48b7b3a33764974249bb9bf0cc6ebfff845",
+  "first": "2019-05-06 13:30:00+00:00",
+  "last": "2026-11-20 20:55:00+00:00",
+  "bars": 146713,
+  "notes": "real futures; shorter window"
+ },
+ "MES_15min_rth": {
+  "source": "Databento GLBX.MDP3 ohlcv-1m continuous volume-rank, CACHED from 2026-11-21 study (no new spend), 5m RTH as processed there",
+  "file": "fb-scalping-strategy-2026-11-28/data/processed/MES_15min_rth.csv",
+  "sha256": "9dd48d4873236cb378e64093c65f6e754fb77d134aff8fc59eafc727646bcfe1",
+  "first": "2019-05-06 13:30:00+00:00",
+  "last": "2026-11-20 20:45:00+00:00",
+  "bars": 48906,
+  "notes": "real futures; shorter window"
+ },
+ "MNQ_5min_rth": {
+  "source": "Databento GLBX.MDP3 ohlcv-1m continuous volume-rank, CACHED from 2026-11-21 study (no new spend), 5m RTH as processed there",
+  "file": "fb-scalping-strategy-2026-11-28/data/processed/MNQ_5min_rth.csv",
+  "sha256": "518bef9147c7639385e749f124fa153b411ea2f86004ac51ce4457cd98629b82",
+  "first": "2019-05-06 13:30:00+00:00",
+  "last": "2026-11-20 20:55:00+00:00",
+  "bars": 146869,
+  "notes": "real futures; shorter window"
+ },
+ "MNQ_15min_rth": {
+  "source": "Databento GLBX.MDP3 ohlcv-1m continuous volume-rank, CACHED from 2026-11-21 study (no new spend), 5m RTH as processed there",
+  "file": "fb-scalping-strategy-2026-11-28/data/processed/MNQ_15min_rth.csv",
+  "sha256": "556a569fd86036c5025976243d9052180aab1d17822542be9710aeb35b8521a7",
+  "first": "2019-05-06 13:30:00+00:00",
+  "last": "2026-11-20 20:45:00+00:00",
+  "bars": 48958,
+  "notes": "real futures; shorter window"
+ }
+}

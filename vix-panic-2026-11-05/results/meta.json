@@ -1,0 +1,90 @@
+{
+  "cutoff": "2026-11-04",
+  "spy_first": "1993-01-29",
+  "spy_last": "2026-11-04",
+  "n_sessions": 8500,
+  "nov4_spy_raw_close": 766.8099975585938,
+  "nov4_vix_close": 16.610000610351562,
+  "vix_method_caveat": "CBOE VIX methodology revised over time (notable changes around 2003). Pre-2003 VIX is not identical to modern VIX; treat early history cautiously.",
+  "vix_timing": "Official VIX settlement ~4:15 ET, after SPY cash close 4:00 ET. Using prior day VIX close for next regular session SPY open is realistic.",
+  "post_id": "2118138990662688996",
+  "post_url": "https://x.com/MrMikeInvesting/status/2118138990662688996",
+  "post_created_utc": "2026-11-05T00:31:03.000Z",
+  "post_created_pt": "2026-11-04 ~4:31 PM PT",
+  "post_text_note": "API returned 280-char text; note_tweet absent \u2014 sell threshold taken from chart (~14-15).",
+  "chart_file": "vix-panic-2026-11-05/post-chart.jpg",
+  "chart_read": {
+    "buy_band_visual": "\u224828-30 highlighted; post text says 25-30",
+    "extreme_buy": "spike ~54 labeled Buy As Much As Possible (maps to post 45+)",
+    "sell_band_visual": "\u224814-15 labeled Sell Stocks"
+  },
+  "big_money_claim": "NOT tested \u2014 cannot infer institutional flow from VIX alone.",
+  "interpretation": "Author algorithm unknown. Frozen interpreted rules below; not optimized.",
+  "common_start": "1993-01-29",
+  "common_end": "2026-11-04",
+  "configs_frozen": [
+    {
+      "entry": 25,
+      "panic": 45,
+      "exit": 15,
+      "w_lo": 0.5,
+      "w_hi": 1.0,
+      "name": "P_primary_25_45_15_50_100",
+      "mode": "latched"
+    },
+    {
+      "entry": 25,
+      "panic": 45,
+      "exit": 14,
+      "w_lo": 0.5,
+      "w_hi": 1.0,
+      "name": "V_exit14_25_45_50_100",
+      "mode": "latched"
+    },
+    {
+      "entry": 30,
+      "panic": 45,
+      "exit": 15,
+      "w_lo": 0.5,
+      "w_hi": 1.0,
+      "name": "V_entry30_45_15_50_100",
+      "mode": "latched"
+    },
+    {
+      "entry": 30,
+      "panic": 45,
+      "exit": 14,
+      "w_lo": 0.5,
+      "w_hi": 1.0,
+      "name": "V_entry30_exit14_50_100",
+      "mode": "latched"
+    },
+    {
+      "entry": 25,
+      "panic": 45,
+      "exit": 15,
+      "w_lo": 1.0,
+      "w_hi": 1.0,
+      "name": "V_100pct_at25_exit15",
+      "mode": "latched"
+    },
+    {
+      "entry": 25,
+      "panic": 45,
+      "exit": 15,
+      "w_lo": 0.2,
+      "w_hi": 0.4,
+      "name": "V_risk_20_40_25_45_15",
+      "mode": "latched"
+    },
+    {
+      "entry": 25,
+      "panic": 45,
+      "exit": 15,
+      "w_lo": 0.5,
+      "w_hi": 1.0,
+      "name": "V_cross_25_45_15_50_100",
+      "mode": "cross"
+    }
+  ]
+}

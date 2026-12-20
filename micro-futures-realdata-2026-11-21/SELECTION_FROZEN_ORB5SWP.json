@@ -1,0 +1,8 @@
+{
+  "family": "ORB5SWP",
+  "trial": "ORB5SWP_MNQ_5m_SWP_3R",
+  "reason": "highest IS net $ among promotable trials with IS trades>=200 and IS net>0",
+  "eligible": true,
+  "is_net_usd": 3629.8,
+  "is_trades": 624
+}

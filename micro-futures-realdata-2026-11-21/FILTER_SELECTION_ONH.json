@@ -1,0 +1,44 @@
+{
+ "frozen_at": "2026-11-21T19:29:40.369769-08:00",
+ "base": [
+  "ONH_MES_2m_CONT_VOL_R1",
+  "ONH_MES_2m_FAIL_VOL_R1",
+  "ONH_MES_5m_CONT_VOL_R1",
+  "ONH_MES_5m_FAIL_VOL_R1",
+  "ONH_MNQ_2m_CONT_VOL_R1",
+  "ONH_MNQ_2m_FAIL_VOL_R1",
+  "ONH_MNQ_5m_CONT_VOL_R1",
+  "ONH_MNQ_5m_FAIL_VOL_R1"
+ ],
+ "K": 17,
+ "skipped": [
+  "F_NOT_EVENT",
+  "F_EVENT"
+ ],
+ "skip_reasons": {
+  "F_VIX_GE20": null,
+  "F_VIX_LT20": null,
+  "F_NOT_EVENT": "complete free 2019-2026 CPI/FOMC/NFP calendar not easily available; skipped as preregistered",
+  "F_EVENT": "complete free 2019-2026 CPI/FOMC/NFP calendar not easily available; skipped as preregistered"
+ },
+ "is_unfiltered": {
+  "n": 4918,
+  "wr": 0.453,
+  "exp": -2.4897,
+  "pf": 0.842,
+  "net": -12244.15
+ },
+ "selected": [
+  "F_GAP_AGREE"
+ ],
+ "reason": "top eligible by expectancy lift (1.4187); second F_VWAP_STRETCH not added (lift=0.628, Jaccard=0.44)",
+ "bonferroni_filter": 0.0029411764705882353,
+ "is_n": 4918,
+ "is_controls": {
+  "F_GAP_AGREE": {
+   "is_shuffled_label_p": 0.0071,
+   "is_random_keep_p": 0.006,
+   "is_retention": 0.46624644164294426
+  }
+ }
+}

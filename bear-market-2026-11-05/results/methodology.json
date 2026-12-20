@@ -1,0 +1,14 @@
+{
+  "cutoff": "2026-11-04",
+  "sample_start": "2007-06-01",
+  "start_capital": 930.66,
+  "source": "Yahoo Finance via yfinance auto_adjust=False; OHLC scaled by AdjClose/Close for dividend/split consistency",
+  "cash_proxy": "BIL from 2007-05-30; SHV bridge 2007-01-11 to BIL start; flat6 is HYPOTHETICAL constant 6% APY (not a tradable instrument, no overnight savings-transfer friction modeled)",
+  "execution": "Signals at close; fills next session Open; SH stops gap-aware (fill at Open if gap through)",
+  "SH_inception": "2006-06-21",
+  "excluded_incomplete": "Primary results cutoff 2026-11-04; raw download may contain 2026-11-05 partial/intraday bar \u2014 excluded",
+  "trend_core_note": "APPROXIMATION: equal-weight QQQ/XLK/SMH when each > own 200d. NOT exact live $150 fractional / 1-share XLK / dip RSI overlay.",
+  "dip_overlay": "NOT replicated \u2014 Connors RSI(2) dip overlay omitted rather than claimed exact",
+  "fractionals": "Model assumes fractional ETF shares (Robinhood generally allows). Whole-share SH constraints NOT enforced \u2014 disclose as affordability caveat for tiny sleeves.",
+  "settlement": "Cash settlement / Good Faith Violation / unsettled-cash opportunity cost NOT modeled"
+}

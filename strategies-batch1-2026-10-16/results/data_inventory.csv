@@ -1,0 +1,23 @@
+series,source,first,last,last_value,fetched_at
+SPY,Yahoo Finance (yfinance auto_adjust),1998-01-02,2026-10-16,763.25,2026-10-16T15:33 America/Los_Angeles
+QQQ,Yahoo Finance (yfinance auto_adjust),1999-03-10,2026-10-16,709.8,2026-10-16T15:33 America/Los_Angeles
+XLK,Yahoo Finance (yfinance auto_adjust),1998-12-22,2026-10-16,183.47,2026-10-16T15:33 America/Los_Angeles
+XLF,Yahoo Finance (yfinance auto_adjust),1998-12-22,2026-10-16,55.52,2026-10-16T15:33 America/Los_Angeles
+IEF,Yahoo Finance (yfinance auto_adjust),2002-07-30,2026-10-16,90.42,2026-10-16T15:33 America/Los_Angeles
+EFA,Yahoo Finance (yfinance auto_adjust),2001-08-27,2026-10-16,103.55,2026-10-16T15:33 America/Los_Angeles
+XLB,Yahoo Finance (yfinance auto_adjust),1998-12-22,2026-10-16,50.92,2026-10-16T15:33 America/Los_Angeles
+XLE,Yahoo Finance (yfinance auto_adjust),1998-12-22,2026-10-16,68.24,2026-10-16T15:33 America/Los_Angeles
+XLI,Yahoo Finance (yfinance auto_adjust),1998-12-22,2026-10-16,167.76,2026-10-16T15:33 America/Los_Angeles
+XLP,Yahoo Finance (yfinance auto_adjust),1998-12-22,2026-10-16,87.62,2026-10-16T15:33 America/Los_Angeles
+XLU,Yahoo Finance (yfinance auto_adjust),1998-12-22,2026-10-16,42.21,2026-10-16T15:33 America/Los_Angeles
+XLV,Yahoo Finance (yfinance auto_adjust),1998-12-22,2026-10-16,176.71,2026-10-16T15:33 America/Los_Angeles
+XLY,Yahoo Finance (yfinance auto_adjust),1998-12-22,2026-10-16,112.46,2026-10-16T15:33 America/Los_Angeles
+QQQM,Yahoo Finance (yfinance auto_adjust),2020-10-13,2026-10-16,292.26,2026-10-16T15:33 America/Los_Angeles
+VXUS,Yahoo Finance (yfinance auto_adjust),2011-01-28,2026-10-16,83.43,2026-10-16T15:33 America/Los_Angeles
+JPM,Yahoo Finance (yfinance auto_adjust),1998-01-02,2026-10-16,339.72,2026-10-16T15:33 America/Los_Angeles
+CVX,Yahoo Finance (yfinance auto_adjust),1998-01-02,2026-10-16,224.99,2026-10-16T15:33 America/Los_Angeles
+SGOV,Yahoo Finance (yfinance auto_adjust),2020-06-01,2026-10-16,100.59,2026-10-16T15:33 America/Los_Angeles
+BIL,Yahoo Finance (yfinance auto_adjust),2007-05-30,2026-10-16,91.57,2026-10-16T15:33 America/Los_Angeles
+DFII10,FRED fredgraph.csv?id=DFII10,2003-01-02,2026-10-15,2.78,2026-10-16T15:33 America/Los_Angeles
+DGS10,FRED fredgraph.csv?id=DGS10,1962-01-02,2026-10-15,5.1,2026-10-16T15:33 America/Los_Angeles
+DTB3,FRED fredgraph.csv?id=DTB3,1954-01-04,2026-10-15,4.1,2026-10-16T15:33 America/Los_Angeles

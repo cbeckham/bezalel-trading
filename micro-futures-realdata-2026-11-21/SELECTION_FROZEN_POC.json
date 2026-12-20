@@ -1,0 +1,8 @@
+{
+  "family": "POC",
+  "trial": "POC_MNQ_5m_HL",
+  "reason": "no IS-eligible trial; highest IS net $ among promotable trades>=200 (descriptive only)",
+  "eligible": false,
+  "is_net_usd": -1559.1,
+  "is_trades": 397
+}
